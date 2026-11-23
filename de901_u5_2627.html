@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ĐỀ 901 (MÃ ĐỀ: 901) — BÀI KIỂM TRA THU HOẠCH BUỔI 1: TỪ VỰNG CHỦ ĐIỂM — TIẾNG ANH 9</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0d9488;
+      --primary-dark: #0f766e;
+      --primary-light: #ccfbf1;
+      --secondary: #0f172a;
+      --accent: #dc2626;
+      --success: #16a34a;
+      --warning: #f59e0b;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --radius: 14px;
+      --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.07), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+      --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 95px;
+    }
+
+    /* Top Sticky Header */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(135deg, var(--primary), #059669);
+      color: white;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Lexend', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.5px;
+      box-shadow: 0 2px 8px rgba(13, 148, 136, 0.35);
+    }
+    .brand-info h2 {
+      font-family: 'Lexend', sans-serif;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--secondary);
+      line-height: 1.25;
+    }
+    .brand-info p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    .timer-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #fef2f2;
+      border: 1.5px solid #fecaca;
+      color: var(--accent);
+      padding: 7px 16px;
+      border-radius: 9999px;
+      font-family: 'Lexend', monospace;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: all 0.3s;
+    }
+    .timer-badge.warning {
+      background: #fffbeb;
+      border-color: #fde68a;
+      color: #d97706;
+      animation: pulse 1s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+
+    /* Container */
+    .container {
+      max-width: 880px;
+      margin: 24px auto;
+      padding: 0 18px;
+    }
+
+    /* Hero Card */
+    .hero-card {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: white;
+      border-radius: var(--radius);
+      padding: 30px 28px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-card::after {
+      content: '';
+      position: absolute;
+      top: -40px;
+      right: -40px;
+      width: 240px;
+      height: 240px;
+      background: radial-gradient(circle, rgba(13, 148, 136, 0.3) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(13, 148, 136, 0.25);
+      border: 1px solid rgba(13, 148, 136, 0.5);
+      color: #2dd4bf;
+      padding: 4px 14px;
+      border-radius: 9999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 12px;
+    }
+    .hero-title {
+      font-family: 'Lexend', sans-serif;
+      font-size: 1.55rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+    .hero-desc {
+      color: #94a3b8;
+      font-size: 0.92rem;
+      margin-bottom: 22px;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 20px;
+      font-size: 0.85rem;
+      color: #cbd5e1;
+    }
+    .hero-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 4px 12px;
+      border-radius: 6px;
+    }
+
+    /* Student Form */
+    .student-form {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 16px;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 18px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    @media (max-width: 640px) {
+      .student-form { grid-template-columns: 1fr; }
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #cbd5e1;
+      margin-bottom: 6px;
+    }
+    .form-control {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+      padding: 10px 14px;
+      color: white;
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+      transition: all 0.2s;
+    }
+    .form-control:focus {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: #2dd4bf;
+      box-shadow: 0 0 0 3px rgba(45, 212, 191, 0.25);
+    }
+    .form-control option {
+      background: #1e293b;
+      color: white;
+    }
+
+    /* Section Headers */
+    .section-header {
+      background: white;
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin: 28px 0 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .section-title {
+      font-family: 'Lexend', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--secondary);
+    }
+    .section-badge {
+      font-size: 0.8rem;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 6px;
+    }
+
+    /* Question Card */
+    .q-card {
+      background: white;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+    .q-card:hover {
+      box-shadow: var(--shadow-lg);
+    }
+    .q-card.correct {
+      border-color: #86efac;
+      background: #f0fdf4;
+    }
+    .q-card.incorrect {
+      border-color: #fca5a5;
+      background: #fef2f2;
+    }
+
+    .q-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .q-num {
+      background: var(--secondary);
+      color: white;
+      font-family: 'Lexend', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .q-text {
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--secondary);
+      flex-grow: 1;
+      line-height: 1.55;
+    }
+
+    /* Options Grid */
+    .options-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .option-label {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 16px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      background: white;
+    }
+    .option-label:hover {
+      border-color: #cbd5e1;
+      background: #f8fafc;
+      transform: translateX(4px);
+    }
+    .option-label.selected {
+      border-color: var(--primary);
+      background: #f0fdfa;
+      box-shadow: 0 0 0 2px var(--primary-light);
+    }
+    .option-label input[type="radio"] {
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border: 2px solid #cbd5e1;
+      border-radius: 50%;
+      outline: none;
+      transition: all 0.2s;
+      flex-shrink: 0;
+      position: relative;
+    }
+    .option-label input[type="radio"]:checked {
+      border-color: var(--primary);
+      background: var(--primary);
+    }
+    .option-label input[type="radio"]:checked::after {
+      content: '';
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: white;
+      border-radius: 50%;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .opt-letter {
+      font-family: 'Lexend', sans-serif;
+      font-weight: 700;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      min-width: 20px;
+    }
+    .option-label.selected .opt-letter {
+      color: var(--primary);
+    }
+    .opt-text {
+      font-size: 0.96rem;
+      color: var(--text);
+    }
+
+    /* Review States */
+    .option-label.is-correct {
+      border-color: var(--success) !important;
+      background: #dcfce7 !important;
+    }
+    .option-label.is-correct .opt-letter,
+    .option-label.is-correct .opt-text {
+      color: #15803d !important;
+      font-weight: 700;
+    }
+    .option-label.is-wrong {
+      border-color: var(--accent) !important;
+      background: #fee2e2 !important;
+    }
+    .option-label.is-wrong .opt-letter,
+    .option-label.is-wrong .opt-text {
+      color: #b91c1c !important;
+      text-decoration: line-through;
+    }
+
+    .explanation-box {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 8px;
+      background: #f0fdf4;
+      border-left: 4px solid var(--success);
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: #1e293b;
+      display: none;
+    }
+    .explanation-box.show {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+    .exp-header {
+      font-family: 'Lexend', sans-serif;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #14532d;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.92rem;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Floating Submit Bar */
+    .submit-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: white;
+      border-top: 1px solid var(--border);
+      padding: 12px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.08);
+      z-index: 90;
+    }
+    .progress-info {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--secondary);
+      margin-bottom: 4px;
+    }
+    .progress-bar-bg {
+      width: 220px;
+      height: 8px;
+      background: #e2e8f0;
+      border-radius: 9999px;
+      overflow: hidden;
+    }
+    @media (max-width: 480px) {
+      .progress-bar-bg { width: 140px; }
+    }
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--primary), #10b981);
+      transition: width 0.3s ease;
+    }
+    .btn-submit {
+      background: linear-gradient(135deg, var(--primary), #059669);
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 10px;
+      font-family: 'Lexend', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(13, 148, 136, 0.35);
+      transition: all 0.2s ease;
+    }
+    .btn-submit:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(13, 148, 136, 0.45);
+    }
+    .btn-submit:active {
+      transform: translateY(0);
+    }
+
+    /* Modal Overlay */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.7);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 200;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+      padding: 16px;
+    }
+    .modal-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .modal-card {
+      background: white;
+      border-radius: 20px;
+      padding: 32px 28px;
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+      transform: scale(0.95);
+      transition: transform 0.3s ease;
+    }
+    .modal-overlay.open .modal-card {
+      transform: scale(1);
+    }
+    .score-circle {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary-light), #e0f2fe);
+      border: 4px solid var(--primary);
+      margin: 0 auto 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .score-num {
+      font-family: 'Lexend', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      line-height: 1;
+    }
+    .score-max {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+    .modal-card h3 {
+      font-family: 'Lexend', sans-serif;
+      font-size: 1.35rem;
+      color: var(--secondary);
+      margin-bottom: 6px;
+    }
+    .modal-card p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 22px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 24px;
+      text-align: left;
+    }
+    .stat-item {
+      background: #f8fafc;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .stat-label {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+    .stat-val {
+      font-family: 'Lexend', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--secondary);
+    }
+
+    .btn-review {
+      background: var(--secondary);
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-family: 'Lexend', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      width: 100%;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-review:hover {
+      background: #1e293b;
+    }
+
+    .toast-msg {
+      position: fixed;
+      top: 80px;
+      right: 20px;
+      background: #0f172a;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 8px;
+      box-shadow: var(--shadow-lg);
+      font-size: 0.88rem;
+      display: none;
+      z-index: 150;
+      animation: fadeIn 0.3s;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Sticky Bar -->
+  <header class="top-bar">
+    <div class="brand">
+      <div class="brand-logo">STM</div>
+      <div class="brand-info">
+        <h2>TRUNG TÂM ANH NGỮ STM</h2>
+        <p>Đề 901 — Thu hoạch Buổi 1 (Unit 5 E9)</p>
+      </div>
+    </div>
+    <div class="timer-badge" id="timerBadge">
+      <span>⏱️</span>
+      <span id="timerDisplay">10:00</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Card -->
+    <section class="hero-card">
+      <span class="hero-tag">BÀI KIỂM TRA THU HOẠCH BUỔI 1 • VOCABULARY SCAVENGER HUNT</span>
+      <h1 class="hero-title">ĐÁNH GIÁ NĂNG LỰC TỪ VỰNG CHỦ ĐIỂM (UNIT 5)</h1>
+      <p class="hero-desc">
+        Chương trình Tiếng Anh 9 Global Success — Unit 5: Our Experiences • Hệ thống kiểm tra trắc nghiệm E-Class 2026 - 2027
+      </p>
+
+      <div class="hero-meta">
+        <div class="hero-meta-item"><span>📚</span><span>Khối 9 (E9)</span></div>
+        <div class="hero-meta-item"><span>⏱️</span><span>Thời gian: 10 phút</span></div>
+        <div class="hero-meta-item"><span>📝</span><span>Quy mô: 22 câu trắc nghiệm</span></div>
+        <div class="hero-meta-item"><span>👨‍🏫</span><span>GV: Thầy Nguyễn Hoàng Sơn</span></div>
+      </div>
+
+      <div class="student-form">
+        <div class="form-group">
+          <label for="studentName">Họ và Tên Học Sinh (*)</label>
+          <input type="text" id="studentName" class="form-control" placeholder="Nhập đầy đủ Họ và Tên..." autocomplete="name" required>
+        </div>
+        <div class="form-group">
+          <label for="studentClass">Lớp Học (*)</label>
+          <select id="studentClass" class="form-control" required>
+            <option value="Lớp 9 (E9)" selected>Lớp 9 (E9)</option>
+            <option value="Lớp 9 (E9 Chuyên sâu)">Lớp 9 (E9 Chuyên sâu)</option>
+            <option value="Lớp 8 (E8)">Lớp 8 (E8)</option>
+            <option value="Lớp 7 (E7)">Lớp 7 (E7)</option>
+            <option value="Lớp 6 (E6)">Lớp 6 (E6)</option>
+            <option value="Lớp 5 (E5)">Lớp 5 (E5)</option>
+            <option value="Lớp 10">Lớp 10</option>
+            <option value="Lớp 11">Lớp 11</option>
+            <option value="Lớp 12">Lớp 12</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Questions Container -->
+    <div id="questionsContainer"></div>
+  </main>
+
+  <!-- Sticky Bottom Submit Bar -->
+  <footer class="submit-bar">
+    <div>
+      <div class="progress-info" id="progressInfo">Đã trả lời: 0 / 22 câu</div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progressBar"></div>
+      </div>
+    </div>
+    <button type="button" class="btn-submit" id="submitBtn" onclick="submitExam()">NỘP BÀI THI</button>
+  </footer>
+
+  <!-- Modal Kết Quả -->
+  <div class="modal-overlay" id="scoreModal">
+    <div class="modal-card">
+      <div class="score-circle">
+        <div class="score-num" id="modalScore">0.0</div>
+        <div class="score-max">/ 10.0</div>
+      </div>
+      <h3 id="modalGreeting">Chúc mừng em!</h3>
+      <p id="modalSub">Em đã hoàn thành bài kiểm tra thu hoạch kiến thức!</p>
+
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-label">Số câu đúng</div>
+          <div class="stat-val" id="statCorrect">0 / 22 câu</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-label">Tỷ lệ chính xác</div>
+          <div class="stat-val" id="statPercent">0%</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-label">Thời gian làm bài</div>
+          <div class="stat-val" id="statTime">00:00</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-label">Xếp loại năng lực</div>
+          <div class="stat-val" id="statRank">Đang xử lý</div>
+        </div>
+      </div>
+
+      <button type="button" class="btn-review" onclick="closeModalAndReview()">XEM LỜI GIẢI CHI TIẾT</button>
+    </div>
+  </div>
+
+  <div class="toast-msg" id="toastMsg"></div>
+
+  <script>
+    const QUESTIONS_DATA = [
+      {
+        id: 1,
+        section: "PHẦN I: TỪ VỰNG TRẢI NGHIỆM & THIÊN NHIÊN (CÂU 01 - 10)",
+        sectionBadge: "Scavenger Hunt • Nhận diện ngữ cảnh",
+        question: "Khi tham gia chuyến lặn biển ở đảo ngọc Phú Quốc, Minh sững sờ trước những rặng đá vôi ngầm đầy màu sắc do hàng triệu sinh vật biển tạo thành. Cảnh quan kỳ thú này gọi là gì?",
+        options: [
+          { key: "A", text: "coral reef" },
+          { key: "B", text: "sand dune" },
+          { key: "C", text: "mountain ridge" },
+          { key: "D", text: "waterfall" }
+        ],
+        correct: "A",
+        explanation: "<b>Đáp án đúng: A. coral reef</b> (/ˈkɒr.əl riːf/) — rạn san hô.<br>• <i>coral reef</i> là hệ sinh thái biển nhiệt đới kỳ vĩ tạo thành từ cấu trúc đá vôi của hàng triệu sinh vật san hô.<br>• B. <i>sand dune</i>: cồn cát / đồi cát.<br>• C. <i>mountain ridge</i>: sống núi / dải núi.<br>• D. <i>waterfall</i>: thác nước."
+      },
+      {
+        id: 2,
+        section: "PHẦN I: TỪ VỰNG TRẢI NGHIỆM & THIÊN NHIÊN (CÂU 01 - 10)",
+        sectionBadge: "Scavenger Hunt • Nhận diện ngữ cảnh",
+        question: "Trong chuyến tham quan Vườn quốc gia Cúc Phương, các bạn học sinh chăm chú quan sát và ghi chép về hàng trăm loài động vật hoang dã đang sinh sống tự nhiên. Toàn bộ giới động vật này gọi là gì?",
+        options: [
+          { key: "A", text: "flora" },
+          { key: "B", text: "fauna" },
+          { key: "C", text: "weather" },
+          { key: "D", text: "climate" }
+        ],
+        correct: "B",
+        explanation: "<b>Đáp án đúng: B. fauna</b> (/ˈfɔː.nə/) — hệ động vật.<br>• <i>fauna</i> chỉ toàn bộ các loài động vật của một khu vực hoặc một thời kỳ sinh thái cụ thể.<br>• A. <i>flora</i>: hệ thực vật.<br>• C. <i>weather</i>: thời tiết.<br>• D. <i>climate</i>: khí hậu."
+      },
+      {
+        id: 3,
+        section: "PHẦN I: TỪ VỰNG TRẢI NGHIỆM & THIÊN NHIÊN (CÂU 01 - 10)",
+        sectionBadge: "Scavenger Hunt • Nhận diện ngữ cảnh",
+        question: "Để rèn luyện tính tự lập, Nam được ba mẹ cho tham gia một khóa huấn luyện sinh tồn mùa hè với giờ giấc kỷ luật nghiêm ngặt và tập luyện gắt gao như trong quân ngũ. Tính chất này là gì?",
+        options: [
+          { key: "A", text: "flexible" },
+          { key: "B", text: "easy-going" },
+          { key: "C", text: "army-like" },
+          { key: "D", text: "careless" }
+        ],
+        correct: "C",
+        explanation: "<b>Đáp án đúng: C. army-like</b> (/ˈɑː.mi laɪk/) — mang tính quân ngũ, kỷ luật thép như trong quân đội.<br>• <i>army-like</i> miêu tả tính kỷ luật, chế độ huấn luyện nghiêm khắc tương tự môi trường quân ngũ.<br>• A. <i>flexible</i>: linh hoạt, uyển chuyển.<br>• B. <i>easy-going</i>: thoải mái, dễ chịu.<br>• D. <i>careless</i>: cẩu thả, bất cẩn."
+      },
+      {
+        id: 4,
+        section: "PHẦN I: TỪ VỰNG TRẢI NGHIỆM & THIÊN NHIÊN (CÂU 01 - 10)",
+        sectionBadge: "Scavenger Hunt • Nhận diện ngữ cảnh",
+        question: "Trong lúc đang tự tin đứng trước toàn trường để thuyết trình, Lan bỗng quên bẵng mất nội dung tiếp theo và đứng im lúng túng suốt một phút khiến mặt đỏ ửng. Trải nghiệm này mang lại cảm giác gì?",
+        options: [
+          { key: "A", text: "wonderful" },
+          { key: "B", text: "peaceful" },
+          { key: "C", text: "joyful" },
+          { key: "D", text: "embarrassing" }
+        ],
+        correct: "D",
+        explanation: "<b>Đáp án đúng: D. embarrassing</b> (/ɪmˈbær.əs.ɪŋ/) — ngượng ngùng, xấu hổ, đỏ mặt.<br>• <i>embarrassing</i> là cảm xúc lúng túng, bối rối và tự ti khi gặp sự cố khó xử trước mặt người khác.<br>• A. <i>wonderful</i>: tuyệt vời, kỳ diệu.<br>• B. <i>peaceful</i>: yên ả, thanh bình.<br>• C. <i>joyful</i>: vui mừng, hân hoan."
+      },
+      {
+        id: 5,
+        section: "PHẦN I: TỪ VỰNG TRẢI NGHIỆM & THIÊN NHIÊN (CÂU 01 - 10)",
+        sectionBadge: "Scavenger Hunt • Nhận diện ngữ cảnh",
+        question: "Cả nhóm bạn trẻ đứng ngắm nhìn khung cảnh một thung lũng vùng cao thanh bình với những cánh đồng lúa chín vàng óng ả nép mình bên dòng suối nhỏ đẹp tựa như tranh vẽ. Từ ngữ miêu tả phù hợp là gì?",
+        options: [
+          { key: "A", text: "picturesque" },
+          { key: "B", text: "crowded" },
+          { key: "C", text: "polluted" },
+          { key: "D", text: "noisy" }
+        ],
+        correct: "A",
+        explanation: "<b>Đáp án đúng: A. picturesque</b> (/ˌpɪk.tʃərˈesk/) — đẹp như tranh vẽ, nên thơ.<br>• <i>picturesque</i> được dùng để mô tả cảnh quan thiên nhiên hoặc công trình cổ kính đẹp một cách bình dị, nghệ thuật.<br>• B. <i>crowded</i>: đông đúc.<br>• C. <i>polluted</i>: ô nhiễm.<br>• D. <i>noisy</i>: ồn ào."
+      },
+      {
+        id: 6,
+        section: "PHẦN I: TỪ VỰNG TRẢI NGHIỆM & THIÊN NHIÊN (CÂU 01 - 10)",
+        sectionBadge: "Scavenger Hunt • Nhận diện ngữ cảnh",
+        question: "Bạn Nam học bài kiểm tra bằng cách đọc thuộc lòng từng từ trong sách mà không hề hiểu bản chất câu chuyện, dẫn đến khi gặp đề bài thực tế liền bối rối. Phương pháp học này gọi là gì?",
+        options: [
+          { key: "A", text: "critical thinking" },
+          { key: "B", text: "learn by rote" },
+          { key: "C", text: "peer teaching" },
+          { key: "D", text: "deep research" }
+        ],
+        correct: "B",
+        explanation: "<b>Đáp án đúng: B. learn by rote</b> (/lɜːn baɪ rəʊt/) — học vẹt, học thuộc lòng máy móc.<br>• <i>learn by rote</i> là phương pháp ghi nhớ chữ nghĩa một cách cơ học mà không nắm được tư duy cốt lõi hay ứng dụng.<br>• A. <i>critical thinking</i>: tư duy phản biện.<br>• C. <i>peer teaching</i>: học và giảng dạy lẫn nhau giữa bạn bè.<br>• D. <i>deep research</i>: nghiên cứu chuyên sâu."
+      },
+      {
+        id: 7,
+        section: "PHẦN I: TỪ VỰNG TRẢI NGHIỆM & THIÊN NHIÊN (CÂU 01 - 10)",
+        sectionBadge: "Scavenger Hunt • Nhận diện ngữ cảnh",
+        question: "Trải nghiệm lướt cano với tốc độ cao trên mặt sóng biển Nha Trang khiến tim đập thình thịch và cả nhóm cùng reo hò vì quá phấn khích. Cảm giác này được mô tả chính xác nhất bằng từ nào?",
+        options: [
+          { key: "A", text: "boring" },
+          { key: "B", text: "exhausted" },
+          { key: "C", text: "exhilarating" },
+          { key: "D", text: "ordinary" }
+        ],
+        correct: "C",
+        explanation: "<b>Đáp án đúng: C. exhilarating</b> (/ɪɡˈzɪl.ə.reɪ.tɪŋ/) — làm phấn khích tột độ, hồ hởi, sảng khoái.<br>• <i>exhilarating</i> miêu tả cảm giác hưng phấn kích thích tột bậc khi trải nghiệm hoạt động tốc độ cao hoặc mạo hiểm.<br>• A. <i>boring</i>: nhàm chán.<br>• B. <i>exhausted</i>: kiệt sức.<br>• D. <i>ordinary</i>: bình thường."
+      },
+      {
+        id: 8,
+        section: "PHẦN I: TỪ VỰNG TRẢI NGHIỆM & THIÊN NHIÊN (CÂU 01 - 10)",
+        sectionBadge: "Scavenger Hunt • Nhận diện ngữ cảnh",
+        question: "Khi bị một nhóm bạn xấu vây quanh trêu chọc và giấu cặp sách trong góc sân trường, Minh cảm thấy vô cùng cô độc và không thể tự vệ hay xoay xở được. Tâm trạng bất lực này gọi là gì?",
+        options: [
+          { key: "A", text: "cheerful" },
+          { key: "B", text: "hopeful" },
+          { key: "C", text: "fearless" },
+          { key: "D", text: "helpless" }
+        ],
+        correct: "D",
+        explanation: "<b>Đáp án đúng: D. helpless</b> (/ˈhelp.ləs/) — bất lực, không thể tự vệ, cô độc không nơi nương tựa.<br>• <i>helpless</i> thể hiện trạng thái mất đi quyền kiểm soát, không tự giúp được bản thân trong tình thế khó khăn.<br>• A. <i>cheerful</i>: vui vẻ, lạc quan.<br>• B. <i>hopeful</i>: đầy hy vọng.<br>• C. <i>fearless</i>: không biết sợ hãi, dũng cảm."
+      },
+      {
+        id: 9,
+        section: "PHẦN I: TỪ VỰNG TRẢI NGHIỆM & THIÊN NHIÊN (CÂU 01 - 10)",
+        sectionBadge: "Scavenger Hunt • Nhận diện ngữ cảnh",
+        question: "Trong buổi tối giao lưu tại nhà rông Tây Nguyên, du khách cùng nắm tay các cô gái vùng cao nhảy múa quanh đống lửa theo nhịp cồng chiêng rộn rã. Hoạt động văn hóa này gọi là gì?",
+        options: [
+          { key: "A", text: "tribal dance" },
+          { key: "B", text: "street magic" },
+          { key: "C", text: "modern ballet" },
+          { key: "D", text: "circus show" }
+        ],
+        correct: "A",
+        explanation: "<b>Đáp án đúng: A. tribal dance</b> (/ˈtraɪ.bəl dɑːns/) — điệu múa truyền thống bộ tộc / dân tộc bản địa.<br>• <i>tribal dance</i> là các vũ điệu dân gian nghi lễ hoặc lễ hội của các cộng đồng buôn làng.<br>• B. <i>street magic</i>: ảo thuật đường phố.<br>• C. <i>modern ballet</i>: múa ba-lê đương đại.<br>• D. <i>circus show</i>: biểu diễn xiếc."
+      },
+      {
+        id: 10,
+        section: "PHẦN I: TỪ VỰNG TRẢI NGHIỆM & THIÊN NHIÊN (CÂU 01 - 10)",
+        sectionBadge: "Scavenger Hunt • Nhận diện ngữ cảnh",
+        question: "Để bảo vệ môi trường, trường học tổ chức một chuyến đi dã ngoại vào rừng nguyên sinh nhằm giáo dục học sinh về tình yêu thiên nhiên và giảm thiểu rác thải nhựa. Loại hình du lịch này gọi là gì?",
+        options: [
+          { key: "A", text: "cruise trip" },
+          { key: "B", text: "eco-tour" },
+          { key: "C", text: "shopping tour" },
+          { key: "D", text: "luxury resort" }
+        ],
+        correct: "B",
+        explanation: "<b>Đáp án đúng: B. eco-tour</b> (/ˈiː.kəʊ tʊər/) — chuyến du lịch sinh thái.<br>• <i>eco-tour</i> (du lịch sinh thái) hướng tới khám phá tự nhiên gắn liền với trách nhiệm bảo vệ môi trường sinh quyển.<br>• A. <i>cruise trip</i>: chuyến nghỉ dưỡng du thuyền.<br>• C. <i>shopping tour</i>: tour mua sắm.<br>• D. <i>luxury resort</i>: khu nghỉ dưỡng xa xỉ."
+      },
+      {
+        id: 11,
+        section: "PHẦN II: TỪ VỰNG CẢM XÚC, KỸ NĂNG & KỶ NIỆM (CÂU 11 - 22)",
+        sectionBadge: "Scavenger Hunt • Vận dụng thực tế",
+        question: "Chuyến tham quan thực tế toàn bộ các khu giảng đường, thư viện hiện đại và ký túc xá rộng lớn của trường Đại học Cần Thơ đã truyền cảm hứng lớn cho các bạn lớp 9. Không gian trường học này gọi là gì?",
+        options: [
+          { key: "A", text: "village" },
+          { key: "B", text: "factory" },
+          { key: "C", text: "campus" },
+          { key: "D", text: "market" }
+        ],
+        correct: "C",
+        explanation: "<b>Đáp án đúng: C. campus</b> (/ˈkæm.pəs/) — khuôn viên trường học / đại học.<br>• <i>campus</i> bao gồm toàn bộ diện tích đất đai và các tòa nhà học tập, sinh hoạt, ký túc xá của một viện đại học.<br>• A. <i>village</i>: ngôi làng.<br>• B. <i>factory</i>: nhà xưởng sản xuất.<br>• D. <i>market</i>: khu chợ."
+      },
+      {
+        id: 12,
+        section: "PHẦN II: TỪ VỰNG CẢM XÚC, KỸ NĂNG & KỶ NIỆM (CÂU 11 - 22)",
+        sectionBadge: "Scavenger Hunt • Vận dụng thực tế",
+        question: "Màn trình diễn ảo thuật và xiếc ánh sáng tại đêm gala nghệ thuật quốc tế đã mang lại sự thành công rực rỡ khiến toàn bộ khán giả đứng dậy vỗ tay vang dội. Màn biểu diễn này được gọi là gì?",
+        options: [
+          { key: "A", text: "quarrel" },
+          { key: "B", text: "accident" },
+          { key: "C", text: "problem" },
+          { key: "D", text: "performance" }
+        ],
+        correct: "D",
+        explanation: "<b>Đáp án đúng: D. performance</b> (/pəˈfɔː.məns/) — buổi biểu diễn, màn trình diễn nghệ thuật.<br>• <i>performance</i> là việc trình diễn các tiết mục sân khấu, âm nhạc, ảo thuật trước công chúng.<br>• A. <i>quarrel</i>: cuộc cãi vã to tiếng.<br>• B. <i>accident</i>: tai nạn.<br>• C. <i>problem</i>: vấn đề nan giải."
+      },
+      {
+        id: 13,
+        section: "PHẦN II: TỪ VỰNG CẢM XÚC, KỸ NĂNG & KỶ NIỆM (CÂU 11 - 22)",
+        sectionBadge: "Scavenger Hunt • Vận dụng thực tế",
+        question: "Được cô giáo giao trọng trách làm nhóm trưởng, bạn Mai đã chủ động lắng nghe ý kiến mọi người và tự tin đưa ra giải pháp giải quyết tranh cãi. Phẩm chất đáng khen này là gì?",
+        options: [
+          { key: "A", text: "confidence" },
+          { key: "B", text: "selfishness" },
+          { key: "C", text: "laziness" },
+          { key: "D", text: "shyness" }
+        ],
+        correct: "A",
+        explanation: "<b>Đáp án đúng: A. confidence</b> (/ˈkɒn.fɪ.dəns/) — sự tự tin, bản lĩnh vững vàng.<br>• <i>confidence</i> là niềm tin vào phẩm chất và khả năng giải quyết vấn đề của bản thân.<br>• B. <i>selfishness</i>: tính ích kỷ.<br>• C. <i>laziness</i>: thói lười biếng.<br>• D. <i>shyness</i>: sự e dè, nhút nhát."
+      },
+      {
+        id: 14,
+        section: "PHẦN II: TỪ VỰNG CẢM XÚC, KỸ NĂNG & KỶ NIỆM (CÂU 11 - 22)",
+        sectionBadge: "Scavenger Hunt • Vận dụng thực tế",
+        question: "Dưới làn nước biển trong vắt của vịnh Hạ Long, các thợ lặn nhặt được một chiếc bình gốm cổ nằm sâu dưới đáy cát giữa những đàn cá bơi lội. Vị trí đáy biển này gọi là gì?",
+        options: [
+          { key: "A", text: "summit" },
+          { key: "B", text: "seabed" },
+          { key: "C", text: "cloud" },
+          { key: "D", text: "cliff" }
+        ],
+        correct: "B",
+        explanation: "<b>Đáp án đúng: B. seabed</b> (/ˈsiː.bed/) — đáy biển, thềm đáy đại dương.<br>• <i>seabed</i> (hoặc <i>ocean floor</i>) là bề mặt đáy biển sâu dưới làn nước.<br>• A. <i>summit</i>: đỉnh chóp núi cao nhất.<br>• C. <i>cloud</i>: đám mây trên trời.<br>• D. <i>cliff</i>: vách đá cheo leo sát biển."
+      },
+      {
+        id: 15,
+        section: "PHẦN II: TỪ VỰNG CẢM XÚC, KỸ NĂNG & KỶ NIỆM (CÂU 11 - 22)",
+        sectionBadge: "Scavenger Hunt • Vận dụng thực tế",
+        question: "Người hướng dẫn viên đưa cả đoàn vào rừng sâu hoang sơ để tìm hiểu các dấu vết động vật và khám phá một hang động đá vôi mới. Hành động tìm tòi, khám phá này gọi là gì?",
+        options: [
+          { key: "A", text: "destroy" },
+          { key: "B", text: "forget" },
+          { key: "C", text: "explore" },
+          { key: "D", text: "conceal" }
+        ],
+        correct: "C",
+        explanation: "<b>Đáp án đúng: C. explore</b> (/ɪkˈsplɔːr/) — khám phá, thám hiểm, tìm tòi.<br>• <i>explore</i> là hành động du hành, khảo sát để tìm hiểu kỹ một địa điểm hoặc hiện tượng chưa biết.<br>• A. <i>destroy</i>: phá hủy, tiêu hủy.<br>• B. <i>forget</i>: quên bẵng.<br>• D. <i>conceal</i>: che giấu, bưng bít."
+      },
+      {
+        id: 16,
+        section: "PHẦN II: TỪ VỰNG CẢM XÚC, KỸ NĂNG & KỶ NIỆM (CÂU 11 - 22)",
+        sectionBadge: "Scavenger Hunt • Vận dụng thực tế",
+        question: "Khi nghe bạn kể về hoàn cảnh khó khăn vượt lên nghịch cảnh của các em nhỏ mồ côi vùng bão lũ, nhiều bạn trong lớp đã không cầm được nước mắt vì quá nghẹn ngào. Câu chuyện này mang tính chất gì?",
+        options: [
+          { key: "A", text: "funny" },
+          { key: "B", text: "terrifying" },
+          { key: "C", text: "noisy" },
+          { key: "D", text: "touching" }
+        ],
+        correct: "D",
+        explanation: "<b>Đáp án đúng: D. touching</b> (/ˈtʌtʃ.ɪŋ/) — gây xúc động sâu sắc, nghẹn ngào, lay động lòng người.<br>• <i>touching</i> đồng nghĩa với <i>moving</i>, gợi lên cảm xúc đồng cảm và trắc ẩn thương cảm sâu xa.<br>• A. <i>funny</i>: buồn cười, khôi hài.<br>• B. <i>terrifying</i>: kinh hoàng, làm khiếp sợ.<br>• C. <i>noisy</i>: ầm ĩ, náo loạn."
+      },
+      {
+        id: 17,
+        section: "PHẦN II: TỪ VỰNG CẢM XÚC, KỸ NĂNG & KỶ NIỆM (CÂU 11 - 22)",
+        sectionBadge: "Scavenger Hunt • Vận dụng thực tế",
+        question: "Được trang bị kính lặn có ống thở và áo phao, Tuấn thích thú úp mặt xuống làn nước biển xanh biếc để ngắm nhìn đàn cá hề bơi quanh rạn san hô. Môn thể thao dưới nước này gọi là gì?",
+        options: [
+          { key: "A", text: "snorkelling" },
+          { key: "B", text: "ice-skating" },
+          { key: "C", text: "rock-climbing" },
+          { key: "D", text: "skateboarding" }
+        ],
+        correct: "A",
+        explanation: "<b>Đáp án đúng: A. snorkelling</b> (/ˈsnɔː.kəl.ɪŋ/) — môn lặn có ống thở trên mặt nước.<br>• <i>snorkelling</i> là môn bơi lặn ngắm san hô bằng ống thở (snorkel) và kính lặn bơi sát mặt nước biển nông.<br>• B. <i>ice-skating</i>: trượt băng nghệ thuật.<br>• C. <i>rock-climbing</i>: leo núi đá dựng đứng.<br>• D. <i>skateboarding</i>: trượt ván đường phố."
+      },
+      {
+        id: 18,
+        section: "PHẦN II: TỪ VỰNG CẢM XÚC, KỸ NĂNG & KỶ NIỆM (CÂU 11 - 22)",
+        sectionBadge: "Scavenger Hunt • Vận dụng thực tế",
+        question: "Đội tuyển bóng đá của lớp ghi bàn thắng quyết định ở giây cuối cùng của trận chung kết gay cấn, đem lại cảm xúc vỡ òa phấn khích tột độ cho toàn thể cổ động viên. Tính chất kịch tính này là gì?",
+        options: [
+          { key: "A", text: "sleepy" },
+          { key: "B", text: "thrilling" },
+          { key: "C", text: "monotonous" },
+          { key: "D", text: "dull" }
+        ],
+        correct: "B",
+        explanation: "<b>Đáp án đúng: B. thrilling</b> (/ˈθrɪl.ɪŋ/) — ly kỳ, kịch tính, thót tim, đầy hồi hộp gay cấn.<br>• <i>thrilling</i> thể hiện sự căng thẳng tột đỉnh dẫn đến niềm vui sướng nghẹt thở khi đạt kết quả mong đợi.<br>• A. <i>sleepy</i>: buồn ngủ, lờ đờ.<br>• C. <i>monotonous</i>: đều đều, đơn điệu.<br>• D. <i>dull</i>: tẻ nhạt, vô vị."
+      },
+      {
+        id: 19,
+        section: "PHẦN II: TỪ VỰNG CẢM XÚC, KỸ NĂNG & KỶ NIỆM (CÂU 11 - 22)",
+        sectionBadge: "Scavenger Hunt • Vận dụng thực tế",
+        question: "Bác sĩ kiểm tra và nhận thấy cơ thể bạn nhỏ bị suy nhược và thiếu hụt nghiêm trọng các chất dinh dưỡng thiết yếu do thói quen kén ăn kéo dài. Tình trạng thiếu thốn này gọi là gì?",
+        options: [
+          { key: "A", text: "excess" },
+          { key: "B", text: "abundance" },
+          { key: "C", text: "lack" },
+          { key: "D", text: "wealth" }
+        ],
+        correct: "C",
+        explanation: "<b>Đáp án đúng: C. lack</b> (/læk/) — sự thiếu hụt, khan hiếm, không có đủ.<br>• Cụm từ thông dụng: <i>a lack of + Noun</i> (sự thiếu thốn chất dinh dưỡng, kiến thức, kỹ năng...).<br>• A. <i>excess</i>: sự dư thừa quá mức.<br>• B. <i>abundance</i>: sự dồi dào, phong phú thừa thãi.<br>• D. <i>wealth</i>: sự giàu sang, của cải vật chất."
+      },
+      {
+        id: 20,
+        section: "PHẦN II: TỪ VỰNG CẢM XÚC, KỸ NĂNG & KỶ NIỆM (CÂU 11 - 22)",
+        sectionBadge: "Scavenger Hunt • Vận dụng thực tế",
+        question: "Chiều tà trên đỉnh Fansipan, biển mây cuồn cuộn phản chiếu ánh hoàng hôn đỏ rực tạo nên một cảnh tượng thiên nhiên tráng lệ, kỳ vĩ khiến ai nấy đều trầm trồ. Cảnh tượng này được khen ngợi là gì?",
+        options: [
+          { key: "A", text: "dirty" },
+          { key: "B", text: "trivial" },
+          { key: "C", text: "ugly" },
+          { key: "D", text: "spectacular" }
+        ],
+        correct: "D",
+        explanation: "<b>Đáp án đúng: D. spectacular</b> (/spekˈtæk.jə.lər/) — ngoạn mục, tráng lệ, kỳ vĩ và choáng ngợp.<br>• <i>spectacular</i> thường dùng cho các cảnh sắc thiên nhiên bao la, kỳ vĩ vượt trội làm mãn nhãn người xem.<br>• A. <i>dirty</i>: dơ bẩn, lem luốc.<br>• B. <i>trivial</i>: vụn vặt, không đáng kể.<br>• C. <i>ugly</i>: xấu xí."
+      },
+      {
+        id: 21,
+        section: "PHẦN II: TỪ VỰNG CẢM XÚC, KỸ NĂNG & KỶ NIỆM (CÂU 11 - 22)",
+        sectionBadge: "Scavenger Hunt • Vận dụng thực tế",
+        question: "Bạn bè cùng trang lứa và cùng lớp học có ảnh hưởng rất lớn đến thói quen và suy nghĩ của tuổi thanh thiếu niên. Nhóm bạn đồng trang lứa này trong tiếng Anh gọi là gì?",
+        options: [
+          { key: "A", text: "peers" },
+          { key: "B", text: "ancestors" },
+          { key: "C", text: "toddlers" },
+          { key: "D", text: "strangers" }
+        ],
+        correct: "A",
+        explanation: "<b>Đáp án đúng: A. peers</b> (/pɪəz/) — bạn bè đồng lứa, người cùng trang lứa / địa vị.<br>• <i>peer group</i> là nhóm bạn cùng tuổi; <i>peer pressure</i> là áp lực đồng trang lứa.<br>• B. <i>ancestors</i>: tổ tiên tiền nhân.<br>• C. <i>toddlers</i>: em bé chập chững biết đi.<br>• D. <i>strangers</i>: người lạ."
+      },
+      {
+        id: 22,
+        section: "PHẦN II: TỪ VỰNG CẢM XÚC, KỸ NĂNG & KỶ NIỆM (CÂU 11 - 22)",
+        sectionBadge: "Scavenger Hunt • Vận dụng thực tế",
+        question: "Buổi lễ bế giảng năm học với những giọt nước mắt chia tay, những cái ôm siết chặt và lời chúc tốt đẹp của thầy cô sẽ mãi là một kỷ niệm không bao giờ phai mờ. Kỷ niệm này có tính chất gì?",
+        options: [
+          { key: "A", text: "temporary" },
+          { key: "B", text: "memorable" },
+          { key: "C", text: "meaningless" },
+          { key: "D", text: "worthless" }
+        ],
+        correct: "B",
+        explanation: "<b>Đáp án đúng: B. memorable</b> (/ˈmem.ər.ə.bəl/) — đáng nhớ, khó quên, khắc sâu trong tâm trí.<br>• <i>memorable</i> chỉ những trải nghiệm sâu sắc để lại dấu ấn tinh thần tích cực theo thời gian.<br>• A. <i>temporary</i>: nhất thời, tạm bợ.<br>• C. <i>meaningless</i>: vô nghĩa.<br>• D. <i>worthless</i>: vô giá trị, không có ích."
+      }
+    ];
+
+    const MA_DE = "ĐỀ 901";
+    const TEN_BAI_THI = "ĐỀ 901 — Thu hoạch Buổi 1 (Unit 5: Our Experiences — Tiếng Anh 9)";
+    const URL_NHAN_DIEM = "https://script.google.com/macros/s/AKfycbywF3afxl8E2_c8cKkfPC7FjLO-2kTFIlcSgJftZT4dyRraswwPlZ8zcFw725S4Mwx_/exec";
+
+    let userAnswers = {};
+    let isSubmitted = false;
+    let timeSpentSeconds = 0;
+    let timerInterval = null;
+    const TOTAL_SECONDS = 10 * 60; // 10 phút = 600 giây
+    let secondsLeft = TOTAL_SECONDS;
+
+    function startTimer() {
+      const timerDisplay = document.getElementById('timerDisplay');
+      const timerBadge = document.getElementById('timerBadge');
+
+      timerInterval = setInterval(() => {
+        if (isSubmitted) {
+          clearInterval(timerInterval);
+          return;
+        }
+
+        timeSpentSeconds++;
+        secondsLeft--;
+
+        if (secondsLeft <= 0) {
+          clearInterval(timerInterval);
+          timerDisplay.innerText = "00:00";
+          alert('Đã hết 10 phút làm bài! Hệ thống sẽ tự động nộp bài.');
+          submitExam(true);
+          return;
+        }
+
+        const mins = Math.floor(secondsLeft / 60);
+        const secs = secondsLeft % 60;
+        timerDisplay.innerText = `${mins < 10 ? '0' : ''}${mins}:${secs < 10 ? '0' : ''}${secs}`;
+
+        if (secondsLeft <= 120) {
+          timerBadge.classList.add('warning');
+        }
+      }, 1000);
+    }
+
+    function renderQuestions() {
+      const container = document.getElementById('questionsContainer');
+      let html = '';
+      let currentSection = '';
+
+      QUESTIONS_DATA.forEach((q, idx) => {
+        if (q.section !== currentSection) {
+          currentSection = q.section;
+          html += `
+            <div class="section-header">
+              <h3 class="section-title">${currentSection}</h3>
+              <span class="section-badge">${q.sectionBadge}</span>
+            </div>
+          `;
+        }
+
+        const qNum = idx + 1;
+        const qNumStr = qNum < 10 ? '0' + qNum : qNum;
+
+        const optionsHtml = q.options.map(opt => `
+          <label class="option-label" id="opt_${q.id}_${opt.key}" onclick="selectAnswer(${q.id}, '${opt.key}')">
+            <input type="radio" name="question_${q.id}" value="${opt.key}" id="radio_${q.id}_${opt.key}">
+            <span class="opt-letter">${opt.key}.</span>
+            <span class="opt-text">${opt.text}</span>
+          </label>
+        `).join('');
+
+        html += `
+          <div class="q-card" id="card_${q.id}">
+            <div class="q-header">
+              <span class="q-num">CÂU ${qNumStr}</span>
+              <div class="q-text">${q.question}</div>
+            </div>
+            <div class="options-grid">
+              ${optionsHtml}
+            </div>
+            <div class="explanation-box" id="exp_${q.id}">
+              <div class="exp-header">
+                <span>💡</span>
+                <span>GIẢI THÍCH CHI TIẾT & HƯỚNG DẪN TƯ DUY:</span>
+              </div>
+              <div class="exp-content">${q.explanation}</div>
+            </div>
+          </div>
+        `;
+      });
+
+      container.innerHTML = html;
+    }
+
+    function selectAnswer(qId, key) {
+      if (isSubmitted) return;
+
+      userAnswers[qId] = key;
+      const radio = document.getElementById(`radio_${qId}_${key}`);
+      if (radio) radio.checked = true;
+
+      const q = QUESTIONS_DATA.find(item => item.id === qId);
+      if (q) {
+        q.options.forEach(opt => {
+          const label = document.getElementById(`opt_${qId}_${opt.key}`);
+          if (label) {
+            if (opt.key === key) {
+              label.classList.add('selected');
+            } else {
+              label.classList.remove('selected');
+            }
+          }
+        });
+      }
+
+      updateProgress();
+    }
+
+    function updateProgress() {
+      const answeredCount = Object.keys(userAnswers).length;
+      const totalCount = QUESTIONS_DATA.length;
+      const pct = Math.round((answeredCount / totalCount) * 100);
+
+      document.getElementById('progressInfo').innerText = `Đã trả lời: ${answeredCount} / ${totalCount} câu`;
+      document.getElementById('progressBar').style.width = `${pct}%`;
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toastMsg');
+      toast.innerText = msg;
+      toast.style.display = 'block';
+      setTimeout(() => { toast.style.display = 'none'; }, 3500);
+    }
+
+    function submitExam(isAuto = false) {
+      if (isSubmitted) return;
+
+      const nameInput = document.getElementById('studentName');
+      const classSelect = document.getElementById('studentClass');
+      let name = nameInput.value.trim();
+      const studentClass = classSelect.value;
+
+      if (!name && !isAuto) {
+        alert('Vui lòng nhập đầy đủ Họ và Tên của em trước khi nộp bài!');
+        nameInput.focus();
+        return;
+      }
+      if (!name && isAuto) {
+        name = "Học sinh chưa điền tên";
+      }
+
+      const answeredCount = Object.keys(userAnswers).length;
+      if (!isAuto && answeredCount < QUESTIONS_DATA.length) {
+        const confirmSubmit = confirm(`Em mới hoàn thành ${answeredCount} / ${QUESTIONS_DATA.length} câu hỏi. Em có chắc chắn muốn nộp bài ngay bây giờ không?`);
+        if (!confirmSubmit) return;
+      }
+
+      isSubmitted = true;
+      clearInterval(timerInterval);
+
+      // Disable inputs
+      nameInput.readOnly = true;
+      classSelect.disabled = true;
+
+      // Grade calculation
+      let correctCount = 0;
+      QUESTIONS_DATA.forEach(q => {
+        const userChoice = userAnswers[q.id];
+        const card = document.getElementById(`card_${q.id}`);
+        const exp = document.getElementById(`exp_${q.id}`);
+
+        if (userChoice === q.correct) {
+          correctCount++;
+          card.classList.add('correct');
+        } else {
+          card.classList.add('incorrect');
+        }
+
+        q.options.forEach(opt => {
+          const label = document.getElementById(`opt_${q.id}_${opt.key}`);
+          if (opt.key === q.correct) {
+            label.classList.add('is-correct');
+          } else if (opt.key === userChoice) {
+            label.classList.add('is-wrong');
+          }
+        });
+
+        exp.classList.add('show');
+      });
+
+      // Score on 10.0 scale: (correctCount / 22) * 10
+      const scoreNum = ((correctCount / QUESTIONS_DATA.length) * 10);
+      const score = scoreNum.toFixed(2);
+      const percent = Math.round((correctCount / QUESTIONS_DATA.length) * 100);
+
+      let rank = "Cần cố gắng";
+      if (scoreNum >= 8.5) rank = "Xuất sắc";
+      else if (scoreNum >= 7.0) rank = "Giỏi";
+      else if (scoreNum >= 5.0) rank = "Khá";
+
+      const minsSpent = Math.floor(timeSpentSeconds / 60);
+      const secsSpent = timeSpentSeconds % 60;
+      const timeSpentStr = `${minsSpent} phút ${secsSpent} giây`;
+
+      // Update Modal
+      document.getElementById('modalScore').innerText = score;
+      document.getElementById('modalGreeting').innerText = `Chúc mừng em ${name}!`;
+      document.getElementById('statCorrect').innerText = `${correctCount} / ${QUESTIONS_DATA.length} câu`;
+      document.getElementById('statPercent').innerText = `${percent}%`;
+      document.getElementById('statTime').innerText = timeSpentStr;
+      document.getElementById('statRank').innerText = rank;
+
+      document.getElementById('scoreModal').classList.add('open');
+
+      // Update Submit button
+      const submitBtn = document.getElementById('submitBtn');
+      submitBtn.innerText = "ĐÃ NỘP BÀI";
+      submitBtn.style.opacity = "0.6";
+      submitBtn.disabled = true;
+
+      // Send to Google Sheets / Google Drive
+      const payload = {
+        tenHocSinh: name,
+        hoTenHocSinh: name,
+        hoTen: name,
+        hoten: name,
+        ten: name,
+        name: name,
+        studentName: name,
+        'Họ Tên Học Sinh': name,
+        'Họ và Tên': name,
+
+        lopHoc: studentClass,
+        lop: studentClass,
+        studentClass: studentClass,
+        class: studentClass,
+        'Lớp': studentClass,
+
+        tenBaiHoc: TEN_BAI_THI,
+        tenBai: TEN_BAI_THI,
+        baiHoc: TEN_BAI_THI,
+        lesson: TEN_BAI_THI,
+        title: TEN_BAI_THI,
+        examName: TEN_BAI_THI,
+        'Tên bài học': TEN_BAI_THI,
+        'Tên bài': TEN_BAI_THI,
+
+        diemSo: score,
+        diem: score,
+        score: score,
+        point: score,
+        'Điểm Số': score,
+        'Điểm': score,
+
+        soCauDung: correctCount,
+        tongSoCau: QUESTIONS_DATA.length,
+        so_cau_dung: `${correctCount}/${QUESTIONS_DATA.length}`,
+
+        thoiGianNop: new Date().toLocaleString('vi-VN'),
+        thoiGian: new Date().toLocaleString('vi-VN'),
+        timestamp: new Date().toISOString(),
+        'Thời gian nộp': new Date().toLocaleString('vi-VN')
+      };
+
+      try {
+        const queryParams = new URLSearchParams(payload).toString();
+        const fullUrl = `${URL_NHAN_DIEM}?${queryParams}`;
+
+        fetch(fullUrl, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        }).then(() => {
+          showToast('✅ Điểm thi đã được tự động lưu về Google Drive thành công!');
+        }).catch(err => {
+          console.warn('Fetch fallback to sendBeacon:', err);
+          try {
+            if (navigator.sendBeacon) {
+              navigator.sendBeacon(fullUrl, JSON.stringify(payload));
+            }
+          } catch(e) {}
+          showToast('✅ Đã nộp bài thi thành công!');
+        });
+      } catch (err) {
+        console.error('Error submitting payload:', err);
+      }
+    }
+
+    function closeModalAndReview() {
+      document.getElementById('scoreModal').classList.remove('open');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderQuestions();
+      startTimer();
+    });
+  </script>
+</body>
+</html>
