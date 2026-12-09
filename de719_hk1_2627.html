@@ -1,0 +1,1636 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ĐỀ 09 (MÃ ĐỀ: 719) — KIỂM TRA HỌC KỲ I TIẾNG ANH 7 (GLOBAL SUCCESS)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0d9488;
+      --primary-dark: #0f766e;
+      --primary-light: #ccfbf1;
+      --secondary: #0f172a;
+      --accent: #dc2626;
+      --success: #16a34a;
+      --warning: #f59e0b;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --radius: 14px;
+      --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.07), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+      --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 96px;
+    }
+    .top-bar {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
+      display: flex; justify-content: space-between; align-items: center;
+      box-shadow: var(--shadow);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-logo {
+      width: 42px; height: 42px;
+      background: linear-gradient(135deg, var(--primary), #059669);
+      color: white; border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Lexend', sans-serif;
+      font-weight: 800; font-size: 16px; letter-spacing: 0.5px;
+    }
+    .brand-info h2 { font-size: 15px; font-weight: 800; color: var(--secondary); line-height: 1.2; }
+    .brand-info p { font-size: 12px; color: var(--text-muted); }
+    .timer-badge {
+      display: flex; align-items: center; gap: 8px;
+      background: #fef2f2; border: 1.5px solid #fecaca; color: var(--accent);
+      padding: 8px 16px; border-radius: 30px;
+      font-weight: 700; font-size: 16px; font-family: 'Lexend', monospace;
+    }
+    .timer-badge.warning {
+      background: #fef3c7; border-color: #fde68a; color: #b45309;
+      animation: pulse 1s infinite;
+    }
+    @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+
+    .container { max-width: 920px; margin: 24px auto; padding: 0 20px; }
+    .hero-card {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: white; padding: 30px 32px; border-radius: var(--radius);
+      box-shadow: var(--shadow-lg); margin-bottom: 24px; position: relative; overflow: hidden;
+    }
+    .hero-card::after {
+      content: ""; position: absolute; top: -40px; right: -40px; width: 200px; height: 200px;
+      background: radial-gradient(circle, rgba(13,148,136,0.35) 0%, rgba(0,0,0,0) 70%); border-radius: 50%;
+    }
+    .hero-tag {
+      display: inline-block; background: rgba(13, 148, 136, 0.25); border: 1px solid var(--primary);
+      color: #5eead4; font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 20px;
+      text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 12px;
+    }
+    .hero-title { font-family: 'Lexend', sans-serif; font-size: 23px; font-weight: 700; margin-bottom: 8px; line-height: 1.35; }
+    .hero-desc { font-size: 13.5px; color: #cbd5e1; margin-bottom: 20px; max-width: 740px; }
+
+    .student-form {
+      background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 16px 20px; border-radius: 12px;
+      display: grid; grid-template-columns: 2fr 1fr; gap: 16px; position: relative; z-index: 1;
+    }
+    .form-group label {
+      display: block; font-size: 11.5px; font-weight: 700; color: #94a3b8;
+      margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.5px;
+    }
+    .form-control {
+      width: 100%; padding: 10px 14px; background: white; border: 1px solid var(--border);
+      border-radius: 8px; font-family: inherit; font-size: 14px; color: var(--secondary); font-weight: 600;
+    }
+    .form-control:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(13,148,136,0.25); }
+
+    .audio-card {
+      background: #ffffff; border: 1.5px solid #99f6e4; border-left: 5px solid var(--primary);
+      border-radius: var(--radius); padding: 18px 22px; margin: 16px 0 20px 0;
+      box-shadow: var(--shadow); display: flex; align-items: center; gap: 18px;
+    }
+    .audio-icon {
+      width: 48px; height: 48px; background: var(--primary-light); color: var(--primary-dark);
+      border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0;
+    }
+    .audio-content { flex-grow: 1; }
+    .audio-content h4 { font-size: 14.5px; font-weight: 800; color: var(--primary-dark); margin-bottom: 3px; text-transform: uppercase; }
+    .audio-content p { font-size: 12.5px; color: var(--text-muted); margin-bottom: 8px; line-height: 1.45; }
+    audio { width: 100%; height: 38px; border-radius: 20px; }
+
+    .section-header {
+      background: linear-gradient(135deg, #f0fdfa 0%, #e6fffa 100%);
+      border-left: 5px solid var(--primary); padding: 14px 20px; border-radius: 8px;
+      margin: 28px 0 16px 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+    }
+    .section-title { font-family: 'Lexend', sans-serif; font-size: 15.5px; font-weight: 700; color: var(--primary-dark); text-transform: uppercase; }
+    .section-badge {
+      font-size: 12px; font-weight: 700; color: var(--primary-dark); background: white;
+      padding: 4px 12px; border-radius: 20px; border: 1px solid rgba(13, 148, 136, 0.25);
+    }
+
+    .passage-box {
+      background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #3b82f6;
+      padding: 18px 22px; border-radius: 10px; margin-bottom: 18px; font-size: 14.8px; line-height: 1.72;
+    }
+    .notice-box {
+      background: #fffbeb; border: 1.5px dashed #f59e0b; padding: 14px 18px;
+      border-radius: 10px; margin: 12px 0 16px 0; text-align: center;
+    }
+
+    .q-card {
+      background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 20px 24px; margin-bottom: 16px; box-shadow: var(--shadow); transition: all 0.2s;
+    }
+    .q-card:hover { border-color: #cbd5e1; box-shadow: 0 6px 12px -2px rgb(0 0 0 / 0.08); }
+    .q-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
+    .q-num {
+      background: var(--secondary); color: white; font-family: 'Lexend', sans-serif;
+      font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 6px; flex-shrink: 0; margin-top: 2px;
+    }
+    .q-text { font-size: 15px; font-weight: 700; color: var(--secondary); line-height: 1.55; flex-grow: 1; }
+    .arrangement-box {
+      margin-top: 10px; padding: 12px 16px; background: #f8fafc;
+      border: 1.5px solid #cbd5e1; border-left: 4px solid var(--primary);
+      border-radius: 8px; font-weight: 500; color: #334155; font-size: 14.5px; line-height: 1.65;
+    }
+    .arr-item { margin-bottom: 5px; }
+    .arr-item:last-child { margin-bottom: 0; }
+    .arr-item b { color: var(--primary-dark); font-weight: 700; margin-right: 6px; }
+
+    .options-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .option-label {
+      display: flex; align-items: center; padding: 12px 16px; background: #f8fafc;
+      border: 1.5px solid var(--border); border-radius: 10px; cursor: pointer;
+      font-size: 14.5px; transition: all 0.15s ease-in-out; user-select: none;
+    }
+    .option-label:hover { background: #f1f5f9; border-color: #94a3b8; }
+    .option-label input[type="radio"] { margin-right: 12px; width: 18px; height: 18px; accent-color: var(--primary); flex-shrink: 0; }
+    .option-label.selected { background: #f0fdfa; border-color: var(--primary); color: var(--primary-dark); font-weight: 600; }
+
+    .q-card.correct { border-color: var(--success); background: #f0fdf4; }
+    .q-card.incorrect { border-color: var(--accent); background: #fef2f2; }
+    .option-label.is-correct { background: #dcfce7 !important; border-color: var(--success) !important; color: #14532d !important; font-weight: 700 !important; }
+    .option-label.is-wrong { background: #fee2e2 !important; border-color: var(--accent) !important; color: #7f1d1d !important; text-decoration: line-through; }
+    .explanation-box {
+      margin-top: 14px; padding: 12px 16px; background: white; border-radius: 8px;
+      border: 1px solid #e2e8f0; font-size: 13.8px; color: var(--secondary); display: none; line-height: 1.6;
+    }
+    .explanation-box.show { display: block; }
+    .exp-title { font-weight: 700; color: var(--primary-dark); margin-bottom: 4px; }
+
+    .submit-bar {
+      position: fixed; bottom: 0; left: 0; right: 0;
+      background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border); padding: 14px 24px;
+      display: flex; justify-content: space-between; align-items: center;
+      box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.06); z-index: 99;
+    }
+    .progress-info { font-size: 14px; font-weight: 700; color: var(--secondary); }
+    .progress-bar-bg { width: 200px; height: 8px; background: #e2e8f0; border-radius: 10px; overflow: hidden; margin-top: 5px; }
+    .progress-bar-fill { height: 100%; background: linear-gradient(90deg, var(--primary), #059669); width: 0%; transition: width 0.3s; }
+    .btn-submit {
+      background: linear-gradient(135deg, var(--primary), #059669); color: white;
+      padding: 12px 32px; border-radius: 10px; border: none; font-size: 15px; font-weight: 800;
+      font-family: 'Lexend', sans-serif; cursor: pointer;
+      box-shadow: 0 4px 10px rgba(13, 148, 136, 0.3); transition: all 0.2s;
+    }
+    .btn-submit:hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(13, 148, 136, 0.4); }
+
+    .modal-overlay {
+      display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(15, 23, 42, 0.72); backdrop-filter: blur(6px);
+      z-index: 200; align-items: center; justify-content: center; padding: 20px;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal-box {
+      background: white; border-radius: 20px; padding: 32px; max-width: 480px; width: 100%;
+      text-align: center; box-shadow: 0 25px 50px -12px rgba(0,0,0,0.3);
+    }
+    .score-circle {
+      width: 124px; height: 124px; border-radius: 50%; margin: 0 auto 16px auto;
+      background: linear-gradient(135deg, var(--primary), #059669);
+      color: white; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      box-shadow: 0 10px 25px rgba(13, 148, 136, 0.35);
+    }
+    .score-circle .val { font-family: 'Lexend', sans-serif; font-size: 34px; font-weight: 800; line-height: 1; }
+    .score-circle .sub { font-size: 12px; opacity: 0.9; margin-top: 4px; }
+    .modal-greeting { font-family: 'Lexend', sans-serif; font-size: 20px; font-weight: 700; color: var(--secondary); margin-bottom: 18px; }
+    .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 22px; }
+    .stat-box { background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+    .stat-label { font-size: 11.5px; color: var(--text-muted); font-weight: 600; text-transform: uppercase; }
+    .stat-value { font-family: 'Lexend', sans-serif; font-size: 16px; font-weight: 700; color: var(--secondary); margin-top: 3px; }
+    .btn-review {
+      width: 100%; background: var(--secondary); color: white; border: none; padding: 13px 20px;
+      border-radius: 10px; font-family: 'Lexend', sans-serif; font-size: 14.5px; font-weight: 700; cursor: pointer;
+    }
+    .btn-review:hover { background: #1e293b; }
+
+    @media (max-width: 640px) {
+      .student-form { grid-template-columns: 1fr; }
+      .top-bar { padding: 10px 14px; }
+      .brand-info h2 { font-size: 13.5px; }
+      .submit-bar { padding: 12px 14px; }
+      .progress-bar-bg { width: 130px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="brand">
+      <div class="brand-logo">STM</div>
+      <div class="brand-info">
+        <h2>Trung tâm Anh ngữ STM — Thầy Nguyễn Hoàng Sơn</h2>
+        <p>Tiếng Anh 7 Global Success • HK1 (Units 1–6) • Đề 09 (Mã đề 719)</p>
+      </div>
+    </div>
+    <div class="timer-badge" id="timerBadge">⏱ <span id="timerDisplay">60:00</span></div>
+  </header>
+
+  <main class="container">
+    <section class="hero-card">
+      <span class="hero-tag">Chuẩn Form Sở GD&amp;ĐT Cần Thơ • 40 Câu • 60 Phút</span>
+      <h1 class="hero-title">ĐỀ 09 (MÃ ĐỀ: 719) — KIỂM TRA HỌC KỲ I TIẾNG ANH 7 (GLOBAL SUCCESS)</h1>
+      <p class="hero-desc">Chủ đề trọng tâm: Sở thích Năng động, Phòng bệnh Mùa lạnh &amp; Nghệ thuật Làm gốm/Làm vườn. Học sinh điền đầy đủ Họ và Tên, chọn Lớp và hoàn thành tất cả 40 câu hỏi trước khi bấm Nộp Bài.</p>
+      <div class="student-form">
+        <div class="form-group">
+          <label for="studentName">Họ và Tên học sinh *</label>
+          <input type="text" id="studentName" class="form-control" placeholder="Nhập họ và tên đầy đủ của em..." autocomplete="name">
+        </div>
+        <div class="form-group">
+          <label for="studentClass">Lớp học</label>
+          <select id="studentClass" class="form-control">
+            <option value="E7">E7 (STM)</option>
+            <option value="E7.1">E7.1</option>
+            <option value="E7.2">E7.2</option>
+            <option value="E7.3">E7.3</option>
+            <option value="7A1">7A1</option>
+            <option value="7A2">7A2</option>
+            <option value="7A3">7A3</option>
+            <option value="7A4">7A4</option>
+            <option value="7A5">7A5</option>
+            <option value="Khác">Lớp 7 khác</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <div id="questionsContainer"></div>
+  </main>
+
+  <div class="submit-bar">
+    <div>
+      <div class="progress-info" id="progressInfo">Đã trả lời: 0 / 40 câu</div>
+      <div class="progress-bar-bg"><div class="progress-bar-fill" id="progressBar"></div></div>
+    </div>
+    <button class="btn-submit" id="submitBtn" onclick="submitExam()">NỘP BÀI THI</button>
+  </div>
+
+  <div class="modal-overlay" id="scoreModal">
+    <div class="modal-box">
+      <div class="score-circle">
+        <div class="val" id="modalScore">0.00</div>
+        <div class="sub">/ 10.0 điểm</div>
+      </div>
+      <div class="modal-greeting" id="modalGreeting">Chúc mừng em!</div>
+      <div class="stats-grid">
+        <div class="stat-box"><div class="stat-label">Số câu đúng</div><div class="stat-value" id="statCorrect">0 / 40</div></div>
+        <div class="stat-box"><div class="stat-label">Độ chính xác</div><div class="stat-value" id="statPercent">0%</div></div>
+        <div class="stat-box"><div class="stat-label">Thời gian làm bài</div><div class="stat-value" id="statTime">0 phút</div></div>
+        <div class="stat-box"><div class="stat-label">Xếp loại</div><div class="stat-value" id="statRank">—</div></div>
+      </div>
+      <button class="btn-review" onclick="closeModalAndReview()">XEM LỜI GIẢI CHI TIẾT 40 CÂU</button>
+    </div>
+  </div>
+
+  <script>
+    const QUESTIONS_DATA = [
+  {
+    "id": 1,
+    "section": "PART A. LISTENING — NGHE HIỂU (2.0 điểm)",
+    "sectionBadge": "2 bài nghe • 8 câu hỏi",
+    "question": "Which days of the week does Tuan have judo practice?",
+    "options": [
+      {
+        "key": "A",
+        "text": "On Mondays and Thursdays"
+      },
+      {
+        "key": "B",
+        "text": "On Tuesdays and Fridays"
+      },
+      {
+        "key": "C",
+        "text": "On Saturdays and Sundays"
+      },
+      {
+        "key": "D",
+        "text": "Every afternoon after school"
+      }
+    ],
+    "correct": "A",
+    "explanation": "<b>Đáp án A.</b> Tuấn nói: 'I have judo practice right after school on Mondays and Thursdays' (thứ Hai và thứ Năm).",
+    "audioTrack": {
+      "title": "🎧 PART 1 — TRACK 1 (Câu 1 – Câu 4)",
+      "desc": "Listen to a conversation between Tuan and Sophie comparing their favourite hobbies. Choose the best answer A, B, C, or D. You will listen TWICE.",
+      "file": "09_De_09_Track_1_Judo_And_Guitar_Hobbies.mp3",
+      "fallbackRaw": "../Audio/De_09_Track_1.mp3"
+    }
+  },
+  {
+    "id": 2,
+    "section": "PART A. LISTENING — NGHE HIỂU (2.0 điểm)",
+    "sectionBadge": "2 bài nghe • 8 câu hỏi",
+    "question": "What belt colour has Tuan earned in judo so far?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A white belt"
+      },
+      {
+        "key": "B",
+        "text": "A yellow belt"
+      },
+      {
+        "key": "C",
+        "text": "A green belt"
+      },
+      {
+        "key": "D",
+        "text": "A black belt"
+      }
+    ],
+    "correct": "C",
+    "explanation": "<b>Đáp án C.</b> Tuấn kể: 'now I've earned my green belt!' (đai xanh lá)."
+  },
+  {
+    "id": 3,
+    "section": "PART A. LISTENING — NGHE HIỂU (2.0 điểm)",
+    "sectionBadge": "2 bài nghe • 8 câu hỏi",
+    "question": "How long is Sophie&#x27;s guitar class every Saturday morning?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ninety minutes"
+      },
+      {
+        "key": "B",
+        "text": "Two hours"
+      },
+      {
+        "key": "C",
+        "text": "Thirty minutes"
+      },
+      {
+        "key": "D",
+        "text": "Sixty minutes"
+      }
+    ],
+    "correct": "A",
+    "explanation": "<b>Đáp án A.</b> Sophie nói: 'I go to a music class every Saturday morning for ninety minutes' (90 phút)."
+  },
+  {
+    "id": 4,
+    "section": "PART A. LISTENING — NGHE HIỂU (2.0 điểm)",
+    "sectionBadge": "2 bài nghe • 8 câu hỏi",
+    "question": "How does playing the guitar help Sophie before school exams?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It makes her run faster in PE class."
+      },
+      {
+        "key": "B",
+        "text": "It helps her memorize History dates faster."
+      },
+      {
+        "key": "C",
+        "text": "It helps her relax when she feels stressed."
+      },
+      {
+        "key": "D",
+        "text": "It helps her earn money from music shows."
+      }
+    ],
+    "correct": "C",
+    "explanation": "<b>Đáp án C.</b> Sophie nói: 'Playing the guitar helps me unwind whenever I feel stressed before school exams' ('unwind' = relax, thư giãn)."
+  },
+  {
+    "id": 5,
+    "section": "PART A. LISTENING — NGHE HIỂU (2.0 điểm)",
+    "sectionBadge": "2 bài nghe • 8 câu hỏi",
+    "question": "Why should students wear a scarf when cycling to school on chilly mornings?",
+    "options": [
+      {
+        "key": "A",
+        "text": "To keep their necks warm"
+      },
+      {
+        "key": "B",
+        "text": "To match their school uniforms"
+      },
+      {
+        "key": "C",
+        "text": "To carry their student ID cards"
+      },
+      {
+        "key": "D",
+        "text": "To protect their faces from sunburn"
+      }
+    ],
+    "correct": "A",
+    "explanation": "<b>Đáp án A.</b> Y tá trường học khuyên: 'wear a scarf to keep your neck warm' (quàng khăn để giữ ấm cổ).",
+    "audioTrack": {
+      "title": "🎧 PART 2 — TRACK 2 (Câu 5 – Câu 8)",
+      "desc": "Listen to a school nurse giving advice on staying healthy during the chilly winter season. Choose the best answer A, B, C, or D. You will listen TWICE.",
+      "file": "09_De_09_Track_2_Winter_Health_Advice.mp3",
+      "fallbackRaw": "../Audio/De_09_Track_2.mp3"
+    }
+  },
+  {
+    "id": 6,
+    "section": "PART A. LISTENING — NGHE HIỂU (2.0 điểm)",
+    "sectionBadge": "2 bài nghe • 8 câu hỏi",
+    "question": "Why is washing hands with soap so important during cold weather?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Because warm water is not available at school"
+      },
+      {
+        "key": "B",
+        "text": "Because cold viruses spread easily through touch"
+      },
+      {
+        "key": "C",
+        "text": "Because soap prevents chapped lips"
+      },
+      {
+        "key": "D",
+        "text": "Because it makes your hands smell like oranges"
+      }
+    ],
+    "correct": "B",
+    "explanation": "<b>Đáp án B.</b> Bài nghe nêu rõ: 'because cold viruses spread very easily through touch' (vi rút cảm lạnh lây lan rất dễ qua tiếp xúc)."
+  },
+  {
+    "id": 7,
+    "section": "PART A. LISTENING — NGHE HIỂU (2.0 điểm)",
+    "sectionBadge": "2 bài nghe • 8 câu hỏi",
+    "question": "Which warm dish is recommended to strengthen your immune system?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cold tuna salad"
+      },
+      {
+        "key": "B",
+        "text": "Iced green tea"
+      },
+      {
+        "key": "C",
+        "text": "Spicy fried chips"
+      },
+      {
+        "key": "D",
+        "text": "Ginger chicken soup"
+      }
+    ],
+    "correct": "D",
+    "explanation": "<b>Đáp án D.</b> Y tá gợi ý: 'eating warm, nutritious meals like ginger chicken soup, steamed vegetables, and vitamin-rich citrus fruits'."
+  },
+  {
+    "id": 8,
+    "section": "PART A. LISTENING — NGHE HIỂU (2.0 điểm)",
+    "sectionBadge": "2 bài nghe • 8 câu hỏi",
+    "question": "What should a student do if they wake up with a fever or a bad cough?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Stay home to rest and drink plenty of warm water"
+      },
+      {
+        "key": "B",
+        "text": "Drink cold soda to soothe their throat"
+      },
+      {
+        "key": "C",
+        "text": "Come to class early to copy homework"
+      },
+      {
+        "key": "D",
+        "text": "Run five kilometres around the school yard"
+      }
+    ],
+    "correct": "A",
+    "explanation": "<b>Đáp án A.</b> Lời khuyên cuối: 'please stay home to rest and drink plenty of warm water instead of coming to class'."
+  },
+  {
+    "id": 9,
+    "section": "PART B. MULTIPLE CHOICE — NGỮ PHÁP, TỪ VỰNG & GIAO TIẾP",
+    "sectionBadge": "Câu 9 – Câu 15",
+    "question": "My grandfather adores ______ gardening in the early morning because fresh air makes him feel joyful.",
+    "options": [
+      {
+        "key": "A",
+        "text": "playing"
+      },
+      {
+        "key": "B",
+        "text": "making"
+      },
+      {
+        "key": "C",
+        "text": "doing"
+      },
+      {
+        "key": "D",
+        "text": "going"
+      }
+    ],
+    "correct": "C",
+    "explanation": "<b>Đáp án C.</b> Cụm động từ cố định Unit 1 (Collocation): 'do gardening' (làm vườn), kết hợp sau 'adore + V-ing' → 'doing'."
+  },
+  {
+    "id": 10,
+    "section": "PART B. MULTIPLE CHOICE — NGỮ PHÁP, TỪ VỰNG & GIAO TIẾP",
+    "sectionBadge": "Câu 9 – Câu 15",
+    "question": "Building cardboard dollhouses is ______ creative ______ making clay pottery.",
+    "options": [
+      {
+        "key": "A",
+        "text": "same / as"
+      },
+      {
+        "key": "B",
+        "text": "different / than"
+      },
+      {
+        "key": "C",
+        "text": "more / as"
+      },
+      {
+        "key": "D",
+        "text": "as / as"
+      }
+    ],
+    "correct": "D",
+    "explanation": "<b>Đáp án D.</b> So sánh bằng (Equality Comparison): 'as + adj + as' (sáng tạo ngang bằng)."
+  },
+  {
+    "id": 11,
+    "section": "PART B. MULTIPLE CHOICE — NGỮ PHÁP, TỪ VỰNG & GIAO TIẾP",
+    "sectionBadge": "Câu 9 – Câu 15",
+    "question": "How ______ hours of sleep does an average seventh-grade student need every night?",
+    "options": [
+      {
+        "key": "A",
+        "text": "many"
+      },
+      {
+        "key": "B",
+        "text": "any"
+      },
+      {
+        "key": "C",
+        "text": "much"
+      },
+      {
+        "key": "D",
+        "text": "some"
+      }
+    ],
+    "correct": "A",
+    "explanation": "<b>Đáp án A.</b> 'hours' là danh từ đếm được số nhiều (Plural Countable Noun) → dùng 'How many'."
+  },
+  {
+    "id": 12,
+    "section": "PART B. MULTIPLE CHOICE — NGỮ PHÁP, TỪ VỰNG & GIAO TIẾP",
+    "sectionBadge": "Câu 9 – Câu 15",
+    "question": "Our yoga club meets ______ 5:00 p.m. ______ the school gym every Tuesday and Friday.",
+    "options": [
+      {
+        "key": "A",
+        "text": "at / in"
+      },
+      {
+        "key": "B",
+        "text": "on / at"
+      },
+      {
+        "key": "C",
+        "text": "in / on"
+      },
+      {
+        "key": "D",
+        "text": "at / on"
+      }
+    ],
+    "correct": "A",
+    "explanation": "<b>Đáp án A.</b> Giới từ thời gian & nơi chốn: 'at 5:00 p.m.' (trước giờ) và 'in the school gym' (bên trong nhà tập)."
+  },
+  {
+    "id": 13,
+    "section": "PART B. MULTIPLE CHOICE — NGỮ PHÁP, TỪ VỰNG & GIAO TIẾP",
+    "sectionBadge": "Câu 9 – Câu 15",
+    "question": "Last Saturday, we ______ three hours making colourful clay bowls at a traditional pottery village.",
+    "options": [
+      {
+        "key": "A",
+        "text": "spend"
+      },
+      {
+        "key": "B",
+        "text": "spending"
+      },
+      {
+        "key": "C",
+        "text": "spent"
+      },
+      {
+        "key": "D",
+        "text": "spends"
+      }
+    ],
+    "correct": "C",
+    "explanation": "<b>Đáp án C.</b> Thì Quá khứ đơn (Past Simple) với 'Last Saturday': quá khứ bất quy tắc của 'spend' là 'spent' ('spend time + V-ing')."
+  },
+  {
+    "id": 14,
+    "section": "PART B. MULTIPLE CHOICE — NGỮ PHÁP, TỪ VỰNG & GIAO TIẾP",
+    "sectionBadge": "Câu 9 – Câu 15",
+    "question": "Khanh: &quot;Do you fancy going jogging around the park with me tomorrow morning?&quot; — Duc: &quot;______&quot;",
+    "options": [
+      {
+        "key": "A",
+        "text": "No, I bought two bottles of mineral water."
+      },
+      {
+        "key": "B",
+        "text": "Sure! Let's meet at the park entrance at six o'clock."
+      },
+      {
+        "key": "C",
+        "text": "Classical music is slower than rock music."
+      },
+      {
+        "key": "D",
+        "text": "My school library is on the third floor."
+      }
+    ],
+    "correct": "B",
+    "explanation": "<b>Đáp án B.</b> Đáp lại lời rủ 'Do you fancy + V-ing?' bằng sự đồng ý kèm giờ hẹn cụ thể: 'Sure! Let's meet at the park entrance at six o'clock.'."
+  },
+  {
+    "id": 15,
+    "section": "PART B. MULTIPLE CHOICE — NGỮ PHÁP, TỪ VỰNG & GIAO TIẾP",
+    "sectionBadge": "Câu 9 – Câu 15",
+    "question": "Doctor: &quot;What seems to be the matter with you, young man?&quot; — Patient: &quot;______&quot;",
+    "options": [
+      {
+        "key": "A",
+        "text": "I love collecting foreign stamps and old coins."
+      },
+      {
+        "key": "B",
+        "text": "I have a terrible sore throat and a slight fever."
+      },
+      {
+        "key": "C",
+        "text": "The exam starts at eight o'clock on Monday."
+      },
+      {
+        "key": "D",
+        "text": "Yes, please give me a bowl of eel soup."
+      }
+    ],
+    "correct": "B",
+    "explanation": "<b>Đáp án B.</b> Bác sĩ hỏi triệu chứng ('What seems to be the matter with you?'), bệnh nhân mô tả triệu chứng: 'I have a terrible sore throat and a slight fever.'."
+  },
+  {
+    "id": 16,
+    "section": "PART B. SIGNS & NOTICES — BIỂN BÁO & THÔNG BÁO ĐỜI SỐNG",
+    "sectionBadge": "Câu 16 – Câu 17",
+    "question": "What does this safety sign at the school swimming pool mean?",
+    "notice": "<img src='data:image/png;base64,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zFJSUiIjI8Xh5cuXS1/z0o+5oaGh3bt3F4czMjKkp5Q5fxlbmPNtYR4eIv3tt99K7Q3atm0rFqkv8zpLS0vbv3//jh07Pvnkk+TkZHFkRkbGk08+aaqfmzU8lpyrn3NycpxvCX3hhRekt9avXy91OadVehYHpP9Mjh49OmXKFHULtNlsHTp0ePLJJ3/88ccZM2ZIjU9U10D7eEQF28mu1QmIQESADjBV1fSQoWFa4eHh0teMVCMVGhratWtXaRrph92ffvpJ+qYJhgbQYv8A0vB33323cOFC+TT79u1zfk5Er169fJ/Xhc1mi42NTU1N/eyzzzp16iSOXL9+/ejRo507s7PGsWS32xcvXuzNGh0Oh8uDvlXr1q2bmJ7Fn/6ffvpp6a0FCxY4d4fslt1uT05OFiO+1B+cxGazpaWlSeVQWlqq7kEwPh5RwXaya3gCIuAQoAOJ599JydAwLXn10uWXX+78m7X0nSo9XsFms0ntKa2ta9euUqWvIAjPP//8uHHjNm/efO7cufLy8v3798+cOXPo0KHSnfthYWHp6em+z1uV6Ojo2bNnS10OZ2Zmvv76655nydWUAcfS2rVrvX8g3KJFi6RFadVeVhCEm266SfpHxW63P/vss57/UQkJCZE++9atWzMyMlwmKCoqkrq8qFOnjroWEb4fUUF1sutxAiJQBG8b6IBrAexNK0MLt4em55CAJv9OldpEilq1alW/fn3pibvirT8eWgou+4uHNWZlZbnkFb/YtGmThzN306ZNYtdpEydOvPXWW6X85PnTPfzww40aNZJe+jJvVWrXrj1jxowhQ4aIi507d26/fv2k3GOBY0l6+qAgCO+++65z13WSgQMH5uTkiE0sfv755379+qnbuR5MnDjxpptustvtgiDs3bv3vffeGzt2rIfpR44cuXbtWnH4gQceGDt27MCBAxs2bFhUVLR9+/Y333xT6lXthhtu8MvRqMfJ7ns560qPExABwWo10CZPgeooejYE9dCWPAYCXefOnUNC/na1kacxl29Z5998La9Tp06TJk3y5ikSaWlpjzzyiFbzepCUlCR1XedwOMaPH19cXCxY4lg6ffr06tWrxeH4+PhrrrnG7YpGjRolDevxVELxjrrhw4dLL9966y3PFfADBw6Utvbs2bOTJ0/u06dP27Ztu3btOmbMmN27d4tv1atX7+GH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' alt='NO RUNNING NEAR POOL' style='max-width:100%;width:520px;border-radius:10px;display:block;margin:0 auto;box-shadow:0 3px 10px rgba(0,0,0,0.12);'>",
+    "options": [
+      {
+        "key": "A",
+        "text": "Only teachers are allowed to run near the swimming pool."
+      },
+      {
+        "key": "B",
+        "text": "Swimming is strictly forbidden in this pool."
+      },
+      {
+        "key": "C",
+        "text": "Students should run quickly before jumping into the water."
+      },
+      {
+        "key": "D",
+        "text": "Students must walk slowly around the pool because the wet floor is slippery."
+      }
+    ],
+    "correct": "D",
+    "explanation": "<b>Đáp án D.</b> Biển cấm ghi 'NO RUNNING NEAR POOL — WET FLOOR — WALK SLOWLY TO PREVENT SLIPPING' nhắc học sinh đi chậm để tránh trượt ngã trên sàn ướt."
+  },
+  {
+    "id": 17,
+    "section": "PART B. SIGNS & NOTICES — BIỂN BÁO & THÔNG BÁO ĐỜI SỐNG",
+    "sectionBadge": "Câu 16 – Câu 17",
+    "question": "When can students practise Swimming and Football?",
+    "notice": "<img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA8AAAAG4CAIAAAAFWhlJAACKcElEQVR4nO3dB1QTWRsG4ElC701AFKQXQUQBe++997723suu/66rrr33vnZXxa6o2FDsHQsKqIggIB2ktyT/CYPDkEDIpEDQ9zkeT5hMZiZ3Sr658917WXw+nwAAAAAAAMmwJZwPAAAAAAAQQAMAAAAAMIMaaAAAAAAABhBAAwAAAAAwgAAaAAAAAIABBNAAAAAAAAwggAYAAAAAYAABNAAAAAAAAwigAQAAAAAYQAANAAAAAMAAAmgAAAAAAAYQQAMAAAAAMIAAGgAAAACAARWiojh5Nq6wdQEAAADALyj0xaMKWAuLz+crdAWImwEAAADgZ4qkFRVAI24GAAAAgJ8ykpZ/AI3QGQAAAAB+4jBazo0IET0DAAAAgLKRb4wqzwAa0TMAAAAAKCc5RqrySeGQcIOCHt6QfV0AAAAAAKLcmrQnKiSdQw4BdLnRM+JmAAAAAFCeSFrGGFrWAFp89IzQGQAAAACUMIyWJYaWKYAWEz0jdAYAAAAAZQ6jpY6hFTKUN6JnAAAAAFAGiohLpa+BLrX6GaEzAAAAAFSVqmjpKqGlrIFG9AwAAAAAVUip9bzS9W0nTQCN/p4BAAAA4OcgRWSrIq91S5e8seM0eoYGAAAAAMYm95Oo12e6oIc3JOwrWs450HJJ3kDcDAAAAACVEknLngwttxpo6UJnKW4dAAAAAAB2/IgqyRcVGVXKoQZa8upnevSM0BkAAAAAZCRdeClaCc2oBppZAC1L/gb19RA6AwAAAIAcMY0zZczikDWAZhQ9I3QGAAAAAAVhFHDKUgmtkJEIhSB6BgAAAABFI0PnCuisgq3o7p8RPQMAAACA8sfQkse6MtVAl5u/gegZAAAAAJQwhpZuDBOFp3Cgs2cAAAAAqCyKi0UVngONhoMAAAAAUJEUHX8qKoBG9TMAAAAAVC4FRaSKrYFG9TMAAAAAVDyFRqEV0Y0dAAAAAMBPQ0URC5Wx842uo2eJTry8f6PM2wUAAAAASq2r/OLAyf3a7zh9Y8fpG3KvjVZIAC3fIqO/hTAaAAAA4KfUterEgSrKWWprFv1Of2v+0lXUPBVZdtauaytsXQAAAABK5cu7eb9yHFgFAmiq1ISKjD6RLL4KKDvEzQAAAABURKToSLqrMsWBVaYRoZgae7o1i34nS1DC+aWD6BkAAACgwqKjrsoUB1aZAFqoFKhaekafkgtr17WIngEAAAAqLEzqqjRxYBULoIXuKsotu1Lr9mWH0BkAAACgUuKlNZUdB1axAFroBkLCsiv1s7JA9AwAAABQwVFTV+WIA6tqDTT9ZkKSslOSmw8AAAAA+AXjQKUIoIUwuv+QHaqfAQAAAJQkdlpTsXHgzxNAV2TZIXoGAAAAUKoIao3Sx9BKGkBXibIDAAAAgF8wDlTeAFr5yw4AAAAAfsE4UCkCaEnyxOnzyKsckb8BAAAAULlx1PxKigOrcAAtyWCMZd1/KMNAjgAAAADwq8WBSlEDLXmn2fOXrlKG2w4AAAAA+GXjwMoPoCW8gRDq8w/VzwAAAABV3eWqGQeqEErg8v6NXUfPIm8plKFzbMWJ/rSkrLdq2P9dsdsCAAAAUPkuV8E4UEWpyo6qwxcqPqXKepFv3Cw6DyJpAAAA+KVcrmpxoIoSlp2YVBhlKDL5xs1iPoVIGgAAAH4Rl6tUHKhEATRVLlTxib7100fPQktADA0AAAC/iMtVJw5UrgBaOcuo4kNnoUUhjAYAAIBfxOWqEAdWfi8cPxk5Rs8KXSYAAAAASAcBdNWIdBFDAwAAACgJBNBVJsZFDA0AAACgDBBAV6XoFjE0AAAAQKVDAF3F4lrE0AAAAACVCwE0AAAAAEAV78auamFaJazX6bDoxDS/EYzWiI7tAAAAACoLaqArLnrW63SYHj2n+Y2g4maht+S7XgAAAACQI9RAVxAqPtawqkWfTv6ZExlBzsOoKhokcWTfsDatHKg/IyKTm7bdwufzxX9qzvTWs6e3YlTCHbrvfBcc27yp7YlDI6XbNXW8VyenZBEEsXBe+ykTmjH9+JYdd1dvuEX9uWB22+mTW4iZv4DLy80tSE3Njvn2/V1w7LWbIXfvhxEy8/a0atfasUkjG9NqOsZG2mw263taTnRM6ovAqCvX3j95JjjUJeTibNa+jVOLZnY1LPRNjLXZLFZySlb4l+SHT8Iv+AaFf0kq64NC3/33Rb5H/ntW1szh7/9SUyu6EmZl5znUWS5+q9xqV2/TyqF5E1tzMz0TY21NTdXklKykpMzAN9EB9z7dDviUlZ0n+XeUZWlDBniuXdGjrANAXqTeoWIO4wIuj1vAy8rO+/49Jyo69fGziP9OvoiLT1d0icnlpJDLOa6gU0YRZ5OMh9mSPzuPHdWI+nP6nLNnLrwudU49PY3gl39Qf4Z9TmzRYavku4/P53N5/Ozs/NTU7IjI5HsPP/938oVoaYuqmPKHnw8C6EoLnUsNo8mZEUbLi6mpbsvmdvQptayMGje0fvg4XG7rqLJUOGwVLTVtLbUaFvrenlajhjV49OTLxOk+iUmZ0i3Qwa7a8sVdmza2EZpuWk3HtJpOvbo1x45qFPg6atqcs2J+rUn2diYL57Xv2M5ZaLpFdX2L6vpNG9vMmd760pWgv5ZeTUqWcmul4FG3xuKFnbw9rYSmm5nqmpnq1nYxHzrQMzEpc9uuewePPs3P51bk0hRBjju0lGOPw1ZXVzE00LKuZdSsie2kcU0X/n359LlXlVticj8pKquElf9skjsWi6XCYenqqOvqqFvWNGjWxHbqxObzFl68dCWocssfflZI4ZAeozwKMdEzo3mkW/svq3/vuhyO8EE+ZED9StocZde4ofWxA8Op6lhGnJ3MLp4aK/pTJKRe3Zp+Fya4u1mImadTe2e/8xNFf+/p2GxWz251bvhO8nCvQVSIYYO9LviMFY3ehJgYay/+X6cz//1WzUSnwpamCHLcoZLQ1lLbvLZ33551la3EZDkplKGElfNsqhi6Ouo7N/cr67tX8BEOPx8E0IpF1ihLHhmTczLKhwYxBvSpJzqxS8fa+vqaKLdSudWuPnl8U6aFo6Otfmz/MD09DQlnPrR3qK5u6TP37uG+d/sgTU1VSRZlZqp7bP/wmjUMCAUbO6rR6n+6q4jcjJXFs56l75lxZcVw8l2aIshxhzKy8p9u5mZ6ylZi0p0UylDCynk2VSQWi7VuZU8tTTUlOcLhZ4IUDiWKnkkaVrXIXA4kcsjIs56lvZ0J+Tria0puboGjfTWCINTVVfr2dN9/+Inki/pzyZUDRySa/96Dz6J9pGhrqX148z/qz4jI5CZtNku+9nkLL/7n84KQjVAeMJvN4nDY2tpqzZvYLf2zk6mpLvXW6BENt+68x+XyJF/40EGe9LgnPT1n38HHl6+9j4pKzcvn2tuaDB3kOWKIN4vFImcwraYzdUKzletuCi3Hwa7amuXd2eyi2QiCSEjM2L77/s3bH6JjvmtoqNSvW3P8mCYtmxWn5RgYaK5c2m34mKOEwjRrYrvoj470KQUF3P9Ovrzg+zb0Y0JmVl41E+3GDax/G9GQXoFXs4bBzs39B444JFSS8l2agshrh5Z6GLPZLFVVjp6uhltt8ykTmzduYE3No62lNnpEwxVrb1RMiUl3UsjlHFdECVeJs0mO6LuPxWJx2CxVNU41Y50unWovmN2GemhgZKjVs5vb8VMvK7j84aeHGmgpKUMGhTJsgzIb2K+4+vmmf+j1myHUn4P7/+pZHDwePz+fm5qafelK0JDRR+itKo2NtN1qmzNaWvs2TvQl9x1yYN3m28EhcekZubm5Be+CYxf+fXnj1gD6R/r1LuVh/ZrlPeh1Ra9eR7fqtG3vgUfhX5Ly8grS0nLu3Ps0ZNThvQce0T/VpqWD4h6wqqhwVi3tRk8EiotP79Rr9x9/+z5+FpGSmpWXVxAd8/30+dfd+u5dt/k2/bONG1qPHOqtuKUpjrx2aKl4PH5ubkFCYsbtu58GjTh8/+Fn+rtCD9wrssTke1JUYgkr7dmkOHw+v4DLy87Oj4xK2bXvwar1JZo51q1jUfHlDz89BNDKVf1MQiKH7DQ0VHt0daP+vOEfev1WKPVnbRdz0UvqLys4JO7tu2/0Kda1jBktoUYNfer11+jUd8GxovNs33M/PSOX+tPcTM/WpsRa6nvUbOBVnOGakpo1cvyx1NRs0UUtWXHtccmm8QP6ehCKMah/PRvr4u3MyysYPPJwcEic6Jx8Pn/j1jv/HnpMnzhxbFMVFY6ClqY4ctmhkigo4Ap16WBna0xPOK6sEpP9pKjcElbOs6nC3Lrzgf6njo56ZR3h8BNDAA0/p64da+v+uGhmZOY+fhoR+DoqITGDmmHIAM/K2zqlk5BQXDIEQaiqMLsyZGYUdxxmYa5XahprTk7+46df6FOEsi1HDClRWbjn30dldX3A5/P3H3r8NSr1st/75WtuDBh+cHXJCic5EnpYsevfh6Ef48XMv2LtTXrPWTUs9Nu1dlDQ0hRHLjtUQkHvY3m84rpeFotlYKCpDCUm40lRuSWsnGdThVFVLXHX9DUqtRKPcPhZIQcafk6D+hfnbwTcCyP7tLp1+8OgH7/HPbvXWbzCLzs7v/K2UYlYVC+ujyEIgmlvVu+Cv7k4m5GvVVU5xw+N+N/iy6J9BY4a/5+YhTRuWJwLSxDEuUtvxMx82e/9Zb/3hILp62sKPak4dqKcZPScnPwz51+P+60xNaVJIxu/GyFyX5pCyWWHSki0U/bc3ALyReWWmIwnReWWsBKeTRWJ/viRfAJZiUc4/KwQQCuQJK0A4/e0LOst9MUhNcuaBvTfD+rqee1mCBVA6+qod+/i5nMmUPrV/Cy86ltSvyVkQPP6bQyjJZw4Fdivd/FjX0f7aqeOjoqMSrlxK/TRky9Pn0eWG3yYm+nRa3eSU7JEK40qnrtbdaoVEdkyLCq6/K16+DicHsA1+tFITr5LUyjZd6jk6nvUpDd0y8sr+P49u9JLTPaTohJLWDnPJkXjcNjqaipWVob9e9cdP7oJNT3gftjLV1GVeITDzwoBNPyEBvSpR/3u8nh8/zsfydd3H3zOycnX0Cjq1GnIgPoSBtDL/u6y7O8uZb178OjT/y2+TCjM2hU96COBler4qZdz/7gg+TJVOGxNLTUTY0H3Bb/PbUt/63bAJ0mG76J79PTLmQuvhTrxtappOGZkozEjBYOQhX1OvPfw8/WbIfcfhZfaK0ItK0P6n5/D5Tlswaql3VYt7SbFB2tZGtH/fBdcSuqtqODQErPV+FGRKd+lKZTsO1RCKiqc3+e0o08Jel+cjVrBJSbfk6ISS1ihZ5PykOS8/hiWMHnmqUo8wuEnhgBagfQ6HRbTiJCsezYdX6KdL4Uc3BukwGKx+vcprlp49SaaqkvIycm/9/Az1f7a29PK3s7kU1jir1DOEgaRubkFy9dcl2L5c/+4qKerQW/bTmdna2JnazJqWIPYuLStO+8dOvZM6MG9QcmeudPScwglYEhLxiVbYknyKaGmWnp6Gmw2i8fjy3dphILJuEPFYLFY6uoqxkZatZ3NZ0xpUa9uTfq7Fy8Xjxun6BJT9ElRWSWsnGdTxQu4HzZm0vGy8vQUV/7wi0AjQvjZNGlkbVmz+PHlDVrnGwRBXL9Z4k/0Z0eXk5M/YZpPyAdxjbTKkpdX8NuE47N/Px8RmSxmNnMzveWLu546Oopq4kkSGqSAyoKtXOrqJaoYsrKKGx6JIfSDzWaztLXV5b40RZNxh4pau6JH9Kcl0Z+WRH1cHBb059O7sw/uGSIUPUdFp9KznJWhxGQ5KSq4hJX8bGJK9ni1ZTO700d/q+NavYLLH34RCKAVmwAtXUUy+SkMpCJ798+CAPp2iYj5hn8ovSKhX2+PiukXTMnl53MvXQlq23WHaGsbyfH5/JOnA5u23dJ38P69Bx6FhMaVVWfTuKH1js396ZmvQr/xWlrCI4dViozMEhGbtrZEW6Vd8oeWz+eTkZ98l1YBZNmhUsjMyps6+0xWdvG3q9wSk8tJUSklrFRnk9QVtzx51Ph61K1xwWdssya2ynCEw08GKRxSqmH/d6WPYyI6Ghbo6qh36VCbKofomO9CXcYmJGYEvo6u71FU72VirN2xnVO5LdAlH4lQEeQyEqEY23ff37b7XlqafJ7z8vn8x88iyJ5l9fU1vT0tG3lbN2tiK1QP1KalQ/s2Ttd+jG4j9HReT1eelT1CA84JCX//F73jYbrUH63ZSMZG2pKszthIi/5nWloOmUMp36VVGOl2KFMfwxJmzjv36k00fWIllph8T4oKLmGFnk1MCRU+q+wYVCg85ZW314TOazKF3dhIy9XFfPrkFm61i0pPXV1l5+b+zdtvKbUb7Ao7wuHngwBagdL8Ruh1OpwTGcFoOBVUP8uiR1c3TU1Vei+w5d7nDB7g+ZN14VSq3xf5HjvxXEtTzbqW0dCBniNoI7RNHt+UxRJ0oFtq7YtpNZ3AR/PKWmwd79ViGld9/5590//DTX/BoAYedWtsXtOHGlydIIhhg7yoX6O4uHT6B+1simerRN++faf/Sf0kiyc0W8y3NEUsrVJIvkMlGYwwPSM3ITHj46eEazdDrlwLLigQ9DVJp+gSk/qkUPISVqqzKSenQMLutFVLPgzMYZh5UsDlpafnpKfnfIlIvnXn48VTY11digaPNDLUGj7Ia+uuexV2hMOvAAG0csXQiJ5lRPVSJ7mWzewsquvHlPyp/inxePyMzNyg99/++Ns3+EPcyiVFzadYLNbk8c1MTXVnzjsnRbiwb8egzh1cqD8btdpYap9Zr15Hjxx/7MGtGdQUJ0dT6vWnz4mpqdnUCBp6eho21sbhX8rsPcDMVNfv/IRXb2NevYl+9Trq1dsYqu8zOXoRGMXl8qhxpGtY6DvYVfsYliD+U82blnhe/PRFhCKWpjhy2aFyeZBSASWmoJOiUkpYOc8m+mB+4vNJtGh1H6K57Izk5OTvPfBo05re1JQWzeyoAFrR5Q+/CORAV1AGhSTJ0IwSppG/IcrezoTKzZAcm82ij7ryizh87JlQVkO/XnWnTWouxaJCSvYa1rKZfVlzfolIpj9FNTPTFXqKSp+5exdXMSvt0dXN1FS3Q1un+bPa/HdwxLJFZXYyKIuMzNy3QSXGcx41vIH4jxgYaPbqXoc+5eHjL4pYmuLIZYfKRQWXmBxPisotYaU6mxJp47+Sd0FlzWlsXCJFR8aemIWaBtLHGlSeIxyqNATQCpfmN4JqUFhWiEy9Rc0MUhjYV8o4eGDfer9g65BFy/yEEsTnzmgt1CuCJB4+KRGgjBzqXVZhmlbT0dPTKKuGSah6cvzoxkaGJZJZKdpaahPGFA+UQBDEpSvFfZ/J19ETz+l/Dh/s5e1pJWb+5X931dIsrmOLj0+/TusHRr5LUxB57VC5qOASk9dJUeklrDxnU8TXFPqfXTrWpg+OQ9e0kQ39T0kGzRHDzLTE6Nz0dHalOsKh6kIAXUGosJiMlalImv4aobMsOBx2v17FveIXFHBdvVbVsP+7rH+RUcWX9Zo1DJqX0Uz7J5aXVzB55il6g30Oh715bW+hFnXxCRliijE5Jevx0y/xCcWVTLVdzOfNbCO6OjabtezvrvQfqjclh3bzv/ORXjNkaKC1f9dgoQ65yHF3t6zvW928+NeRTHkkFOP0+dffYouTaDkc9qE9Qxp6l5KRpcJh/7Ooi1D15+79j/LyChS0NAWR1w6ViwouMQlPCuUvYeU5m969j6WXp2VNgwVzSgxSQ7Korj+6cAQTiujwgZJjsVjDB3vRp3z6nKCcRzhUXQigZcIoj0Kodlmv02FqsG6mFc/I3xDVqoW9qWnx87V7D8PLanNNOn/xLf3PIQM9iV/Ph08J67fcpk+xszWZNa3M4eVLxePxd+y5T58yfXKLQ3uGNm9qq6urweGwC7s6cT57fHTXTsUdpBAE4XP2Ff1PPp8/d+FFeksyb0+rO35TRg1rYFnTQFWVY2So1a2z69VzEzq1d6Z/cO0mf8V1TJGfz539+3n6MBz6+pqnj/22aU3vJo1sDA201NRUatYwGNS//nXfSaNHNKR/9uWrqH0HHytuaQoirx0qFxVfYnI5KSq9hJXnbMrKzrt6PZg+ZdrE5of2DG3a2MbUVFeFwzYz1e3X2+PcidGm1XSoeTKz8qSI41U4bD09DW9PqwO7BzdtXKI+++KVd8p5hEPVhUaEFd2fnezVzIieJcnf8L1afLks1dkLb6ZPbkH92bGds5GhlnxH663IobzJ7qKsnBh3rbhr38OunVzr1rGgpkwe1/SCb5BQmqB4B48+7d/Hg2rzThBEuzaO7do4ivnIy1dR5y6+EZoY+Drq72V+yxd3FRrFYDlRPEXIBd+35y+VuBeSu7v3w1atv7lwXntqCpstGO2SPuClqPj49PFTT4r2LCHfpdFNn9yCfkiX6v7DzwNHHKqwHSoXiisxhZ4UlV7CCjqbpDjMVq2/2aGdEz21ptwvu2HLnZyccvIlJBxIsnB8+G937n5S2iMcqijUQMPPwNBAq0Pb4hFZCwq4fjdK1HmI+hiW8C44lvpTVZXTr7e43+OfFZfLm73gXH5+cZyhosJZu7wHo6Tw/Hzu8DFHhZIdxfgcnjRy3LFSK7oOHn06+/fzEsY9N/0/zFpwnlC87bvvzytZnyde0PtvXfrsoeceKG5piiDHHSoXFVxicjkplKGEleRs+hqVOnF6icQY8S5dCdp74JG81p6RmTvn9wtCRadsRzhURQig5aAiq4RR/VyqPj3dVVU5kudvkM5eKFGdMHgA4y7wfg4hH+I3bQ+gT6nvUXPk0HK6OxASF5/esceusxfe0J+2i+Lx+EePP+/Rf5+Yyv6TpwN79N/36Km4zhOysvOWrb4+etLxChum+D+fF11677l1W9BBrBjfv2evXn+r54B/xUdv8l2aIshxh8pFBZeYXE4KZShhJTmbbt3+0HfIgaD3JfpUEZWZlbd6w63JM0/LK1T9GpU6cPihUterbEc4VDlI4ahKAxMiepZw+O5y8zdI5y+9/d/89lStkqN9Na/6ls9ffiV+Pdt23uvSsTb9gebvc9v63QhmFIWkp+dMm3Nm3Sb/3j3dG3jVcrAz0dfX1NRQzc0tSEjKCPuc9OxF5KUrQZ/Dy+yPlvL6bUy/IQe8Pa06tHVq0simurmesZFWbh43OTkr6P23ew8+n734Jj29IkaJo3sXHDti3DFnR9O2rR2bNbatZWVoZKilqamakpqdlJT5Jijm7oPPN/1DhTq+rZilKYIcd6hcVHCJyeWkUIYSVpKzKfB1VOdeuzu0dWrfxsnNtXp1cz09XQ0VFXZubkFiUubHsMT7Dz+fPvcqMUnK3uu4XB6Xy8vN4+bk5Kd+z373Pvbew89nzr+mP0lQ8iMcqhaW5F3EO3k2FpoS9PBGqXPuOC2YPrlfccqacrJ2XSvfBSo0hkb0DAAAAErly7syh6pVEuKDUrcmwtNDX0iUQYQUjqoR4yJ6BgAAAFASCKCrQKSL6BkAAABAeSAHmlBQvCuXdA6EzgAAAADKBjXQiiJ77IvoGQAAAEAJoQZagagImFFtNOJmAAAAAGWGAFpZImnEzQAAAABVAgLoCoUoGQAAAKCqQw40AAAAAAADCKABAAAAABhAAA0AAAAAwMAvHUAr//iTAAAAAMrpyy8cR/3SATQAAAAAAFMIoAEAAAAAGPjVA+hf+ekDAAAAgHS+/NoR1K8eQOMIAAAAAEDsxAgCaAAAAAAABhBAC/zijyEAAAAAJPQFURMCaBwNAAAAAIieGVFhNvsvcEdl7bq2sjcEAAAAQLmg4pkOKRzCcHwAAAAAIDoSAzXQ4mJo1EYDAADALwu1imVBAC0OjhsAAAAAEIIUDgAAAAAABhBAAwAAAAAwgAAaAAAAAIABBNAAAAAAAAwggAYAAAAAYAABNAAAAAAAAwigAQAAAAAYQAANAAAAAMAAAmgAAAAAAAYQQAMAAAAAMIAAGgAAAACAAQTQAAAAAAAMIIAGAAAAAGBAhfiFqd7QrexNAAAAAKiq8tunE78k1EADAAAAADCAABoAAAAAgAEE0AAAAAAADPzSOdC/bOIOAAAAAEgNNdAAAAAAAAwggAYAAAAAYAABNAAAAAAAAwigAQAAAAAYQAANAAAAAMAAAmgAAAAAAAYQQAMAAAAAMIAAGgAAAACAAQTQAAAAAAAMIIAGAAAAAGAAATQAAAAAAAMIoAEAAAAAGEAADQAAAADAAAJoAAAAAAAGEEADAAAAADCAABoAAAAAgAEE0AAAAAAADCCABgAAAABgAAE0AAAAAAADCKABAAAAABhAAA0AAAAAwAACaAAAAAAABhBAAwAAAAAwgAAaAAAAAIABBNAAAAAAAAwggAYAAAAAYECFycwAcnDXq3F+air5us62zaadOojO86zvwLTXbwiCYHE4bUKDqOm3a9fl5eVJshY1E+Pmj+8LFtVnQNqbt+REt80bzLp2ps+W9vrNs74DqT81a1k1uXWtrI0hCMJj/x7jFs3Fr7ogLf3bmXNJ9+5nhoXlJyfzuTwVXV0tW2sDLy+L/n00raxEPyLF9yIIgs/l+ju5Cc3Q8PIFHSdHoYkPW7XPjoqiT3HbtN6sWxdZ1i7d943xOR288C9CYrUmjLWfN0eWjbxTpz43O7vUOVkqKio62mrVquk4O1Xv1cO4ZQsJt0qWZcpY2qSCjIyEG7cSrt3I+vIlLzGxID1DRVdHvXp1PTdXs66djZo2IVgsoY/kp6Tc9W5CvmarqbV+/7pS9qMcd0fMqTPBf/xJ/emxb7dxq1I+It2mlltcpMyPn+Kv3Uh+8CAnOiYvOYXFZqsaGeo4Ohg1bmzeq7uqoaHcr4GSkG6rSj0yWRwOS0WFo6mpZmKs6+paY1B/A28vST4oySEtSzmEb9/5eeMW8rVppw51tm2WZAMA5AgBNFSmD/+sMG7elKOtrbhVGHh7UQH098BXQgF08oOH9D+zIyJzY2PVzc2pKby8vIz3weRrFodj4Flf/Ori/a6H/LU4PyWFPjEvKSkvKSn12YuIPfusp0y0nT6VUJjkBw+FAujsqCih6FmOKv37yoJfUJCf+j0/9Xvmx09xly6bdeviumEti81WtmWWXAH/66EjnzdtLcjIoE8mV5oRHBJz6ox+PY/aa1dpWdeqWvuRadHFnDxF/zPq+MlSA2gFKUhPD138T+xFX4LPp0/nZmXlREUn+t8J27jZauxvNlMmsTicCrsGymurKHwul8/l8nJz81NTMz+FxV64aDXmN4c/5hNV8LcAQL6QwgGVKTcuLmyDYmsODLw9qdffA18JvZv84JHQlJQnT+l/pr97z8vPJ1/r1nYRf31Pvv8gaMZsoSiEjs/lhm/Z/nlTUcWJIoh+I9EpcluXEnxfOYrzvRK+ZZsyL5NfUPB22swPy1YKRc9Cvge+ejFgSNbn8Cq9H8UXXeansO+vStQKJ90JyI2Lq5BNI3LjE573GxR74ZJQnErHzcoK37L91ehx3KysirkGynGrxIj898DXw0eJKvhbACBfCKChkkUdOZYe9E5xyzfw8qQeZ2e8D6Y/auTl5IiG1CmPSwTQ9BlEn12WwOd/XLGaz+WWu0lfdu7JCv9CKEbq02f8ggL6lJSHigmgleP7ytfXg0e4mZlKu8yQvxbH+12XZM685OS3M2bzebwqvR/FFF30SR+hKXwuN8bnTAVsFS83982EyZlhnyWZOfnBo/fzF1bANVDuWyVG+JbtEuZsKNVvAYB8IYUDKhmfxwv+82/vMyclfKRIafHsYVnJfHSqBgbadraZn8IEvzH5+elB7/Tr1yPfSnn2XPRnQCSALq7lMmzoLWZF2VFRGR8+kq/Z6uo2UydV69Beo7o5i83O+RYbe8n3y/ZdZJjC53LjfK/YTJssy/cSoqKvV/A9TVDDlJ39PfBVcazP56c8evKjKPTzU7+LX47ka5fu+1oM6GcxoB99OZH79n9ctZZ8XWPwQOd/Fpe7aumKiCCI5o/uqVUzKfqDz+dzubmxcV8PHYk8cIicVpCRkfoy0Lh5s4pZJqMvknT3Xsyp4gCRra5eY/BAsy6dtB3s2aqqOTHf4v2uRfx7gDwMBLeLwSHxftfMupTIWVKq/Sh10fHy82PPXyJfGzZqmPnxU15SUmG68ynrKROFsj7ksql0Efv2p70tTsZVNdC3Gj2qWvt2mpY1+Xx+1peI+MtXvx46QqV6x/tdi/O9QjU5kOM1UHFbRR2ZfC6Xm5WV8eHjlx27kwLuku/mp6amvX5Lf7gn+kEpMCoHtooq9ZqlgkgGKgFqoKHypQe9izpyTHHLp9cc0x/70nMbqB+D7K9fc2K+lVIDzWLpe5byg0HJjYunXhu3aGY9aYK2nS1HS4utoaFlY207farV6FHUDBmhoYRc6Tg6qhroiyZ2Z4SE5iUnS1SDzlDlfl85YLFYKioaNWs4/O93HWcnanJOdIxyLfOHz5uL8xlUDQ29T59w/PMP/fr1VHR1BWVua2M9eaLXyf/UjIyo2eIvX60y+5FJ0SVcv0klnJj36EY1Psv5FpsUcI9QJH5BQeS+A9SfmrWsGlw8Zz15ouA2RkODo6mp6+JsN3eW91kfehwZvn2nQq+BCtoqsuGHiq6ugWf9uru3q5uaUtNzYqIJBZC8HIpvvUq+BqgwCKBBKYRt3KK4/MUSAfTL4pSMlB+BpqaVVY2BA0TToHPj43NjY8nXOo4OVIRaKg0LC+p10p27kfv2Uw3MSfYL5rb9FEz+k3ubcRaLZeDlJXpjkPwjf4OtqkpVvctF5X5f+eLnFye9sNXUlHCZWV8iqK5gCIKovXq5jouz6Gza9nbWUydp29vVHDq4ztaNThLUrSrhfiy36GJ8ipoPsjicah3amXXrSr0VffykQrct5fGTgvR06s86WzZqWFQXnU3bwd5l+VLqz8yPnzLDBA/BFHQNVNxWUfiCvOri1Gq2ujqhGBKWAz2ap78GqDAIoKHSaFpaatvbka+5mZkfli6vyBro/JSU9JCi6jSjpo0NmzSm5kl5/EQ02jZo4F1eIFKdilB5+fkfV62917DZ8/6Dw9ZtSLp7T+omO5IzbNiAfJH25i3VyCz54WPyhZ6HO0dDQ46rq/TvKyPBs+nMzMywzyF/LaaHEbqutZVqmaSUR4/p9YsmbVqXNafliGGN/Hydliwy7dyJXhut5PtR8qLLiYqmjmqjZk1VDQwMvOpTPeckBdylbnoVIel+8eMdA28vMXu2Wvu29Cg29ckzxV0D5btVdHwuNz81NeXps9fjJuXGJxRvec2ahPxIUQ7q5mbFr82KXwNUGGQOQaVhqao4/7PkxZDhZJvx+Gs3Ev1vi4kMhFC9tJaqya1rmrWKeq7VqG6uUcOCfBacGxtLdlQnqKb90VbdqGljddNq2vZ2ZKo0VQNNb0Fo2KD8/AfnpX8/HziUavbE53K/B74SLGTXXraqqkFDb/Me3c26dRFfHyn59xJi2KgogOZzualPnpq0bcMvKEh99vzHuw3L3X6ma5fL95WC1EV0r3E5fXjre9QV7UVbPFmWKfkXoTcOK7cvRaYqaz9KV3SCRPAfZ25Rr5QsllmXTpH7D1JNCW2mTyEUIy++OOOlnJwoFku/ngeVD5b9NUru10AFbVW5R6ZmzZplxejSnZtSlIO6mWmprwEqDGqgoTIZeHta9OtD/Rm6+J+yBlmQdUVewpXQVKIwi802bNSoMIwuuvTnREWT0XYaLWHawLucGmhBmoezU/0jB0r9heDl5yfff/h+/h9PuvQQ6n5LXnScnWhp0ILMje+Br6kaRKp+Wr5rrMTvK3eqhoYuq1co5zILvhe3/lQzMRZ6992c+bfsXUr9J6ZzOiXfj6UWHZ/HizlzjnzNVlWt1r4t+ZreGC7a57QknYpIh2ytSFI3rSZ+ZrVqxTMIJcbI9xoo960Sz+HP30VH6pER03JQ0dXlaGqSr5HCAZUCATRUMvsF86gHzTkx3+gtpRTVG3RhYkbyj2fiuq61ybiTCqDJLA5+QUHajz6VtGxtRKOWUum512l8/YrrhrXGzZuVWmOX9SUicMTo9OAQQu5YLKryiQygkx/9SIBWU9Ov5yH/NVbu95UfFptt0qa199mT2na2yrxMEtUx+c+6H8UUXVLAPSpDw6hFcxVdXfK1nnsdaqzE3FgFNiWk52eX30sgbYbCHGJFXQMVsVWlYqupuaz4p1q7ovsW+WJaDlTFM2qgoVIggIZKpmqgb08b1+rrgUMZP1KTFZcGnR0RmRNV1IrcqGlR9rNhowZU90kpT56mvw/m5eYWvcWk/woWh2Peo5vHgb0tXjypd/Bf60kT9D3q0rvW4mZlKSjhm6pmzgwLy42PT/nRmlDfo67iGv1U4veVC5O2bZrev113zw5NS0ulXaYqLZs591vsT7wfxRcd1XxQUOvcpRP9rRKV0CcU1ZRQhdaSmJ44Uapc2gyqBgaKuwYqYquKsFhsDQ1102p6dd1rjR/T+MZVoT4B5YhpOZCpzyo6OhwtLQVtEoAYyIGGyle9d89vZ86RTff4XG7In3+LGUlLug5Hte1s1YyMyA7d0oPeJd4JoN4ybFJU8czR0tL3qJv64iVZA63r5ip5C8JScTQ1jJo1MWomWH5eUlLk/oMRu/eRb6U+e57zLVajurmM30sIPdE54cat7z/6bZAwAVrGtUv3faUgSz/QKgb6efEJ385fCN+6gxxxJvGW/0d19drrVkmX4yvLMiX/IvRU4NRnL/hcrix9BivJfmRadHmJSYn+d6g/382Z/25O6WNKJwXck+N20mnUKO60JEVsCzxBU4TCiwlJ07Km3K+BitsqqU8xWS4gTMuBbEeI6meoLKiBBqXg/M9i6vfy+6vXihiPSt+rqOkVLy/v64HD5Gu2urqBZ3HnboY/aqNzYr7FXfRlFEDfb9KSSjwVHUVZzdjYft4c3dou1JTsyEhC3nScHKkqpS87dlNDEhr8aF8oR8rwfaXAVlXVqGFhM2WS28a1VB5n3JWrb6fNYhSyKHqZQoyaCNL0SXlJSd9+5AGTXNevoXqaa/spuArtR0ZF9+3MOQmTmwVNCU+dJhTAsEHxqfQ98BU9GBUSd+lyXkIi7YPeirsGKm6rKp7k5UCGzmroww4qCQJoUApaNta1Jo6j/pRoCGIZsjiyo4ranht41afnNhjROrOjmkxp1qwpSVUWvcY6bOMW0Z///JQUept3FlsBNYgslsGP3kKovlTZ6ur6HnXlviql+L4yMO3cyWbKROrPxFv+X37UsyrVMknq5uaGjYtj6A//rKD6VxHCtAmakuxHSYou5jSDkbpjfM4ooimhUZNGVOK1oBZ81tzsiFLuKNLevA1dsoz6U9vOluqmTRHXQMVtVcWTvBzs5wt6KK9/pHgEGYCKhAAalIX1xPFaNtaKW76BVynjCBo1bUr/U7+eB0dbW/iDEnRgJ4gAfgyHJuiG6arfq7ETkx88yktK4uXnC4ZEvnDp+cCh1GAHLDZb217ObcvK6m1Dv56H3DsgU57vKwub6VPpNbufN22RPf9eEcssWjJt7HdudvbLYaNC/lqc+uJlQUYGv6AgNz4h6e690CXLHjRvXUX3o/iiS3n6LCv8C/lar647vcad/o/qn7iwKWHR0NNyxNHWthw5jPozJ+bb0559P2/emhH6gZeTw83OSQ9693HF6heDhtFHNrGePEGSbiukvgYqdKt+vt8CALlADjQoC7aamvPSv18O/03C+cV3OEoQhMf+PcYtijua1a3twtHWpjq7FWpBSGJxOIYNvel5lpKPgG3WtXP4lu1U3XZSwF0xv9+mnTqWlSnI9HsJEU13ljwBmtHa5fV9pSBjEVFYbLbLyuWPO3cnO/vjFxS8X7DQ+6yPLOnFjJbJ6IsYNvCuOWxI1NH/yD/5XG708ZPiB97TtLIqt31VJe5HRkUXc7I4JcOsc8eyFmLWrcuXXXvI19HHT0rRp3K5rCeOT/S/k/6+KFWmICMjfOuO8K07ypq/Wru25j26K+IaWDFbVfHnpiTlkHDj1ptJU8nX1pMn2s2ewXxjAWSCGmhQIoaNG5n36qGghbM4HKGu3FQNDOjJnaJZHEVb1VCiNEG2unrttSslqetVN61mP38OoRiCIcdLhjiK6AFaeb6vjDRqWNgvmEv9mf7ufeS/B5VwmSTHvxaa95Q06DFs3Mjr5LFye19Rqv1YVtEVpKfHX7tOTTftVHYA3aObUFNCuW8kW0PDfdd2bTuJkh8MvL1qr1sleUWv1NdAhW7VT/ZbACAXCKBBuTgsXECNBqLQ3qDJa7ToTwi9N2iyi36qf1kJlu/lsX8PNapwqXRda9c7tF+jZg1CQVgs+qCJbA0NPQ93Ba1KKb6vzGoOGUS/x/i8ZVup+aOVvkzyJtB13Wrn5UvFj9GtZV3Ldf2a+kcOqFUzqXL7sdSii71wiZeTQ07Rc68jZjN0HB10HB2KR12hdXsnRxoW1b3PnrTo31fMwwq2hob1xHH1jxxQ0dGpmGugQrfqJ/stAJAdUjhAuagZGdnPnxu88C9FLFwoGUMof4Ok7WCvbmpKdZUqYQI0xbBRwyY3r8b5Xknwv53+Pjg/KZmXn6+qr69qZKjvUde4Vctq7dvS+9ZVBMNGDeOv3SBfG9T3YKuqKnRdlf59ZcViuaz850nXntxsQYjGy8kJXvhX/aMHZaqfU8Qyfyy5xsD+1Xv1iPe7lnjnbsb74JxvsbycHI6WlqZlTf369aq1byc4sBmuSIn2Y2lFR8/cFVP9TDLr0S1j3UbytWBY76mTFdHlH0db22XlMuvJE2Iv+qY8epL1JYIc1U/N0EDb3t6oaWPznj0kvIGR4zVQcVv1k/0WAMiOJflARE6ewtFG0MOiH2khO04Lpk/u117mzQMAAAAAkJL4oNStifD00BdFY5CJp9w1QwAAAAAASgYBNAAAAAAAAwigAQAAAAAYQAANAAAAAMAAAmgAAAAAAAYQQAMAAAAAMIAAGgAAAACAAQTQAAAAAAAMIIAGAAAAAGAAATQAAAAAAAMIoAEAAAAAGEAADQAAAADAAAJoAAAAAAAGEEADAAAAADCAABoAAAAAgAEE0AAAAAAADCCABgAAAABgAAE0AAAAAAADCKABAAAAABhAAA0AAAAAwIAKk5kBKkjP3v1DQkJHjBj6vz8WyGuZiYmJTZu3IQjiwT1/ExMTeS2WIAgul3vg4JFz5y5EREZqaWk1atRgzqwZtWpZSfjxjx8/devRR2gim83W09OrYVG9Zcvmo0YO19fXl+MGK6I0Ll/xmz1nvpWV5Y1rl6X4eH5+/o6du1u1alnXvQ6hBCIiIzt07Ea+Hjx4wOJFf5Y159Fjx/9ZtpIgCF1dnedPHxKVRJaD8PgJn8VLlkkyZ/369Y4fO3Txou+8BQttbKz9rlwkKsqmzVv3/XvQ9+JZa+taou/m5eX16Tvw46ewfXt2Nm/eVJIFRkfH7N6z7979h/Hx8Qb6+u7uboMGDWjZornonLm5ufsPHPb1vRL59auGhoaLi/OwoYM6tG9HKB6fz/du2DQ9PaPUd589faCnqyv50sSUknxXVOmCgt71GzBkwfw5v40aUdnbAj8t1EADyITH402aPH3tug2RX786OjqwWKxr12706z84LOyzjItNTU199z54x849nbv2lHFpym/g4OE7du4pyC8glM+N67d4PF5Z71656kf8pAeh8ggMfLVn778jhg8tNXomCGLzlm0fP4VJvsAXLwK79+x70ud0SnKyk6ODmrq6/+2A8ROm/L34H6E5c3NzfxszftPmrV8iIhwdHQwNDZ48eTpt+uyVq9YSihf59WtZQa0UxJSSfFdU6dzcXPv07rl+w+YPHz5W9rbATws10AAyueR7OeDuPX19fZ8TR62ta2VlZY0eOzEw8NX6jZt3bNvMaFFnTh13c3MlX3O53NTU7y9evly5cm3Mt28zZs65dPEsi8X6WffW58/hhFLicDiJSUnPn79o0MBb9N3Y2LiXL18RVfwgHDxowOBBA+hTNm3eunPX3gquYy4Ll8tdtPgfbW2diRPHlTpDYOCr/QcOS77AjIyM6TPnZGZmtm/XdsWKpWTdqv/tgBkz55w4ecrDo27vXj2omVeuXvviRaCDvd2e3dstLCwIgrh9J2DmrLkHDx2pX8+jY8f2hCK9e/eeIAgXZ+fz53xkXJT4UpLjipTEzBnTLl+5umjxP8ePHfqJr5xQiVADDSCThw8fEwTRqmULsm5MS0tr0MD+1A+S1DgcjrGxUYf27TasXy1I8/gU9uTJM2XeVV27dAoNfiNd/oYya9y4IUEQV/2ul/ruVb9rfD6fuu35yQ5CJXHq9NkPHz6OHDG01CyC7JycBb//yWKxVFQkrQ86f+FSYmKiiYnJmtXLqWW2ad1yyOCBgvvYM+eoOWNj406fFvy5evUKMnomCKJ1q5ZzZs8kCGLL1h2EgpF7sG5dWfOayi0lea1IeZiaVhvQv19g4Cu/Mk5eABkhgAaQiaaWJkEQwSEh1FP++Ph4giCqm5vLpWTr1fMwMDAgCALPIitFl86dCIK4fqP0LI7LV/xYLFaXzh2Jn/ogrERcLnfXrr0cDrt/v76lzrBmzfqIyMgJ48fo6OhIuMy8vDwHe7v27dtoaWnRp1vXEtx+JCQmUlN8L1/Jz893re3iWtuFPmf/fn1UVFQ+hYWFhn4gFCmoKK51l3E55ZaSvFakVAYO7EcQxLbtuyp7Q+DnhAAaqobjJ3ycXNz79BskND0xMdHJxd3JxT02No4+/X1wyJy5C1q2bl+nrlfHzt03b9melZVd6pJjYmKWr1zdqUsPdw/vep6N+vQduGv3vszMTAk3rHPHDmR0u2PnbnK9/+4/RBDE0KGDCTnhcNhUkET3+PHTufN+b9ehi0f9hm7uns1atJ0ydeb9B6W0Y5OkNC5e9HVycf/fn4vT0tPXrN3Qtn3nOnW9WrRqt+jvpd+/fycI4lNY2IxZcxs1aeHm7tmlW6/DR47x+Xzq45ev+Dm5uLfv2FVogb//8WdmZuaGjVs6du5ep65Xg0bNJ06a9vTZc2q25StXO7m4Z2cLtmfIsJFOLu7/7j/IaO9IuCLSqN/GObm4Dx46UsLC9/Ksb2paLTEx8fmLl0JvRUVFv30b5Fm/nnkZcarcN74SD8JSpadnbNq8tVOXHnXqejVq0mLipGnPnr+Q5bQVdfOm/7fY2EYNG5qZmYq++/DRY8EqnBynTJ5Y1hJE9/jo30b6Xjon2jD0TsBdgiDq0J4nvHgZSBCEp1d9oTk1NTWdnBwJgpB8H0nn/btggiA8JIhrxRzYkpSS5CsSRR7Ds2bPT0tLW7J0eYtW7dw9vDt06rZ6zfpE2t2I+I9LfeURw97OztW19qewsEePn0jxvQDEQwAN8hdw917P3v3reTYaMmxkpTxEvnjRt/+AIb6Xr+bk5NZ2cc5Iz9ixc/fY8ZNE57x9J6Br9z6HDx+Ljo5xdHSwtKwZHBK6cdOWXn0GfPkSIcm6GjZs0LNHd4Igtm7bOWfugoGDhqWmpo4bO7p7ty5y+S7v3r1PSkrmcNhNmzSiT1+1et3I38Ze8r2Sk5Pr6GBvaVkzNTX15i3/MWMnHj/uI11pCKrfEhJ69xmw/8AhTQ2NWlaWCQmJJ31Ojxw17v79h336DrpzJ8CienVjY6OwsM/LV6zevqP8qp3k5JS+/Qfv3rMvJyfH2dkxLy/v9p2AkaPGXrt+k5yhlpVVA28vNltwLXJxdm7g7VW9urkUe6fcFUmJRXQqDE9FHwRfvnJVkLvStXOpn6vIjVf0QViqtLS0vv0H7dy1Nz8/38HBPicn9/adgBEjx1y7dkOOa7lc2EazZctSOsdIT89YuHARh8NZvWqZ5PkbQvh8flp6+pMnTydNnnYn4K6RkeG0aZOpdyMjvhIEYWVpKfrBmjVrEAQh4VVCOpGRX9PS01ks1qbNWzt07Fbfq7Gbu2e7Dl2Wr1idkJAg4UIkKSW5rCgtLW3g4OH/HT+ppqbm5OQQE/Nt/4FDvfoMlLCSXu5XHlLLFs0ER9FlwakKIF8IoEHO3rwJmjR5WkhIaFZW1osXgaN+GxcXJ3iaXGEiIiP/99figoKCsWNGPbjnf/LE0Xt3b82fNzsyUvBbSBce/mXGzLlZWVndunZ+cM//tM9/F8+fvu7n6+7uFhn5dfzEKdk5OZKs8e9FC02MjQsf+F41MNDfvm3T3DmCFElZcLncpKRkP7/rU6YKFjV2zGgqBZOsUjpw8DCHw9mwfs29gJs+J49dvXzB/6Zfo0YNBKmZ27ZTj/IlLw1SwN17PC7v3NmTvpfO+V46t3e3IMszOCRk3ITJrVu3vHfX/+yZk7dvXRsxYihBEPsPHC4oKKffjIC797Kzsw8d2Bdw+8apk//dDbjZwNuLx+OtXbeBnGHY0MFHDu9XV1cnCOKvP/84cng/mTXBdO+UuyKpkRka167fFMriuHL1GofD7tihlGZkFb/xijgIxUtKSs7MyDx0YN+tG1fPnj4RcPs6uc3rNmyS1yp4PN7jx08FdcD164m+u3zFqm+xsRMnjHNxdpZ6FYePHPNu0HTEqLH+twPs7exO+xyvZVXc919SchJBEEZGRqIfNCjsWTIlJYVQmPfvBbXCfD7/2vWbGZkZDvZ2taysoqKiDx851r1n3zdvgiRZiCSlJJcV3X/wMCYmZuuWDTevXzl18r87/tcaeHslJCTMmjO/3KuEIq48JM/6gqcHqIEGRUAADXJ24eIlLrc4zkhLT7/lf7siS3nv3v15eXlNmzSeN3c2WePCZrPHjB41cIAgH45u+87dubm5dd3rrF2zUk9Pj5xoaVlz7+4dhoYGERGRPj6ny13ds+cv+vYfnJiURPVn7OBgL92W9+0/mHyu7eTiXtutXpNmrWbMmvstNnbG9KmzZk6jz/n+fUiNGhbdu3Xp2qUT1cDc1LTavDmzyOrM5ORkpqVB+fvv/1G/tc2aNSGzP01MjNetWUm2uGKz2RPHC/pDyMzMjIiILPd7LVu6mIzsCYLQ09WdO1ewkV+/Rom/s5Ji70iyooMH9oYGvzl+TJDhICEPj7rVzc0TExPJB/qk8PAvISGhjRo2NDY2qrCNr4CDkJF//ineZn19/QXz55DVmdSWyCj0w4fv37+z2Ww7ezuht/z975w7f9HF2XlSGV1zSLjHU1NT3dxcnZ2dOBz2p7CwCROn0Pv+y8kW3Oeoq6uJflBdQ3DLJ+E9tnTSMzIsLCxq1LDYt2fng3u3T544etn3nN+Vi66utVNSUidOnkpmOIj5mhKWEqMVifHXn39Q3WObmJhs27pRX18/LOzzlSsSdfUo9ysPQRDkiRAVFR0dHSPJ/ACSQwANP5s7AfcIgujXr7fQdKGOung8XkDhnMOGDibzBygGBga9egr6sbp5q5zQ/8zZ8yNHjQkP/9K2bevt2zapq6unpKSOGzc5JSW1sNfV7b16D9i6baeM3+jQ4aMHDx2hTxk7ZpT/Tb/Vq5YLzVmjhuCxsuB3vfCHX/LSoKipqTVt0lh0mY0bNVJVVaUmGhsbkZnZGeUli2toqDcpuUA7WxvyRVp6elmfkmLvSLciSbBYLLK3MnoWh5j8jQre+Io5CEVpaKiTz8cp9vZFUXtKsnzqZb9+jSIIwszUVFNDgz49JSX1r0VLVFRUZEneIM2YPvXMqeMXzp26dtW3tovzx09hw0eOpnpEZnM4hVk8pXWCVpiFy2Yp8De0f78+t2/5+d/0a968KXWfbG1da9+enbq6OklJyUeO/ifm45KXkowrIhkYGPTu1ZM+RV9fn3x6c1OCOhS5X3lIZmamGoW3OlFRgmMJQI4QQIOc9ezRnbzAkfR0ddu1FYx4VzEyMzPJpD0HBwehtxwcHOi/IklJSWlpaQRBuLrWFl0O2TGZ+M6J374N+mvRYi6XN3XKpB3bNrdr22blCsEoDBGRkZMmT8vNzfW/fSc4JETCyhuyH+jQ4Dfkv+B3r54/fXjm1PGhQwalpqauWr2u1LS/3NzcT2Fh/rcDDhw8vOD3//XtX9Rai8fnMSoNipGRIf3nStBXfOFshoaCnkDoOBzB9HJb85iYmNCPB7IBFvmCW/ZDWCn2jnQrklBnkSyOK1evqaqqtm/ftnI3Xu4HoeSMjY05hfElRUNDnfwWubm5cllFcmEgrqsn3Hvd4qXLEpOSpkyeQLbkkwtLy5qbN63X1NBISko+6XOKnEh205GbV8rXIb8jGZxVMCMjQzLN6f59cSNfyl5KEq6I5OZaW+h4IAiCXLUkmeJyv/JQdHR0qWMJQI4wkArImbu7284dWzds3BIZ+dXZ2el/f8w3Na1WYaX8vTBwIQhCW6TPCg6HraOjk5qa+mMwhaIKjFL7ddLWFvxw5oh9Prtn734ul+dR133a1KIGeV27dAoL+7x9x67AV6+HjxgdEhJKEESHDtIM+ctms3V1ddzcXN3cXFVVVQ8eOrJ7z79DBg+ifk5evgz8d/+h23cCuFwu9SmhdALJS0M0bhPdHim+BUEQQj+KdHyyEq80Uuwd6VYkIY+67hYWFjExMS8DX3l51g8N/RAW9rlNm1al9kxckRuv0INQPDW1UhIb5Iu8DxGqfva9fNXP77prbZcJ48fKd3VWVpZe3p737j14G/SOnGJoaJCQkJCaWsrtB1nBb1RaAg9BEFlZWfU8G0m4Uil6T7exsSYIQkx6j7xKqdwVUfT1i1KV6LQL70DS08p/BCT3Kw9Fq/DqR10MAeQFATTIX8sWzVu2KKXVvKj3wSELFy7Ky8+74nuePp0MCtXVRGp3RGodqFwFkmFhl8mFla9ZoqvLpUUt2tra5IuMjAzRHrLIK75o5Qfd27dBov0DTJs66XN4+NWr116/eUveTjTw9iJk06d3z4OHjuTm5gaHhDRpLPhVvnLVb87c33k8nr6+vmd9D1tbWzs72zpuroaGBk2bt5GiNJSN7HtH7jp36vDv/oN+fte9POuTw3d37dK50je+wg5CmZR32paFbFoqlMRCFv6798G13UppWUh2L9OqZYvdu7ZJsaU1C9MG0r4XBVv2dnYfPnyMiooWnTM6WjDRxloQX4piszn1S2v4KMrczKyst7JzcpKTknV1dag0ekpeXp6g/luzxK2F1KUky4roWys6kUy0KOs2o2J8L9ybGiVvwwBkhwAaKlNeXl5wSAiHw8nLy6NXaGUU5iAaGAjaudMf5+XmCq7mdHGFA0ZQNDU1zcxM4+Li3wcHC7WjioqKpl/iTUyM9XR109LTg969s7OzFVrs23eCKqgaNYo7vhCloirYpJiYb/SJLBZr1YplkRGR7wobtjdvViJJVDpUHQy3oKiyedXqdTwer327tmvXrKDX3AgNtiJ5aSgb2feOggLo6zdu/m/hgqtXr2tqaLRt06rSN77CDkIpN0+y07YsJiYmVF0vxdHBvtQazRcvA7lcrqOjg4G+vqOjcM4S3dRps16/eTN54oTBg4VbApBN06geb+rWrXPlqt/LQOHR2rOyskIKe2erV69uqavQ0FBn1FC1VJ079/gWGzt2zKh5c2cLvfX2reAoEpObwaiUZFkRpdSRnsj+PRxE2oBWGC6Xl154A0b2UQMgR8iBhspkZ2vLZrO5XC69m6HY2LhvsbGFbZKKL7tkjV10TIxQ2Hfzpr/QMsluxY4f9xFKkvM5dYb+J5vNJuvtjh07IdQ9WWpq6sWLgoeq4rO3vb08BY9Kfa/EfCsRvsTFx1FPPHft3nPj5i1CNpd8r5BJFy4uTmSFHLn8vn17CT33vHjpslCoLWFpVDryJoFKV5B978hdnTpulpY14+LiT5w4FREZ2bp1KzEPnSts4yvsIJSO5KetmPyBtLQ0+sdnzph25PB+0X+6hek08+fOPnJ4/5zZM8Qsls1hx8cn+Jw6TU9/IjtNe/xE0Gtehw5Fqe2dOnZgsVivXr0W6sz41OmzXC7X2dlJlh70JBxG/srV6+QwQ5SPn8L8b98hCKJH925lfZZRKcmyIkpUVPSTwtKjJCenkJ2Cd+ok6Em9UsQnxJPnoK1t6c8KAKSGABoqk66uTtOmgpbXixcve/LkaXZOTkhI6MzZ88g23Q0bNqB3JcbhsLOzs9eu3UD2AMrlcv87fvLwkWNCyxw3drSerm7gq9d//rWE+j04c+bcvn8PCM05ceI4DQ3112/ezpv/B5ltSf4MjJ8wJTU11dKyZu9egg4TyjJu7Gh1dfXsnJyx4yY9ffosLy8vNjZu378H+/QdlJiUVN3cXE1NjcvlzZg5R3TVkigoKIiIjNy8Zdu+f/cLeiPu0pmskNPR1tYv7IPWx+d0VlZRbkZGRsbWbTupMfyogEPy0qhcZGutGFpXUzLunbIwHYmQjhxRheznuGtXQeOqsiho4yv+IJSR5KdtqZwcHbW1tXk83utXb6TeBtE9Pn7saA6H/T445K9FS6iBIV+/eTtp0nQej9esWRMqA83c3Kx/vz58Pn/ajNlUSzj/2wEbNm4mCGLypAmEIo0d85uqqmpMTMzsuQuoavi3b4PGT5jC5XKbNWvSpnVLMV9TQSsSY+78P6hOo7/Fxk6eMj0tPd3by5Oe0SfLdpZFzDIDC58emJub0fvRB5ALpHBAJfvfHwsGvhke8+3biFHFjV1UVFT+WbqI3njIxNh47JjRu/fsO/bfCb9r12vWqPE1Kkowflvf3s+ePacPC2JqWm3TpnXTZ8w5feas37XrDvZ2ZJW2ra1NTExMTk5xg3p7O7uN69fOnrvA9/LVGzf9HR0d8vPzP3z4yOPxrKwsd2zbXGojMIqtrc3G9WtmzZkfFvZ5+Mgx9Ldca7vs2rktNPTD5Kkz8vLyHj1+Mmb0KKp/qLL07V/mwMtubq5//e938jWbzZ4xfcrSf1b43w5o3rKdjY11fn7+58/heXl5bdu2/vjxU2Tk17jYOLIXVclLo3K51na5E5Dw199L/jt+sl+/3v369pFx7yhC584d9+7bn5GRoaur06K5uLyICtt4uR+E8iX5aVuqwgE4G1+/cfP5ixdUh9Oyc3NzXfbPkkV/Lz1z9vxVv+u2tjaZmZnh4V8Igmjg7bVpwzr6zPPnzXkfHBIU9K5Lt57Ozs6ZmZlkJD12zKiOCmiaSWdnZ7t29Yr5v//P3/9Oy9bt7WxtcnJzyf5b6tevt3njOqVakYGBAY/L6z9wiIO9nbqGRnBwCJfLdXJyXLd2VQUfdXTPn78km+VU1gbATww10FDJbGysz5w63qtn92rVqqmoqJiaVuvapZPPiaNUh/yU2bOmr1uz0tOzXnZ2zsdPYVaWlqtXLV+xbInoMps2aXzuzMmBA/rp6+sFvXvPYrGGDxty/Ngh0b4O2rRpdfnSuWFDB5ubm3348DEmOsbVtfb8ebPPn/WRZCiKtm1bX7p4ZkD/vjVqWKiqqurr6zdo4L3sn8WnfI6bmlZr3rzpf0cPenrWW7NqhRQ/Ierq6hbVq7dq2WLlin98Thwla51JQ4cMOrB/T9MmjbW0NENCQpOTk9u0aXVg/54d2zY3a9pEqONVyUujEi1Z/FfrVi05HJXAV68DAu7LZe/InWttl1q1BMPUtWvbptw+KCps4xV6EMpO8tO2VD17CpIH7t4tOiTkpU/vnufOnOzTu6eBvn5ISGhiYqK3l+eKZUsOHtirq1vi3kZXV+fYkYOzZk63tbX99CksLi6+Xj2PtatXiKYLK0Lnzh3Pn/Xp17ePsbHxx09hiQmJnp71liz+6+jhA/K9gZR9RYaGBmdOn+jdq0dScnLYpzAHB/t5c2efPH7E3LzMVpIV4P4DQQd85ED3APLFkrwzRSfPEp2cEwQR9FCQ3iRqx2nB9Mn9ShnhFgAAQEI8Hq9Lt17h4V98L56tlLsmKNfFi77zFiy0sbH2u3JRqYrr6dNnw0eOqedR98TxEgNRwa9mh9ig1K2J8PTQF48kWSxqoAEAQEmx2ezJE8cTBHFSZPBzAPHIY2bqlKIu0gHkCwE0AAAor65duzjY2507fxGDyYHkoqKir12/Wb9+vWbNBFltAHKHABoAAJQXh8NetXJZdnb21m07KntboMpYv2Ezh8NeuXxpZW8I/LQQQAMAgFJzc3OdNHH8SZ/TZNcQAOK9eRN01e/anFkzra1roaxAQdCNHQAAKLtpUydNm4pkVmXUo0e3Hj3KH2mlIrm7u4W8f13ZWwE/OdRAAwAAAAAwgAAaAAAAAIABBNAAAAAAAAwggAYAAAAAYAABNAAAAAAAAwigAQAAAAAYQAANAAAAAMAAAmgAAAAAAAYQQAMAAAAAMIAAGgAAAACAAQTQAAAAAAAMIIAGAAAAAGAAATQAAAAAAAMIoAEAAAAAGEAADQAAAADAAAJoAAAAAAAGEEADAAAAADCgwmRmAHkKDHx17vzFp8+ex8cnFBQUGBjoOzo6tGzRvF+/PpoaGrIv//IVv9lz5ltZWd64dplQAsqwPVwu98DBI+fOXYiIjNTS0mrUqMGcWTNq1bKSfAke9RtmZ2eLn8f/pl+NGhaEYuTn5+/YubtVq5Z13euQUy5e9J23YKGDvZ3vpXPyWsvxEz6Llyxzda199vSJsqYwWpQkc9avX+/4sUPEL3lUSHF2bNq8dd+/B30vnrW2riX6bl5eXp++Az9+Ctu3Z2fz5k0lWWB0dMzuPfvu3X8YHx9voK/v7u42aNCAli2ai86Zm5u7/8BhX98rkV+/amhouLg4Dxs6qEP7doTi8fl874ZN09MzSn332dMHerq6ki9NTCnJd0WVLijoXb8BQxbMn/PbqBGVvS3wk0AADZWAz+cvWbr8+Akf+sS4uPi4uPh79x7s2r1vx/bNVHgE8sLj8SZNnh5w956ampqjo0N0dMy1azcePXx84vgROzvbqlLOAwcPf/fufbOmEoVE8LMeFYGBr/bs/XfUyBGlRs8EQWzesu3jpzDJF/jiReC4CZMzMzM1NTScHB1SUr/73w7wvx0waGD/JYv/os+Zm5v725jxL14EqqioODs7paenP3ny9MmTp6NGDv/j93mEgkV+/VpWUCsFMaUk3xVVOjc31z69e67fsLlpk8aOjg6VvTnwM0AADZVg7779x0/4sNnsMaNH9eje1crKSlVVJTEx6fGTJ5u3bI+OjhkzdoLflYsmJibYPXJ0yfdywN17+vr6PieOWlvXysrKGj12YmDgq/UbN+/YtpnRov76849hQwdXyt75/DmcqFIGDxoweNAA+pRNm7fu3LXXxsba78pForJVxaOCy+UuWvyPtrbOxInjSp0hMPDV/gOHJV9gRkbG9JlzMjMz27dru2LFUrJu1f92wIyZc06cPOXhUbd3rx7UzCtXr33xItDB3m7P7u0WFoI69dt3AmbOmnvw0JH69Tw6dmxPKNK7d+8JgnBxdj5/rkQFhBTEl5IcV6QkZs6YdvnK1UWL/zl+7BCLxarszYEqDznQUNG4XN6+fw8SBDF92pS5c2Y6OjpoaKhzOBwzM9OePbofObTfwMAgPT3jwMEjMq6oa5dOocFvlCR/Qxm25+HDxwRBtGrZgqy009LSGjSwP/VLCb8mJTkqGJ0dp06f/fDh48gRQ0vNIsjOyVnw+58sFktFRdIaovMXLiUmJpqYmKxZvZxaZpvWLYcMHkgQxJkzxalBsbFxp08L/ly9egUZPRME0bpVyzmzZxIEsWXrDkLByP1St66sD+jKLSV5rUh5mJpWG9C/X2DgKz+/65W9LfAzQAANFS0mJub79+8EQXQqraqmRg2Lzp076OrqfPv2DftGvjS1NAmCCA4J4fF45JT4+HiCIKqbm6Oof1lV7qjgcrm7du3lcNj9+/UtdYY1a9ZHREZOGD9GR0dHwmXm5eU52Nu1b99GS0uLPt26luCmIiExkZrie/lKfn6+a20X19ou9Dn79+ujoqLyKSwsNPQDoUhBRXGtu4zLKbeU5LUipTJwYD+CILZt31XZGwI/AwTQUNE0NYsaCL4PDil1hsWL/nz+9OGG9WvIPwcNGeHk4r5r9z76PC9fBjq5uDu5uN++E0CffvjIMScX94mTppHNkpxc3Nt37Eq9e/Gir5OL+//+XJyWnr5m7Ya27TvXqevVolW7RX8vJWP6T2FhM2bNbdSkhZu7Z5duvQ4fOcbn8+X18bK25/c//szMzNywcUvHzt3r1PVq0Kj5xEnTnj57LloyoaEf5i1Y2Lptpzp1vdp37Lph45asrKw+/QY5ubi/eBFYbsl37tiBIIgPHz7u2LmbLP9/9wuarA1V5GP3mJiY5StXd+rSw93Du55noz59B+7avS8zM1OKOZevXO3k4k42VhsybKSTi/u/+wWPMigpKalL/1nRolW7OnW92nXosmLlmkRa6EN5/Pjp3Hm/t+vQxaN+Qzd3z2Yt2k6ZOvP+g4dSfLtRv41zcnEfPHQkIT/HT/g4ubj36TdIaHpiYiJ5zMfGxtGnp6ambty0pVuPPh71GnjUb9i7z4Bdu/dlZWVJuLoKPirOnrvg5OL+9+J/7j942LVbb3cP727de1+7flP07CjLzZv+32JjGzVsaGZmKvruw0ePBQXo5Dhl8kTJ99ro30b6Xjq3eNGfQnPeCbhLEEQdN1dqyouXghPN06u+0JyamppOTo4EQZR65srR+3fBglabEsS1Yg5OSUpJ8hWJIq9ss2bPT0tLW7J0eYtW7dw9vDt06rZ6zfpST8lSPy71lVYMezs7V9fan8LCHj1+IsX3AqBDAA1yEHD3Xs/e/et5NhoybGS5T35NTEzc3d0Igvh78dIDBw8nJSWLn79tm1YEQdy//4A+8UHhc2cyGCqxJQH3BB9p21rMAhMSEnr3GbD/wCFNDY1aVpYJCYknfU6PHDXu/v2HffoOunMnwKJ6dWNjo7Cwz8tXrN6+Y5d8Py4qOTmlb//Bu/fsy8nJcXZ2zMvLu30nYOSosdeu36TPdu36zX4Dhly86JuRkVHbxTk7O2f3nn0DBg1LT08nJNOwYYOePboTBLF12845cxcMHDQsNTV13NjR3bt1IRTj9p2Art37HD58LDo6xtHRwdKyZnBI6MZNW3r1GfDlSwTTOWtZWTXw9mKzBVctF2fnBt5e1asX15J+T0vrP3DIsf9OaKhrODk5xsbGHTp8tGv3PsEhJe7TVq1eN/K3sZd8r+Tk5Do62Fta1kxNTb15y3/M2InHj1e9XM+goHddu/XetXvf58/hFjUsbG2sP3z8tHHTlj79BkVHxyjnUUEQxNugdxMnTUtOSXZwsI/8GmVsbCT5Zy9f9SMIomXLUjrHSE/PWLhwEYfDWb1qmeT5G0L4fH5aYbvASZOn3Qm4a2RkOG3aZOrdyIivBEFYWVqKfrBmzRoEQQgd2PIVGfk1LT2dxWJt2ry1Q8du9b0au7l7tuvQZfmK1QkJCRIuRJJSksuK0tLSBg4e/t/xk2pqak5ODjEx3/YfONSrz0AJK+nlfqUltWzRTHAUXb4q4fwAZUEADbJ68yZo0uRpISGhWVlZL14EjvptXFyc4BGwGMuWLtbT1U1Pz1i1el2zFm369B24YuWa6zdupqamis7cprUggA589ZpeGfng4SPyxZMnz6iJWVlZT589Z7PZ5EfKEnD3Ho/LO3f2pO+lc76Xzu3dLUhbDA4JGTdhcuvWLe/d9T975uTtW9dGjBhKEMT+A4cLCgrk+PFStyc7O/vQgX0Bt2+cOvnf3YCbDby9eDze2nUbqHliYmLmL/gjLy9v9G8jH96/ffLE0XsBNxf9tfDz58+RkYJfdAn9vWihibFx4ZPoqwYG+tu3bZo7R5C7qQjh4V9mzJyblZXVrWvnB/f8T/v8d/H86et+vu7ubpGRX8dPnJKdk8NozmFDBx85vF9dXZ1sr3bk8P4unTtRq4uPT0hJSd23Z+f1a76nff6743+tgbdXamrqjBlz8/LyyHkePnp84OBhDoezYf2aewE3fU4eu3r5gv9Nv0aNGggSWLdtp9IYqoSUlNSJk6cnJiW1aNHs9q1rV3zPnz1zMuD29WbNmoSHf5k6bSaXy1O2o4L07t37hg28b9+6fubU8fv3/L08hSt0y8Lj8ch7Zs/69UTfXb5i1bfY2IkTxrk4O0u9bYePHPNu0HTEqLH+twPs7exO+xyvZVXco19SchJBEEZGpUT8Bvr6hTslhVCY9+8FtcJ8Pv/a9ZsZmRkO9na1rKyioqIPHznWvWffN2+CJFmIJKUklxXdf/AwJiZm65YNN69fOXWy6JRMSEiYNWd+uVdFRVxpSZ71BQcbaqBBdgigQVYXLl6i/06npaff8r8t/iNOTo4Xzp9q364th8Pm8Xjv3gcfOnx02vTZjZq0HDRkxMWLvvTncXZ2trVqWRUUFFCxckZGxps3bx0dHfT09EJCQ6mw++Gjx3l5eR4edcut0Pr77/9RPx7NmjUh0xlNTIzXrVlJNiFis9kTxwsa+GdmZkZERMr346KWLV1MxnAEQejp6s6dO4sgiK9fo6hbkV279+Xk5LZo0WzB/DmqqqoEQbBYrKFDBo0fN4aQ2LPnL/r2H5yYlER1qOzgYE9I5Z9lK8l0AqF/PXsL2p+Rtu/cnZubW9e9zto1K/X09MiJlpY19+7eYWhoEBER6eNzmumc5WzV0kVUX7YmJiZbt2zQ09WNiIyk2gy9fx9So4ZF925dunbpRDXDNzWtNm+OoMCTk1OSk8t5HiLk4IG9ocFvKqXzZjLUS0hIsLautWXzBiqfwcTEZMum9cbGRu+DQ65fv6FsRwVlzpyZGhqCeyFG3QmHfvjw/ft3NpttZ28n9Ja//51z5y+6ODtPKqNrDgn3Wmpqqpubq7OzE4fD/hQWNmHilLCwz9S7OdmCezl1dTXRD6oXfh3qtlAR0jMyLCwsatSw2Ldn54N7ghvpy77n/K5cdHWtXXg3NZXMcBDzNSUsJUYrEuOvP/+gusc2MTHZtnWjvr5+WNjnK1cEjxHKJfcrLUEQ5OEdFRUt4SMagLIggIbKYWFhsW3rxrsBt1YsW9K9WxdzczOywiMw8NW8BQuHDf8tI6O4C1KyRpnKUn3y5BmXy23SuJGHhzufz6eSDm/fFiQstm0jLn+DIAg1NbWmTRrTp9SoIXj22rhRIzI2JRkbG3E4ghMko2TCrowfF6Whod6k5ALtbG3IF2mF6Rl8Pv/WLcE9yeCBJXpDIwhi+DBB7Yskzpw9P3LUmPDwL23btt6+bZO6unpKSuq4cZNTUgS3H5u3bO/Ve8DWbTsJOeHxeGQ6zbChg8mkC4qBgUGvnoJOwW4WfinJ5xTPxMSkU2E6L/3j7Tu0ozJZCYIYO2aU/02/1auWC32W3IOC6KcwPKoqbtwQJPn07NFNaOAhbW3t1q0Ep8ztO0VfXEmOCoqmpqZzYcYwU1+/RhEEYWZqKvSVU1JS/1q0REVFRZbkDdKM6VPPnDp+4dypa1d9a7s4f/wUNnzkaKpHZDaHI7h9JUrrBK3wrp/NUuCvav9+fW7f8vO/6de8eVPqDtDauta+PTt1dXWSkpKPHP1PzMclLyUZV0QyMDDo3asnfYq+vn6Xzh0FZ3R5lSyKuNKSzMxMyTu3qCjBsQQgNfQDDbLq2aP78RMnqUpoPV3ddm3bSPhZE2Pjvn179+3bm8y6e/Dg0Umf08EhIc9fvJw7749dO7eSs7Vp0+rAwcNUAE3mbzRu3NDY2Oju3fuPHz/t0L4dn88PuCuIw9q3K2ftRkaG9Ouv4DQo/C0xNDQQmpPDUeFy84Sap8j48VIKwcSE/AGgaGpqFnU4UPhQMjk5hawgdHYWjjmMjY2qm5t/i40Vv4q3b4P+WrSYy+VNnTJp2tRJgr5sV/wze878iMjISZOnHTq4z//2nZCQUC+RplFS9/iblJSUlpZGEISra23Rd90KW2WRPTpLPqd4Li5OQvG34FlH4YgJYSIfz83N/RoVFRkZFRERERIS+uz5C3I6j19lUjh4PB75vS5f9nv0SLhFVExhJzafw8OV6qigVKtmIrqzJJGcLEiQ0NUTrrRevHRZYlLSjOlTyJZ8cmFpWXPzpvU9evZNSko+6XNq7JjfyG7+MjMzc/NyRefPzRVMJIOzCmZkZNilc6eTPqfv3384dYpgV5ZK9lKScEUkN9fanML7DTpy1ZJkisv9SkvR0dHNyckljyUAqSGABlm5u7vt3LF1w8YtkZFfnZ2d/vfHfFPTalIsx8rK0srKcvDgAStWrjl0+OjtOwGfP4fbFtbFetavb2AgeJQfFRVds2aNBw8fcTgcby9P48JMxMdPBDmR74NDEhIS7O3syh2CmApPhUj4iy7jx0UJ/UjQ8QsrtVJSiy70Qn1skXR0tMtdxZ69+7lcnkdddzJOIrvdDQv7vH3HrsBXr4ePGB0SEkoQRIfC+lq5yMgoqg0qtZMsbW3BF8kpfNgt+ZziaWtrl/Vx+ijTL18G/rv/0O07AVwul5rIqBGbksjMzCIztj+FhRFljLhH3pkoz1FBUVcrJQVCEuQ3Eqp+9r181c/vumttlwnjxxJyZWVl6eXtee/eg7dB78gphoYGCQkJqamlJDCQ1fZGZRxLWVlZ9TwbSbhSKXqLt7GxJsdzLWsGeZVSuSui6OsXpWPRaRdexNLT0iv+SkvRKuy68bvYswOgXAigQQ5atmjeskUpjeJLNXnqjOfPX44fN5qs0RE1d87M/46fzM/P//gpjAygORx2yxbNL1y8dP/BwxYtmn35ElGvnoe2trara20yoy4xMfFOYX924vvfqKK0fvyQZGRkGhgI175kZpbfYdnbt0GiHRdMmzrpc3j41avXXr95S94INfD2ktc2U+FsRkaGaHdj5M8nWZMk+ZziZWcVR8nFHy988k79kF+56jdn7u88Hk9fX9+zvoetra2dnW0dN1dDQ4OmzSV9bFJBRKrThNJLyCBAMK7n7h0tCjsWYKrijwrZkU1IydQmypXCfjnevQ+u7VZKy8Kx4wW3B61atti9a5sUa6xZmDaQ9r0o2LK3s/vw4WNUVLTonNHRgok21oL4UhSbzalfWsNHUeZmgny2UmXn5CQnJevq6lBNBShkS1mNH52EimJUSrKsiL61ohPJRIuybjMqxvfCvalR8jYMgCkE0FDRNNTVv3//fuPGrbICaDabTWbd6dEe1LZt00oQQN9/qFZYd9WksaAuh81mN2rofe36zUePn/rfFgTQkmePVCHm5ua6ujrp6RmhoR/IrrIoaWlp5eZvCM5zVcGZHhNTYmwaFou1asWyyIjId4Ut7ps3kyYIK4uJibGerm5aenrQu3d2drZC7759J6jPq1HDgtGc4pWarkB+NUeHogfWq1av4/F47du1XbtmBb1+68OHj4TSIJ9T5+YW9RxCiSsc34TC4XAsLWt+/Rr1NihIugC64o8K2ZmYmFB1vRRHB/tSazRfvAzkcrmOjg4G+vqOhck8ZZk6bdbrN28mT5wweLBwMwOyaRo16GDdunWuXPV7GfhKaLasrKyQwt7Z6tWrW+oqNDTUZW9s2rlzj2+xsWPHjJo3d7bQW2/fCs4UMbkZjEpJlhWJP63I/j0cRNqAVhgul0d2/Un2PAMgNTQihIrWp08vgiBevX4jNAoG5eCho3l5eXp6eu51BN1Fk5o3b6qmpvb4yZOHPxKgyemNCyNpX98r7969NzWtVqdO8ZAHPw02m022jPQ5dUboLZ9TZyXJ/PP28iRLiUyNpcTFx9E6+thz4+YtOW4zWbV57NgJob7hUlNTL168TN3tSD4ntWQquYXu69coKpW56NvFxd+86S/4eDtB6aWlp5Nftm/fXkJPhy9eKnpizi0ozuuoLGR1e3RMjFAFHvld6Fq3bkkQxH//nRRN1Rg6bFSLVu3Ed45b8UeF7Mj8gbS0NHrhzJwx7cjh/aL/dAs7apg/d/aRw/vnzJ4hZrFsDjs+PsHn1Gl6Yg/ZaRqZIdahQ1tySqeOHVgs1qtXr4U6Mz51+iyXy3V2dpKlB71ykde9K1ev07OSCIL4+CnM//YdgiB6dO9W1mcZlZIsK6JERUU/KSw9SnJyyrVrgp5hOnUq0d63IsUnxJPXGVvb0p8VAEgIATRUtGZNm3QsHMR7zdoNo34b5+d3PT4+oaCgIC09/emz5wt+/9+69RsL28JPoWe1amlpNWjglZ6ecdXvuqaGBjU+FtlM+07AXT6f37ZNa6rB+E9m4oRxampqdwLurlu/KT8/n5zoe/nqlq3bJfn4uLGj1dXVs3Nyxo6b9PTps7y8vNjYuH3/HuzTd1BiUlJ1c3M1NTUulzdj5px9/x6Q2zZPHKehof76zdt58/+gIryoqOjxE6akpqZaWtbs3asH0zmpRPCY0rqgmjN3AZmWQH584qSp2dnZ9ep5tGrZQpBjra2tX9hTr4/PaWqgvoyMjK3bdlL3ckz7IFPESIQeHnU5HHZ2dvbatRvIrm25XO5/x08ePnJMaM4xv43S09VNTEqaOn029SAiMzNz0d9Ln794mZCQ2KZwECKlOipk5OToqK2tzePxXr96I/VCRPfa+LGjORz2++CQvxYtofqbf/3m7aRJ03k8XrNmTagUNXNzs/79+vD5/GkzZlMt4fxvB2zYuFmQnzZpAqFIY8f8pqqqGhMTM3vuAqoa/u3boPETpnC53GbNmrQpvKcq62sqaEVizJ3/B9Vp9LfY2MlTpqelp3t7edJT/hRxEolZZmDh0wNzczPqqQKAdJDCAZVg/dpV2lpa585ffPT4iWiH9qqqqlOnTBJtzt+2Tev79x8WFBQ0atSAanhnZWVZs2YNMiXxp8zfINnYWC//Z/GCP/7cu2+/z6kztjbWsbFx32Jj69RxI0NGjopwa3c6W1ubjevXzJozPyzs8/CRJbqOdq3tsmvnttDQD5OnzsjLy3v0+MmY0aPkch9ib2e3cf3a2XMX+F6+euOmv6OjQ35+/ocPH3k8npWV5Y5tm6lWg5LPSW7wnYCEv/5e8t/xk/369e7Xtw853aOue8y3b/0GDHGwt1NTVw8JCeVyufZ2dls2rSe/DpvNnjF9ytJ/VvjfDmjesp2NjXV+fv7nz+F5eXlt27b++PFTZOTXuNg4sq/ZSmRibDx2zOjde/Yd+++E37XrNWvU+BoVJRiusm/vZ8+e08fNMTc3275t05Rps548edq2XSdHB0c2h/35c3h2djaHw1mzeoX42tBKOSpkxOGwmzZpfP3GzecvXlBdp8vOzc112T9LFv299MzZ81f9rtva2mRmZoaHfyEIooG316YN6+gzz583531wSFDQuy7dejo7O2dmZpKR9NgxozoqoMElnZ2d7drVK+b//j9//zstW7e3s7XJyc0l+6ipX7/e5o3rlGpFBgYGPC6v/0DBKamuoREcHMLlcp2cHNetXVWJx9Lz5y/JdjuVtQHw00ANNFQCVVXVlSv+OXXy2G+jRrjWdjExNlZRUdHT03N2dho75jffi2cnTiilnTg1vmDjRiUas5P50Do6Og0behM/rx49uvmcONqhfTsOh/026J2amtqUyRMPHdhLvivUL4Gotm1bX7p4ZkD/vjVqWKiqqurr6zdo4L3sn8WnfI6bmlZr3rzpf0cPenrWW7NqhRx/29q0aXX50rlhQwebm5t9+PAxJjrG1bX2/Hmzz5/1ERqtQ/I5lyz+q3WrlhyOSuCr1wEB96npZmamZ06d6N2rR1Jy8sePn2rVspo2ddIpn2P0PmGGDhl0YP+epk0aa2lphoSEJicnC3pI3L9nx7bNzZo2kbB72gowe9b0dWtWenrWy87O+fgpzMrScvWq5SuWLRGds0ED7yu+58aO+c3WxubLly/h4V9qWFgMHjTg8qVz3bp2LndFlXJUyKhnT0HywN27xbteLvr07nnuzMk+vXsa6OuHhIQmJiZ6e3muWLbk4IG9urol+ofR1dU5duTgrJnTbW1tP30Ki4uLr1fPY+3qFaLpworQuXPH82d9+vXtY2xs/PFTWGJCoqdnvSWL/zp6+ECp/dhU4ooMDQ3OnC46JcM+hTk42M+bO/vk8SNkr/+VhewOlRy+HkAWLMm7TnTyLNGlOUEQQQ9LH+Zqx2nB9Mn9BI/pAUBxUlNTGzYW5Cc8fnhXkq4qAKo6Ho/XpVuv8PAvvhfPSj1oIijUxYu+8xYstLGx9rtyUamK+unTZ8NHjqnnUffE8SOVvS1QccQHpW5NhKeHvhA0tSoXaqABqoBp02d369HH9/JVoenk2DHVzc0RPcMvgs1mT544niCIk5IN8A5AIY+ZcoeAAZAEAmiAKsDJyeHjx0/r12/6+Kl4zIwnT56uWLlWMAj2sCGVunUAFapr1y4O9nbnzl/EYHIguaio6GvXb9avX69ZM0G+FoCMEEADVAEjRwx3dHSI+fate48+HTt3HzhoWKvWHUaMGpuamtq9W5fRv42o7A0EqDgcDnvVymXZ2dlbt+1AuYOE1m/YzOGwVy5fihIDuUAADVAF6OrqnPb5b+mSRfXqeWRmZr17H8zj89q0brlt68Z1a1fJPrYtQNXi5uY6aeL4kz6nya4hAMR78yboqt+1ObNmWlvXQlmBXKARIQAAAAD8nHagESEAAAAAQKXDk18AAAAAAAYQQAMAAAAAMIAAGgAAAACAAQTQAAAAAAAMIIAGAAAAAGAAATQAAAAAAAMIoAEAAAAAGEAADQAAAADAAAJoAAAAAAAGEEADAAAAADCAABoAAAAAgAEE0AAAAAAADCCABgAAAABgAAE0AAAAAAADCKABAAAAABhAAA0AAAAAwIAKk5kBKkF2Lvfw9XC/Z7GhkWkp6XkqKmwzA3UPe8P+raw6epvT57z1Mm7Akgfk67izvVU4LOwwutSM/BXH3o3qZFu7lp4UM9OLN+lCH8WV7YOghB7/u0efwmIRHDZLXZVjpKdW185gUg+HRrWNxcxfqoVDa88Z4CzZBiReeBD1ICgxLjknI7vAQFfVzkKnlYfpiA42ZoYapX7k5O3IPb5hH6LSuTx+NX31MV1sp/dxLHW6q7V+pRyl+y6HLdjzmiAIS1OtV3s7yXHJZX13ZZOZU2A18CL5et2ker91sqnsLVI6y4++33AqhCCIJaPqTO3tIPRubHLOupPBN17Exafk6OuoNnWrNmeAs+jFpBIvHQAVCQE0KLWQyLT+ix/EJGVTU/IKeOGxBeGxmefuR3VqUH3/vAbqapxK3cYqgM8nTvhHLD4UlPg9d3gHGznOXDH4fKKAyy/gFmTmFHyNz7r8OGbtRIUEQCkZeRM3PLv5Io4+MSE1NyE19/H7pI2nPywY5DKjr3B0eOzml+lbX1J/RiVkaWuoiJn+M/kVvuMv4tH7xO3nP5T17seo9G4L7yZ+zyX/TEjNPX8/6uqTmMN/NG7naaa0lw4AxcGVDpRXbj5v4NKH9OhZiN/Tbwv3vVk/uV7FblfV8zUha+qWF4qYuVLw+cT8Xa+aupk41tSV42LTsvK7/XE3JDKtrBly87hLDwdFxmUKHXInb0eSL1rWNT38R6PMnAIdTZWypj9+n0T8RMr67lC1nL77dcbWl7n5vFLf5fOJqVteUNEzJTefN2Xz86c7O+hrq1aJSweAHOFKB8rr6pOYqIQs8gn+7P7Og9tYWZhoZeUWPHmfNHtHYFxKDkEQR29+WTjM1VhPjSCItvXN8HzwJ3NtTSsvJyMen5+bx/v8LWP18eDLj2MIguDx+TsvfNw4pX6p80u3rrk7X1HRs011nQWDXVp7mOppq35LyvZ9FLPeJ+R7Zj5BEAevhXs5GQ1uW4v6YExi0T1eBy9zHU0VKoIsdfpPdpSW9d2hqngQlLjpdKh/YImnLkIevU98HppMvl42xn1URxv/wLjRa54UcPmJ33NP3o4c382uorYXQFngYgfK6/O3DPKFhbHmwqG1ydfqqmqdGlTn8vgjVj4mCMGT/ddhKW3qmYnPgQ4K/77OJ+TB24ScfJ6HncH8QS7N3atZDryYlVNAEETg3k5WplqC8OtZ7JBlDwmCaOhifO6f5rsvfTpz9+un6Ax1VXZDF+PZ/Z29ncsJzs7eixq37ilBEFoaKl9P9qCmX3kcM7xwg9VV2TGne5ETj9+KICtsOniZb5paf+2J4Jsv4+KSc6oZqHduaDF/kAt5Y1Cus/eiDl8Pfxf+/XtmvqoK28JEs5mbybxBLhbGmgRBTNzw7FTAV2rmVjNvCZIdx7hP7GEvuijJZ77/NmHNiZDATynqKuwmbibzB7m42egLzRMckbb5TOjdNwnJaXkGuqqejkZjutiSO4sRNoulqc5xtdbfN6+B14Rr0YVB27svZVYVS+Ft+Pczd4u+uJuN/qUVLfS0BJVqBEHUMtOe0suhg5d5h3l30rIEMfTK/973bWmpplLUCDvnR72dUDZRqdPFHKXJ6Xk7L3zyexrzJS6Lw2ZZVtNs5WE2qac9uR/lWKrZudxNZ0JPB3yNScw2NdTo6G0+b6BLNQN1odkkWVFZ350gCC6Pf/Ze1MnbkcER35PT8oz01BrVNhnTxbaJq0mpydn9W1p2bWSx5FBQTFK2rYXOn8NcOzWoLsejSOoziOmVgdFFQMINKKuUDHXUHr5LJAjC2UrvwdZ29GVO3/ry2M0vBEHUczC8ua51qV88PiWnx//ukq/NDDVy87mpGYIjXAh510oQhH0N3UmFl4KujSzae5lfffKNIAjfRzHju9nJ99IBoPwQQIPyohpsRSdmT9r4fGIP+7p2BuSUro0sJK/Gu/w4Zuzap3kFRb/0D98l9v37/u453mI+8j0zv8vvAa8+pZB/5uRxrz+PvR0Yf2Zps6ZuJX7+5SI2Oaf1LH+yTp38vvsuh/k9/XZhWXNrc23xn/3fv292XfxE/cnN436Oyfgck3HxYfTNda1tquvIfWvJ0H/61pc8Pp8giKzCEr71Mu7KqpbUDiIfCk/d9CKfW1TsCam5fk+/+T39Nr6b3cpxdaVbr5oKu3YtfTKAjk8tKi65uPggmnq9cUp9KnqmONTUnT/Y5c9/35A76GFQYisP0/6LH9Cr7ubuDJy7M9DGXNumuk6p05/v7ljWBrz5nDpw6cP4H8cAQRDvI/LfR6QduhZ+8u8mjWubyKtUs3O5Xf4IeBOWSv4ZlZD175XPvo9iLi5vbl+jOCWm3BWV9d3J75j4PXf0mqcPghKoGWKTc87fjzp/P2pcN7sVY93ZLOHWk8GRaefvR5NrDI5II9MJFHEUyXIGKeLKwGgDhEppVn8nMoAOiUz7FJ1O7UEen3/tmSC6JQiiXwvLcrehZV3TPXO8u/5xt9QA+u3n7+SLBrT7hCauJmQA/e5L0bEkr0sHQJWAbuxAeXVpZGGgUxTH+NyJbDPb32XUlbFrnx7wC4+MF6R2SCI6MXvypudU9Ezi8vjTt77My+eW9amQyDTqN5KSz+WtORFMKMCbz6lU9EyJSsgau+5p4Q9NmR69TyR/emtW07q9oU3MqZ4317WuYSKotUrNyN9+/qMitpYgiFnbA8mfQEpOHnfVf++pP9+Gf5+2uTjuodvjG3b0hqBiTAr5XN67L0W/5Ya6ElXPS4gK9WzMtes7GJY6T+9mNanXZNQiL2lZ+UOXPaJHz5TMnIIxa55m53LlVaqJ33Op6JkSl5IzZu1Tap/KuCIenz92XYnomW6vb9jyo8WHCiUo/Du1Rm0NlY7e5go6imQ5g+R+ZWC6AUKlNKufk+mPioZLD4vqiQmCePw+iUxZZrNYvZsXH7dCWCxWi7qmPn83Pbu0mYm+8CMIypfYooeB5kbFD0Oo16kZ+aWG3dJdOgCqCtRAg/Iy1FHbM6fB8JWPc/OKIt34lJxz96PO3Y8iCMLb2Wj+IJdyn+Tuv/I5I1uQp0EQxOjOtjP7Oamrsk/4R/5zJKiAKy44NdRR2zytfmsP07BvmSNWPCJD9sCPwr+d8lLNQH3DpHrN3at9TchesPsVGZ8Ffky5/SpOzHc85BdOvvh9sIt7YRVOPQfDIW2t154U/JwHF2b07prtvXCYa71xfuScdza1rVP2A1MJZ9bXUd02w7N5nWoRcZmj1zwlU4efBBc3j1t7Ipi8abG10Nk0pX59B8PY5Owlh99deiio6N10OnRoO2uRKsgy8flEdm7B52+ZK4+9pxqVUpWydB3n3yl1CfY1dJ/saC9mFdQNjHPZffyZG2noaamSWRzkZpxa3FSQ8jH66rfCP4U6RytruqiDfuHU95rV32lsFztNdc7Wcx82ngolt83nTuTIjjbyKtUaJpobp9Rv6GL8OSZj3u5XZHprUPj324HxbesLDjZJViTmu5+7F3XvTVH03M7TbNEIt1pm2oEfU+btfvUxKp0giK1nPwxuY0Wv8CZ52BseWNBQS53z8mOKhhpHvkeR1GeQQq8MUmwAvZS0NVT6Nq+5szAEv/QoelZ/J6Gki2bu1crqe5G87Jxb2qzcjUzPKrqE0nPc6d2tpGfly+vSAVBVoAYalFrb+mYBG9v0bWGprip8rD4LSe6/+MGq/8qp+PF/VfSU2cvJaO1Ejxommib66lN7O4zpUk6rl5Xj63ZtZKGloVLHRn9q76KeyzJzCoQqs+Vl4+T6XRpZ6Gqp1q6ld3hhIyqFwP+luMY9u2Z7J13ok3ShD71NG/tHUVF3DnK39Lc67T3NNdQ4TpZ6VKe/3zPzuTzBPUleAe/Wj81eOqpOUzcTTXWOTXWd3bO9yUzZ8NjMsBhBIFWujvPvGPc8a9LrrOXAiy1n3vL78VRaXY0ztoutHL9RSnoe+UJXUzh5g077RwCRVtigUF78nhZ9r47e5n8OczU30tDXVv1zmGvj2ib9W1run9+wbwtLOZbq9hlebeub6WiquNsZnFjUROtHJHT3Tbxcdt/RmxHkC4eaukf/19jVWl9HU6W5e7WTi5qQS+Dy+Cd+dN9Bt3ikm5Wplom+egcvczl+X/meQfK9MkixAfRSIghiQGsrcvrrsNSvPx7NXfkRQPdvWX7+RrlyflRhcNjF9yv019QMMl46AKoQ1ECDsnOoqbtnjndalsfd1wn33iY8CEoIjiiulVl7Mripm0lz92plffxzTNHDx07eggZJlG6NLXZfKs47FNWCtsxaZsWJyAUFPKr1mOTE/ziocFjtC38LSYY6ao1qG19/HktvSSlGbj7veWjys9CkV59SnwQnUZkAPIX9JrWsa0q9ptdv5eXzNNU5X2IzqR/UYSselbqED1+L8zWZUuWwt8/wtLWQZ3q3toYK2ckGWcFcFipu1hVJkpbFh69FgWBTtxJHsu/KFsXzRKXLpVQ11DjN6hSvxVBHzdvJKOC1IHT+EptJ/i/jit6EFVXH9m9pqcopPllqmWk3cTW5XZg5LVply2IRDVyKx8dR9FEk9Rkk9ZWBL48NEColgiDcbQ1caumRV0XfxzGTeti/+ZxK1ourq7K7NbYgZKauxiFvD+hhbgGv+IZBQ+LO+MVfOmTfVIAKgwAaqgY9LdVujS3IH4PY5Jx9V8I2n/5A5tIdufGlrACazy+uwhHqZKC6UZmPNUlGtB4wNNSKfxcljEn5JfP88sXWTulqqgqNSFf9R+v7jGxxVTsFXP7ak8F7fcPI4E8Im1ZFJF/G+sWFo6pSvBZyj6SLjUFJ6Qxrx1U4LG0NFTNDjUa1jSf3dHAoowdoqbuxq26sSSZRUDnWoiLjszILu20he4Yh5Cc9u6jExHQDJ69SNdJVE0p7oLLJyUxrGVfE4/Opo5E6jClUuYkesbqaqvQHTYo4iijUmSHFGST5lUGSiwDTDRAqJdKAVlZLDgUVpkFHT+phT+VvtPcyF20OKwUdTRVyd2TlFhd4Jq3wJb+fFH/pAKhCEECDksrKKag16BJ5VV0zwWMM7Xm9uZHGn8Nc34V/J+tow37UMYtisQhNdQ4ZFgh12vAtuZw+HOg1Z1LkWeaVHJIgVewT/5SMvOxcLr0CJjXjR0aBlriT9O+Db6n2+6aGGs3rVGvoYhydmLX5jGBEMdGODuSFXjiiNNWLt9lvdaty+/4TQ5Z+nRlpVNv4xQdBKvDX+KxH7xNLTbA+dac466Cxa4laQBnpaKqQzbCS04r2u+JKNfF7LpfHpz9/j/txLpDBlowrYrNYxnrqZAs2Mj2aLjqxKMfAUEe4DaiWRokKSFk2Y+G+N+Tzpebu1c7/05ycmJNXfEpSWStSnEGSXxkkuQgw3QChUiL1b2n5z+F3PD7/aUhSXEoOlb8hSf8bkrAy1SJ3Jb2da+yPw8ZQR41q7S3jpQOgCsGhDEpKS0OltnVRc679Vz8L5dgVcPkRcUW/xOKHDnb48YTX76kg2qacL2yJKHcaPyqHuDx+QmrxwF3ltpKhOiEmEwofBBV18iBmsL3cPO6Bq5/J11N6OQTt77xnjveYLrbUg9FSf92FasXEYzQzxba6NlWhfuNFiWJXWvRQY9b2wOQfKdGUN2GpG0+HUrdwQrkWMnKsWXSo334lSKWgTNzwbNiKR//dikj8niuvUs0r4FE1lGTHcK8/F3XKQdbry74iJ8uir3M64Cu9D41Iwc1J0Yng6SgcEKuUDK1k2QxTw6LHTcERaVTWQUScIEGFRPawLt0ZJMeLgBQbIFRKpOrGms0Kn8Lx+cT28x/fF6Zz6GmpkknSsqv9o2UtfRzNpyFFr11Laywo3aUDoApBAA3Ka+CPxjEhkWn9Fz94EJTwPTM/PSv/xYfkYcsfhX4tyoQWGpdBSDvPop+QFx+Sf9/7OjY5Jz4lZ+Op0IM/Gr/LlzGtK6i/9r9JSstLychb7xNy+k5xfFyqRQfe+tyJTMvK/xiVPnzFY2rU3HaeZXbBkZiWRw2927NpDapO8fWPTsqo0EG15JgyqRn5olWDFEYzl0pDjdPcvSjTcdu5Dwf8wlMz8qMSspYeDjLueda451m7oZeoXAgl4W5n0L1JDfL1x6j0NrP9j9+KSEjNzefyvsRmbjod2m3hXfJRBkEQ8we5iD5GlwU5YgjZm97CfW+iE7Mzsgv+vfL59N2vV598m7blxa5Ln+RYqnN3Bl598i0njxsckfbb6ifkcEJkm1257L7+rYruRj5EpY9c+Tg4Ii0zp+D+24RBSx+SPeqocFgD2xSd3RShYFGWzfB2Kno+kPg9989/BadhdGI21Vcam8VytzVgdAYp6CIgxQaUFdMP+nG1pOqzuzW2EB3dRjodfjQg+RCVvv38x5w8rt/Tb9d+VEl0a2Qhr0sHQBWCFA5QXmM62x6+/oXs9+rhu8Qe/7snOo+Jvvo4saPIjutqu8f3E5kJvdc3bK9vGDldXY3DlbjluOTq2hloqHHI+vJTAV/pQ3OJ9z0zf9LG50ITG9U2FlPTaWqorq+tSqZOrvcJ2TSlPpvN+vfKZ58fmQZU/reBjhqbxSLzYaZteTGNeDFvoMvvQ1xKXSyjmcsyb6DznVdxfL6gdRQ5xAb93ck9HcQ/N5BaWd3YkeMLBmxqK+azm6fWD4lMI4+3r/FZ5CCRoga3rTWyo7g+6aTwW2ebfZfDyCTs3Zc+CTVvVVfj/NbJVo6lmpSWJ9osr6lbNSpbRsYVDWxtdehaONlM8Nqz2GvPhOuP5wxwtilvhCBZNqOJq4l9Dd1P0YJducc3bM+Ps57Ur6Ul2eex5GeQgi4CctyAbo0t5uwUpKtRMXc/efS/QWpTz6x2LT2yYnvRgbeLDryl3qpmoE51AyKXS4eYoToBlApqoEF5qatxTv3dlHp6KMrCWPPU303Fj3dtaqixe7a30FVYU52zcqw79accr9Aaapx5g5xFp/cpeywD8mFr+x815ZRaZtq7Z4sbLlGVw/59SNEI59eexbqMuuI04vKaE8GmBj9GcEzIJn/FNdU5DVxKPDGPTS6zZojRzGVp6GK8dmI9eqItpVezmlRvtUpFX1vVb3Wrzg1L9NZCp6bCXjDYZes0T7mvWk9L9dj/GosOpk3u5YMLGpIja8ilVBs4G4sOmWFjrr1rthf1p4wrUlNhH/6jUVlZy1N6OcwbKFFQJfVmsFjErllepbafq2tnsGyMO9MzSEEXATlugLaGClUTTF736H2tyEiFw9o7t4HoYaOuyt4+w0tfW1WOlw6AqgI10KDULE21bm1oczrg68UH0W/DU1PS81gslpGumkstvXae5sPbW0vS81GnBtWvrm619kTwk+AkLo/f0MV40Qg3+pNQ+T6On9nXycJYc/elsJDINHVVtpuNwahONi3rmp69V2bWtQqHdfR/jXdc+Hjkxpeo+KxqBurdm9SYO9BZtKGVkPHd7Iz11HZe/PQ+Io1VmDDdp0XNMZ1tG025EZ2Ync/l+T391qtw/Lzds73/9++bgNcJBVxeLTNtT7Et8xjNXJbfOtl4OhruuvjpQVBiQmqOCoftUktvSNtawztYK651o4wMdFSPLmz8PDT55O3Ih+8SvyVlZ+Vw9XVUbaprt3A3HdnRhgxkFcHdzuD+lnY7Lnz0exobEZepqsKuWU2ziavJpB729MGcZS/VWmZa++Y1WHsi2D8wLj4l18xIo3tji7kDXYTagcm4IgtjzcsrW565+/V0wNeg8O8p6XmGumqNXU3Gd7NrWLIXNvGk3ox6Dob+G9tsOh16OzAuITVXT1u1lpl2/5aWw0peNCQ/gxR0EZDjBgxobUXVdvdtXrPUGw+pOVvp3d/Sbp1PyLVn32KTcvR1VJu4mswZ4OxWMgFaLpcOgCqBJXmmv5NnY6EpQQ9vlDrnjtOC6ZP7iRv3C6ByBbyO77PoPllZFX2ql3xjaAkdvxVB5gkY6ap9PNqt4jcAAH4alx5Gj1r9hLymPd7eXi49ZAP8BHaIDUrdmghPD31ResfzQlADDT+53/e+pvKe5w50ntbbUZXD+hCdseJYUYsim+o6lRI9AwDILjk9T1ud8/xD8oI9r8kpzd1NET0DKBoCaPjJ1bM3pF6vOxmy7mSI0AwDfvQYAABQ5biNvkr2bUKZ0F1cu2oAkAtUvMFPrl9Ly1YexYPHCvF0NJrW27FitwgAQG5MS7Y97d2sZqcfvc4BgOKgBhp+chw26+Sipsf9Iy48iA6OEDRm4vL4+tqqzlb6PZvWGN7BWk0Ft5EAUFU1cjHOyCrIK+BZmWkNal1rPKqfASoEAmj4+alwWMPbWw9vb00omcFtaw1uW6uytwIAqrBdYju7BAAFQd0bAAAAAAADCKABAAAAABhAAA0AAAAAwAACaAAAAAAABhBAAwAAAAAwgAAaAAAAAIABBNAAAAAAAAwggAYAAAAAYAABNAAAAAAAAwigAQAAAAAYQAANAAAAAMAAAmgAAAAAAAYQQAMAAAAAMIAAGgAAAACAAQTQAAAAAAAMIIAGAAAAAGAAATQAAAAAAAMIoAEAAAAAGEAADQAAAADAAAJoAAAAAAAGEEADAAAAADCAABoAAAAAgAEE0AAAAAAADCCABgAAAABgAAE0AAAAAAADCKABAAAAABhAAA0AAAAAwAACaAAAAAAABhBAAwAAAAAwgAAaAAAAAIABBNAAAAAAAAwggAYAAAAAYAABNAAAAAAAAwigAQAAAAAYQAANAAAAAMAAAmgAAAAAAAYQQAMAAAAAMIAAGgAAAACAAQTQAAAAAAAMIIAGAAAAAGAAATQAAAAAAAMIoAEAAAAAGEAADQAAAADAAAJoAAAAAAAGEEADAAAAADCAABoAAAAAgAEE0AAAAAAADCCABgAAAABgAAE0AAAAAAADCKABAAAAABhAAA0AAAAAwAACaAAAAAAABhBAAwAAAAAwgAAaAAAAAIABBNAAAAAAAAwggAYAAAAAYAABNAAAAAAAAwigAQAAAAAYQAANAAAAAMAAAmgAAAAAAAYQQAMAAAAAMIAAGgAAAACAAQTQAAAAAAAMIIAGAAAAAGAAATQAAAAAAAMIoAEAAAAAGEAADQAAAADAAAJoAAAAAAAGVAjl03X0LNGJl/dvrIxtAQAAAICK07UqxIEqyl9k9LeUrfgAAAAA4FeLA1WUs9TWLPqd/tb8pauoeZSn7AAAAADgF4wDVZSt1ISKjD6RLD7lKTsAAAAA+AXjQLaS19jTrVn0O1mCEs4PAAAAAEquaxWMAys/gBYqBaqWntGnAAAAAKDK6Vo148DKD6CF7irKLbtS6/YBAAAAoIpaU9XiwEoOoIVuICQsu1I/CwAAAABVSNcqGwcqRQ00/WZCkrJTkpsPAAAAAPgF40ClCKCFMLr/AAAAAICfxpqqEAcqYwBdVcoOAAAAAH7BOFBJA+gqUXYAAAAA8AvGgcobQCt/2QEAAADALxgHKkUALUmeOH0eJSxHAAAAAPhF4sBKDqAlGYyxrPsPZRjIEQAAAAB+tThQKWqgJe80e/7SVcpw2wEAAAAAv2wcWPkBtIQ3EEJ9/qH6GQAAAKCqu1w148DKD6CpUlCeuwoAAAAAqBiXq2AcqEIoh8v7N5JDMpJlJ3SfoVRZLwAAAADwK8eBKkpYdmJSYZShyAAAAADgV44DlSiApsqFKj7RtwAAAADgp3S56sSBLD6fL+GsTp6NhaYEPbxR1sw7TgvemtyvvWybBwAAAAAgjXLDUbcmwm+FvnhUZRoRAgAAAABUFewKCPwBAAAAACqSQqNQRQXQSN4AAAAAgMqloIhU4SkcqIQGAAAAgIqk6PhTgQE0KqEBAAAAoLIoLhaVKYAWbbpY6najEhoAAAAAKoaEfcGVG8fKJ4CWsF8PIYihAQAAAKBiyNKTsuSxbkV0Y4cYGgAAAAAUrcLGIWEwkEqpY6mIH06FjkrkQG40AAAAAMgR0ziz1PwNyWugmQXQTMcjFEJPhkYYDQAAAAAyki68lHoMQrkF0FLH0AijAQAAAEA6UkeVMlY/EwShQlQsoXxodNABAAAAALKo+LwGxjXQsldC0yGABgAAAIAKi5tlr36WZwAtdQwNAAAAAFAByur7mWkALU03dtJ1CA0AAAAAoGykiGzZclyTLAO6AAAAAAAojlySN6RP4aAglwMAAAAAfpHMDcWORIiqaAAAAABQBoqIS2WqgRZTCU1Cs0IAAAAAUMLQWZZGfbIG0OXG0AijAQAAAECpap1l7BJDDgG0JDE0CRXSAAAAAFC52RqydygnnwCaURgNAAAAAFDx5NUXszwbEaJ/aAAAAABQTnKMVOXcCwdiaAAAAABQNvKNUeWZwkGHdA4AAAAAqHSKqN5VVABNQSQNAAAAABVMoWkRCg+gKYikAQAAAEChKiaduOICaAAAAACAn4BChvIGAAAAAPhZIYAGAAAAAGAAATQAAAAAAAMIoAEAAAAAGEAADQAAAADAAAJoAAAAAAAGEEADAAAAADCAABoAAAAAgAEE0AAAAAAADCCABgAAAABgAAE0AAAAAAADCKABAAAAAAjJ/R9xlKUOTYVsfQAAAABJRU5ErkJggg==' alt='AFTER-SCHOOL SPORTS CLUBS' style='max-width:100%;width:520px;border-radius:10px;display:block;margin:0 auto;box-shadow:0 3px 10px rgba(0,0,0,0.12);'>",
+    "options": [
+      {
+        "key": "A",
+        "text": "On Mondays and Thursdays from 4:30 to 5:45 p.m."
+      },
+      {
+        "key": "B",
+        "text": "Only after January 10th on Wednesdays."
+      },
+      {
+        "key": "C",
+        "text": "Every Saturday morning at the PE Office."
+      },
+      {
+        "key": "D",
+        "text": "On Tuesdays and Fridays from 4:30 to 5:45 p.m."
+      }
+    ],
+    "correct": "D",
+    "explanation": "<b>Đáp án D.</b> Thông báo nêu rõ: 'Swimming & Football: Tue & Fri (4:30 – 5:45 p.m.)'."
+  },
+  {
+    "id": 18,
+    "section": "PART B. SENTENCE SKILLS — ĐỒNG NGHĨA, KẾT HỢP & SẮP XẾP CÂU",
+    "sectionBadge": "Câu 18 – Câu 21",
+    "question": "Choose the sentence that is CLOSEST in meaning to the given sentence:<div style='margin-top:8px;padding:10px 14px;background:#f1f5f9;border-left:4px solid #0d9488;border-radius:6px;font-style:italic;color:#0f172a;'>&quot;Doing yoga is not as tiring as running a marathon, yet it keeps your body very flexible.&quot;</div>",
+    "options": [
+      {
+        "key": "A",
+        "text": "Doing yoga is much more tiring than running a marathon."
+      },
+      {
+        "key": "B",
+        "text": "Running a marathon is as relaxing as doing yoga."
+      },
+      {
+        "key": "C",
+        "text": "Running a marathon is more tiring than doing yoga, yet yoga keeps your body very flexible."
+      },
+      {
+        "key": "D",
+        "text": "Doing yoga does not help your body become flexible at all."
+      }
+    ],
+    "correct": "C",
+    "explanation": "<b>Đáp án C.</b> 'A is not as tiring as B' đồng nghĩa với 'B is more tiring than A' (Chạy marathon mệt hơn tập yoga)."
+  },
+  {
+    "id": 19,
+    "section": "PART B. SENTENCE SKILLS — ĐỒNG NGHĨA, KẾT HỢP & SẮP XẾP CÂU",
+    "sectionBadge": "Câu 18 – Câu 21",
+    "question": "Choose the sentence that best combines the two given sentences:<div style='margin-top:8px;padding:10px 14px;background:#f1f5f9;border-left:4px solid #0d9488;border-radius:6px;font-style:italic;color:#0f172a;'>&quot;Wear a warm jacket before cycling to school. You might catch a cold in the chilly wind.&quot;</div>",
+    "options": [
+      {
+        "key": "A",
+        "text": "Wear a warm jacket because you want to catch a cold in the chilly wind."
+      },
+      {
+        "key": "B",
+        "text": "Wear a warm jacket before cycling to school, so you might catch a cold in the chilly wind."
+      },
+      {
+        "key": "C",
+        "text": "Wear a warm jacket before cycling to school, or you might catch a cold in the chilly wind."
+      },
+      {
+        "key": "D",
+        "text": "Wear a warm jacket before cycling to school, but you might catch a cold in the chilly wind."
+      }
+    ],
+    "correct": "C",
+    "explanation": "<b>Đáp án C.</b> Cấu trúc mệnh lệnh cảnh báo (Warning Imperative): 'Mệnh lệnh + or + hậu quả' (Hãy mặc áo khoác ấm, nếu không bạn có thể bị cảm lạnh)."
+  },
+  {
+    "id": 20,
+    "section": "PART B. SENTENCE SKILLS — ĐỒNG NGHĨA, KẾT HỢP & SẮP XẾP CÂU",
+    "sectionBadge": "Câu 18 – Câu 21",
+    "question": "Choose the correct order of the sentences (a – e) to make a logical conversation:",
+    "arrangement": [
+      {
+        "label": "a.",
+        "text": "I started making miniature paper planes last summer with my older brother."
+      },
+      {
+        "label": "b.",
+        "text": "Not at all! You only need coloured paper, scissors, and a bit of patience."
+      },
+      {
+        "label": "c.",
+        "text": "What an impressive collection of model planes, Phong! When did you start?"
+      },
+      {
+        "label": "d.",
+        "text": "Really? Could you teach me how to fold one after school today?"
+      },
+      {
+        "label": "e.",
+        "text": "Is it expensive to buy the materials for this hobby?"
+      }
+    ],
+    "options": [
+      {
+        "key": "A",
+        "text": "c - a - b - e - d"
+      },
+      {
+        "key": "B",
+        "text": "c - a - e - b - d"
+      },
+      {
+        "key": "C",
+        "text": "c - e - a - b - d"
+      },
+      {
+        "key": "D",
+        "text": "a - c - e - b - d"
+      }
+    ],
+    "correct": "B",
+    "explanation": "<b>Đáp án B.</b> Mạch hội thoại: c (Khen bộ sưu tập & hỏi bắt đầu khi nào) -> a (Trả lời từ hè năm ngoái) -> e (Hỏi nguyên liệu có đắt không) -> b (Trả lời không hề đắt, chỉ cần giấy, kéo, kiên nhẫn) -> d (Xin học gấp sau giờ học)."
+  },
+  {
+    "id": 21,
+    "section": "PART B. SENTENCE SKILLS — ĐỒNG NGHĨA, KẾT HỢP & SẮP XẾP CÂU",
+    "sectionBadge": "Câu 18 – Câu 21",
+    "question": "Choose the correct order of the sentences (a – e) to make a coherent paragraph about balancing study and hobbies:",
+    "arrangement": [
+      {
+        "label": "a.",
+        "text": "For example, thirty minutes of cycling or painting after homework refreshes your mind quickly."
+      },
+      {
+        "label": "b.",
+        "text": "Many seventh graders feel overwhelmed when exam season approaches."
+      },
+      {
+        "label": "c.",
+        "text": "In conclusion, making time for an enjoyable hobby actually helps you study smarter, not slower."
+      },
+      {
+        "label": "d.",
+        "text": "However, studying non-stop without breaks often makes concentration drop."
+      },
+      {
+        "label": "e.",
+        "text": "Instead, scheduling short, active hobbies each day brings energy back to your brain."
+      }
+    ],
+    "options": [
+      {
+        "key": "A",
+        "text": "d - b - e - a - c"
+      },
+      {
+        "key": "B",
+        "text": "b - d - e - a - c"
+      },
+      {
+        "key": "C",
+        "text": "b - e - d - a - c"
+      },
+      {
+        "key": "D",
+        "text": "b - d - a - e - c"
+      }
+    ],
+    "correct": "B",
+    "explanation": "<b>Đáp án B.</b> Mạch đoạn văn logic: b (Thực trạng áp lực mùa thi) -> d (However - học liên tục giảm tập trung) -> e (Instead - dành thời gian cho sở thích năng động) -> a (For example - ví dụ đạp xe/vẽ) -> c (In conclusion - Kết luận)."
+  },
+  {
+    "id": 22,
+    "section": "PART B. CLOZE-TEST — ĐỌC ĐIỀN TỪ VÀO ĐOẠN VĂN",
+    "sectionBadge": "Câu 22 – Câu 26",
+    "question": "Chọn từ/cụm từ thích hợp nhất để điền vào chỗ trống <b>(22)</b> trong đoạn văn trên:",
+    "options": [
+      {
+        "key": "A",
+        "text": "mind"
+      },
+      {
+        "key": "B",
+        "text": "kitchen"
+      },
+      {
+        "key": "C",
+        "text": "stomach"
+      },
+      {
+        "key": "D",
+        "text": "uniform"
+      }
+    ],
+    "correct": "A",
+    "explanation": "<b>Đáp án A.</b> Song song với 'for your body' (cho cơ thể) là 'for your mind' (cho tâm trí/trí óc).",
+    "passage": "<div style='font-weight:800;color:#0f766e;margin-bottom:8px;text-transform:uppercase;font-size:13.5px;'>📖 Đoạn văn đọc điền từ (Câu 22 – Câu 26)</div><p style='margin-bottom:10px;text-indent:24px;text-align:justify;'>Having a creative hobby is like giving your brain a mini holiday every single week. Whether you enjoy playing badminton, sketching portraits, or baking healthy banana bread, hobbies help teenagers build confidence and stay away from excessive screen time. Interestingly, experts recommend choosing one active hobby for your body and one calm, artistic hobby for your <b>(22) ______</b>. For instance, a student might go swimming on weekday afternoons <b>(23) ______</b> practise playing the bamboo flute on Sunday mornings. This smart combination keeps your heart strong <b>(24) ______</b> improving your patience and focus. Even better, sharing a hobby with classmates or family members creates warm memories and deepens friendships. Remember, you don&#x27;t need to spend <b>(25) ______</b> money to enjoy a rewarding pastime — simple activities like gardening, jogging, or reading in the school library are completely <b>(26) ______</b> and deeply fulfilling.</p>"
+  },
+  {
+    "id": 23,
+    "section": "PART B. CLOZE-TEST — ĐỌC ĐIỀN TỪ VÀO ĐOẠN VĂN",
+    "sectionBadge": "Câu 22 – Câu 26",
+    "question": "Chọn từ/cụm từ thích hợp nhất để điền vào chỗ trống <b>(23)</b> trong đoạn văn trên:",
+    "options": [
+      {
+        "key": "A",
+        "text": "but"
+      },
+      {
+        "key": "B",
+        "text": "and"
+      },
+      {
+        "key": "C",
+        "text": "or"
+      },
+      {
+        "key": "D",
+        "text": "so"
+      }
+    ],
+    "correct": "B",
+    "explanation": "<b>Đáp án B.</b> Liên kết hai sở thích bổ trợ song song cho nhau → dùng liên từ 'and'."
+  },
+  {
+    "id": 24,
+    "section": "PART B. CLOZE-TEST — ĐỌC ĐIỀN TỪ VÀO ĐOẠN VĂN",
+    "sectionBadge": "Câu 22 – Câu 26",
+    "question": "Chọn từ/cụm từ thích hợp nhất để điền vào chỗ trống <b>(24)</b> trong đoạn văn trên:",
+    "options": [
+      {
+        "key": "A",
+        "text": "while"
+      },
+      {
+        "key": "B",
+        "text": "because"
+      },
+      {
+        "key": "C",
+        "text": "from"
+      },
+      {
+        "key": "D",
+        "text": "although"
+      }
+    ],
+    "correct": "A",
+    "explanation": "<b>Đáp án A.</b> Cấu trúc 'while + V-ing' (đồng thời cải thiện sự kiên nhẫn và tập trung)."
+  },
+  {
+    "id": 25,
+    "section": "PART B. CLOZE-TEST — ĐỌC ĐIỀN TỪ VÀO ĐOẠN VĂN",
+    "sectionBadge": "Câu 22 – Câu 26",
+    "question": "Chọn từ/cụm từ thích hợp nhất để điền vào chỗ trống <b>(25)</b> trong đoạn văn trên:",
+    "options": [
+      {
+        "key": "A",
+        "text": "many"
+      },
+      {
+        "key": "B",
+        "text": "a lot of"
+      },
+      {
+        "key": "C",
+        "text": "few"
+      },
+      {
+        "key": "D",
+        "text": "several"
+      }
+    ],
+    "correct": "B",
+    "explanation": "<b>Đáp án B.</b> 'money' là danh từ không đếm được → dùng 'a lot of' (hoặc 'much'). Không dùng many/few/several."
+  },
+  {
+    "id": 26,
+    "section": "PART B. CLOZE-TEST — ĐỌC ĐIỀN TỪ VÀO ĐOẠN VĂN",
+    "sectionBadge": "Câu 22 – Câu 26",
+    "question": "Chọn từ/cụm từ thích hợp nhất để điền vào chỗ trống <b>(26)</b> trong đoạn văn trên:",
+    "options": [
+      {
+        "key": "A",
+        "text": "painful"
+      },
+      {
+        "key": "B",
+        "text": "expensive"
+      },
+      {
+        "key": "C",
+        "text": "salty"
+      },
+      {
+        "key": "D",
+        "text": "free"
+      }
+    ],
+    "correct": "D",
+    "explanation": "<b>Đáp án D.</b> Ngữ cảnh câu 'không cần tốn nhiều tiền': làm vườn, chạy bộ, đọc sách ở thư viện hoàn toàn miễn phí ('free')."
+  },
+  {
+    "id": 27,
+    "section": "PART B. READING COMPREHENSION — ĐỌC HIỂU VĂN BẢN",
+    "sectionBadge": "Câu 27 – Câu 31",
+    "question": "What is the best title for the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Why Smartphones Are Better Than Outdoor Sports"
+      },
+      {
+        "key": "B",
+        "text": "Pottery and Gardening: Calm Hobbies for Busy Teenagers"
+      },
+      {
+        "key": "C",
+        "text": "Growing Rice and Corn in Rural Viet Nam"
+      },
+      {
+        "key": "D",
+        "text": "How to Build a Pottery Factory in a City Apartment"
+      }
+    ],
+    "correct": "B",
+    "explanation": "<b>Đáp án B.</b> Bài đọc phân tích hai sở thích thủ công nhẹ nhàng là làm gốm và làm vườn giúp học sinh giảm căng thẳng và tránh xa màn hình → tiêu đề B.",
+    "passage": "<div style='font-weight:800;color:#0f766e;margin-bottom:8px;text-transform:uppercase;font-size:13.5px;'>📖 Bài đọc hiểu văn bản (Câu 27 – Câu 31)</div><p style='margin-bottom:10px;text-indent:24px;text-align:justify;'>In a fast-paced digital world where smartphones and homework keep teenagers constantly busy, two quiet, hands-on hobbies are making a surprising comeback: pottery and home gardening. Both activities encourage young people to slow down, put aside their screens, and create something meaningful with their own two hands.</p><p style='margin-bottom:10px;text-indent:24px;text-align:justify;'>Making pottery involves shaping soft, wet clay into bowls, mugs, or small animal figurines before baking them in a hot kiln and painting colourful patterns on top. Many seventh graders say that spinning clay on a potter&#x27;s wheel feels wonderfully calming. If a bowl bends out of shape, you simply reshape the clay and try again — a gentle lesson that mistakes are just part of learning.</p><p style='margin-bottom:10px;text-indent:24px;text-align:justify;'>Home gardening offers a similar sense of peace and pride. Even families living in small city apartments can grow fragrant mint, basil, cherry tomatoes, or green onions in recycled pots on a sunny balcony. Watering seedlings each morning teaches responsibility, and watching tiny green shoots grow into fresh ingredients for family meals brings unmatched satisfaction. Psychologists note that touching natural clay or garden soil actually lowers stress hormones and boosts mood, proving that simple, earthy hobbies are powerful medicine for busy student minds.</p>"
+  },
+  {
+    "id": 28,
+    "section": "PART B. READING COMPREHENSION — ĐỌC HIỂU VĂN BẢN",
+    "sectionBadge": "Câu 27 – Câu 31",
+    "question": "What lesson does shaping clay on a potter&#x27;s wheel teach teenagers according to paragraph 2?",
+    "options": [
+      {
+        "key": "A",
+        "text": "That pottery is much faster than using a smartphone"
+      },
+      {
+        "key": "B",
+        "text": "That clay bowls can never be painted with colours"
+      },
+      {
+        "key": "C",
+        "text": "That pottery is only suitable for professional artists"
+      },
+      {
+        "key": "D",
+        "text": "That mistakes are just a normal part of learning"
+      }
+    ],
+    "correct": "D",
+    "explanation": "<b>Đáp án D.</b> Đoạn 2 ghi: 'If a bowl bends out of shape, you simply reshape the clay and try again — a gentle lesson that mistakes are just part of learning'."
+  },
+  {
+    "id": 29,
+    "section": "PART B. READING COMPREHENSION — ĐỌC HIỂU VĂN BẢN",
+    "sectionBadge": "Câu 27 – Câu 31",
+    "question": "How can families living in small city apartments practise home gardening?",
+    "options": [
+      {
+        "key": "A",
+        "text": "By borrowing clay bowls from a pottery village"
+      },
+      {
+        "key": "B",
+        "text": "By planting tall shade trees inside their bedrooms"
+      },
+      {
+        "key": "C",
+        "text": "By growing herbs and cherry tomatoes in recycled pots on a sunny balcony"
+      },
+      {
+        "key": "D",
+        "text": "By buying a large farm outside the city"
+      }
+    ],
+    "correct": "C",
+    "explanation": "<b>Đáp án C.</b> Đoạn 3 nêu rõ: 'grow fragrant mint, basil, cherry tomatoes, or green onions in recycled pots on a sunny balcony'."
+  },
+  {
+    "id": 30,
+    "section": "PART B. READING COMPREHENSION — ĐỌC HIỂU VĂN BẢN",
+    "sectionBadge": "Câu 27 – Câu 31",
+    "question": "The word &#x27;them&#x27; in paragraph 2 refers to ______.",
+    "options": [
+      {
+        "key": "A",
+        "text": "colourful patterns"
+      },
+      {
+        "key": "B",
+        "text": "seventh graders"
+      },
+      {
+        "key": "C",
+        "text": "smartphones and homework"
+      },
+      {
+        "key": "D",
+        "text": "bowls, mugs, or small animal figurines"
+      }
+    ],
+    "correct": "D",
+    "explanation": "<b>Đáp án D.</b> Câu 'shaping soft, wet clay into bowls, mugs, or small animal figurines before baking them in a hot kiln' → 'them' chỉ các sản phẩm gốm ('bowls, mugs, or small animal figurines')."
+  },
+  {
+    "id": 31,
+    "section": "PART B. READING COMPREHENSION — ĐỌC HIỂU VĂN BẢN",
+    "sectionBadge": "Câu 27 – Câu 31",
+    "question": "What do psychologists say about touching natural clay or garden soil?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It causes skin allergies in most teenagers."
+      },
+      {
+        "key": "B",
+        "text": "It makes students forget about their homework."
+      },
+      {
+        "key": "C",
+        "text": "It lowers stress hormones and improves mood."
+      },
+      {
+        "key": "D",
+        "text": "It replaces the need for eight hours of sleep."
+      }
+    ],
+    "correct": "C",
+    "explanation": "<b>Đáp án C.</b> Câu cuối đoạn 3 nêu: 'touching natural clay or garden soil actually lowers stress hormones and boosts mood'."
+  },
+  {
+    "id": 32,
+    "section": "PART C. WRITTEN TEST — TỰ LUẬN TRẮC NGHIỆM HÓA (2.25 điểm)",
+    "sectionBadge": "Câu 32 – Câu 40",
+    "question": "<i>[Biến đổi từ loại — Word Form]</i> Chọn dạng đúng của từ trong ngoặc để hoàn thành câu:<br><span style='color:#0f172a;'>Gardening is a ______ pastime that helps students relax after busy school days. (PEACE)</span>",
+    "options": [
+      {
+        "key": "A",
+        "text": "peace"
+      },
+      {
+        "key": "B",
+        "text": "peaces"
+      },
+      {
+        "key": "C",
+        "text": "peacefully"
+      },
+      {
+        "key": "D",
+        "text": "peaceful"
+      }
+    ],
+    "correct": "D",
+    "explanation": "<b>Đáp án D.</b> Trước danh từ 'pastime' (thú tiêu khiển) cần tính từ: 'peaceful' (bình yên, thư thái)."
+  },
+  {
+    "id": 33,
+    "section": "PART C. WRITTEN TEST — TỰ LUẬN TRẮC NGHIỆM HÓA (2.25 điểm)",
+    "sectionBadge": "Câu 32 – Câu 40",
+    "question": "<i>[Biến đổi từ loại — Word Form]</i> Chọn dạng đúng của từ trong ngoặc để hoàn thành câu:<br><span style='color:#0f172a;'>Making pottery requires a lot of ______ and carefulness from beginners. (PATIENT)</span>",
+    "options": [
+      {
+        "key": "A",
+        "text": "patiently"
+      },
+      {
+        "key": "B",
+        "text": "patient"
+      },
+      {
+        "key": "C",
+        "text": "impatient"
+      },
+      {
+        "key": "D",
+        "text": "patience"
+      }
+    ],
+    "correct": "D",
+    "explanation": "<b>Đáp án D.</b> Sau 'a lot of' và song song với danh từ 'carefulness' cần danh từ: 'patience' (sự kiên nhẫn)."
+  },
+  {
+    "id": 34,
+    "section": "PART C. WRITTEN TEST — TỰ LUẬN TRẮC NGHIỆM HÓA (2.25 điểm)",
+    "sectionBadge": "Câu 32 – Câu 40",
+    "question": "<i>[Biến đổi từ loại — Word Form]</i> Chọn dạng đúng của từ trong ngoặc để hoàn thành câu:<br><span style='color:#0f172a;'>My uncle is a skilled ______ who creates beautiful vases and teapots in Bat Trang Village. (POT)</span>",
+    "options": [
+      {
+        "key": "A",
+        "text": "potter"
+      },
+      {
+        "key": "B",
+        "text": "potting"
+      },
+      {
+        "key": "C",
+        "text": "pot"
+      },
+      {
+        "key": "D",
+        "text": "pottery"
+      }
+    ],
+    "correct": "A",
+    "explanation": "<b>Đáp án A.</b> Danh từ chỉ nghệ nhân làm gốm: 'potter' (thợ gốm)."
+  },
+  {
+    "id": 35,
+    "section": "PART C. WRITTEN TEST — TỰ LUẬN TRẮC NGHIỆM HÓA (2.25 điểm)",
+    "sectionBadge": "Câu 32 – Câu 40",
+    "question": "<i>[Viết lại câu — Sentence Transformation]</i> Chọn phương án viết lại câu đúng nghĩa nhất:<br><div style='margin-top:6px;padding:10px 14px;background:#f1f5f9;border-left:4px solid #0d9488;border-radius:6px;'><b>My sister thinks that making clay models is very creative. (finds)</b><br><span style='color:#0f766e;font-weight:700;'>-&gt; My sister ______________________________________________________.</span></div>",
+    "options": [
+      {
+        "key": "A",
+        "text": "finds make clay models very creative"
+      },
+      {
+        "key": "B",
+        "text": "finds making clay models very creative"
+      },
+      {
+        "key": "C",
+        "text": "find making clay models very creative"
+      },
+      {
+        "key": "D",
+        "text": "finds making clay models very creatively"
+      }
+    ],
+    "correct": "B",
+    "explanation": "<b>Đáp án B.</b> Cấu trúc Unit 1: 'think that + V-ing + is + Adj' = 'find + V-ing + Adj' (thấy việc làm gì đó như thế nào)."
+  },
+  {
+    "id": 36,
+    "section": "PART C. WRITTEN TEST — TỰ LUẬN TRẮC NGHIỆM HÓA (2.25 điểm)",
+    "sectionBadge": "Câu 32 – Câu 40",
+    "question": "<i>[Viết lại câu — Sentence Transformation]</i> Chọn phương án viết lại câu đúng nghĩa nhất:<br><div style='margin-top:6px;padding:10px 14px;background:#f1f5f9;border-left:4px solid #0d9488;border-radius:6px;'><b>Playing chess is not as active as playing badminton. (more)</b><br><span style='color:#0f766e;font-weight:700;'>-&gt; Playing badminton is ___________________________________________.</span></div>",
+    "options": [
+      {
+        "key": "A",
+        "text": "more active than playing chess"
+      },
+      {
+        "key": "B",
+        "text": "more active as playing chess"
+      },
+      {
+        "key": "C",
+        "text": "activer than playing chess"
+      },
+      {
+        "key": "D",
+        "text": "most active than playing chess"
+      }
+    ],
+    "correct": "A",
+    "explanation": "<b>Đáp án A.</b> So sánh không bằng → so sánh hơn: 'A is not as active as B' = 'B is more active than A'."
+  },
+  {
+    "id": 37,
+    "section": "PART C. WRITTEN TEST — TỰ LUẬN TRẮC NGHIỆM HÓA (2.25 điểm)",
+    "sectionBadge": "Câu 32 – Câu 40",
+    "question": "<i>[Viết lại câu — Sentence Transformation]</i> Chọn phương án viết lại câu đúng nghĩa nhất:<br><div style='margin-top:6px;padding:10px 14px;background:#f1f5f9;border-left:4px solid #0d9488;border-radius:6px;'><b>It took Nam two hours to water all the herbs in his balcony garden. (spent)</b><br><span style='color:#0f766e;font-weight:700;'>-&gt; Nam ____________________________________________________________.</span></div>",
+    "options": [
+      {
+        "key": "A",
+        "text": "spend two hours watering all the herbs in his balcony garden"
+      },
+      {
+        "key": "B",
+        "text": "spent two hours to water all the herbs in his balcony garden"
+      },
+      {
+        "key": "C",
+        "text": "spent two hours watering all the herbs in his balcony garden"
+      },
+      {
+        "key": "D",
+        "text": "spent two hours water all the herbs in his balcony garden"
+      }
+    ],
+    "correct": "C",
+    "explanation": "<b>Đáp án C.</b> Cấu trúc tương đương thì Quá khứ đơn: 'It took + O + time + to V' = 'S + spent + time + V-ing'."
+  },
+  {
+    "id": 38,
+    "section": "PART C. WRITTEN TEST — TỰ LUẬN TRẮC NGHIỆM HÓA (2.25 điểm)",
+    "sectionBadge": "Câu 32 – Câu 40",
+    "question": "<i>[Dựng câu hoàn chỉnh — Sentence Building]</i> Chọn câu hoàn chỉnh đúng ngữ pháp từ các từ gợi ý:<br><div style='margin-top:6px;padding:10px 14px;background:#f1f5f9;border-left:4px solid #0d9488;border-radius:6px;font-family:monospace;font-size:14px;'>My / cousin / love / do / judo / because / it / keep / him / fit / .</div>",
+    "options": [
+      {
+        "key": "A",
+        "text": "My cousin loves doing judo because it keep him fit."
+      },
+      {
+        "key": "B",
+        "text": "My cousin loves do judo because it keeps him fit."
+      },
+      {
+        "key": "C",
+        "text": "My cousin loves doing judo because it keeps him fit."
+      },
+      {
+        "key": "D",
+        "text": "My cousin love doing judo because it keeps him fit."
+      }
+    ],
+    "correct": "C",
+    "explanation": "<b>Đáp án C.</b> Hiện tại đơn chủ ngữ số ít: 'loves', 'keeps'; cấu trúc 'love + V-ing' ('doing judo') và 'keep + O + adj'."
+  },
+  {
+    "id": 39,
+    "section": "PART C. WRITTEN TEST — TỰ LUẬN TRẮC NGHIỆM HÓA (2.25 điểm)",
+    "sectionBadge": "Câu 32 – Câu 40",
+    "question": "<i>[Dựng câu hoàn chỉnh — Sentence Building]</i> Chọn câu hoàn chỉnh đúng ngữ pháp từ các từ gợi ý:<br><div style='margin-top:6px;padding:10px 14px;background:#f1f5f9;border-left:4px solid #0d9488;border-radius:6px;font-family:monospace;font-size:14px;'>You / should / wash / your / hands / soap / before / every / meal / .</div>",
+    "options": [
+      {
+        "key": "A",
+        "text": "You should to wash your hands with soap before every meal."
+      },
+      {
+        "key": "B",
+        "text": "You should wash your hands with soap before every meal."
+      },
+      {
+        "key": "C",
+        "text": "You should wash your hands by soap before every meal."
+      },
+      {
+        "key": "D",
+        "text": "You should washing your hands with soap before every meal."
+      }
+    ],
+    "correct": "B",
+    "explanation": "<b>Đáp án B.</b> Động từ khuyết thiếu 'should + V-inf' và giới từ 'with soap' (bằng xà phòng)."
+  },
+  {
+    "id": 40,
+    "section": "PART C. WRITTEN TEST — TỰ LUẬN TRẮC NGHIỆM HÓA (2.25 điểm)",
+    "sectionBadge": "Câu 32 – Câu 40",
+    "question": "<i>[Dựng câu hoàn chỉnh — Sentence Building]</i> Chọn câu hoàn chỉnh đúng ngữ pháp từ các từ gợi ý:<br><div style='margin-top:6px;padding:10px 14px;background:#f1f5f9;border-left:4px solid #0d9488;border-radius:6px;font-family:monospace;font-size:14px;'>Last / weekend / we / go / a / pottery / village / and / make / two / vases / .</div>",
+    "options": [
+      {
+        "key": "A",
+        "text": "Last weekend, we went to a pottery village and make two vases."
+      },
+      {
+        "key": "B",
+        "text": "Last weekend, we go to a pottery village and made two vases."
+      },
+      {
+        "key": "C",
+        "text": "Last weekend, we goed to a pottery village and maked two vases."
+      },
+      {
+        "key": "D",
+        "text": "Last weekend, we went to a pottery village and made two vases."
+      }
+    ],
+    "correct": "D",
+    "explanation": "<b>Đáp án D.</b> Quá khứ đơn bất quy tắc: 'go' → 'went to', 'make' → 'made'."
+  }
+];
+    const URL_NHAN_DIEM = "https://script.google.com/macros/s/AKfycbywF3afxl8E2_c8cKkfPC7FjLO-2kTFIlcSgJftZT4dyRraswwPlZ8zcFw725S4Mwx_/exec";
+    const TEN_BAI_THI = "ĐỀ 09 (MÃ ĐỀ: 719) — KIỂM TRA HỌC KỲ I TIẾNG ANH 7 (GLOBAL SUCCESS)";
+
+    let userAnswers = {};
+    let timerInterval = null;
+    let timeSpentSeconds = 0;
+    let totalSecondsRemaining = 60 * 60;
+    let isSubmitted = false;
+
+    function startTimer() {
+      const timerDisplay = document.getElementById('timerDisplay');
+      const timerBadge = document.getElementById('timerBadge');
+      timerInterval = setInterval(() => {
+        if (isSubmitted) { clearInterval(timerInterval); return; }
+        timeSpentSeconds++;
+        totalSecondsRemaining--;
+        if (totalSecondsRemaining <= 0) {
+          clearInterval(timerInterval);
+          alert('Đã hết 60 phút làm bài! Hệ thống sẽ tự động nộp bài.');
+          submitExam(true);
+          return;
+        }
+        const m = Math.floor(totalSecondsRemaining / 60);
+        const s = totalSecondsRemaining % 60;
+        timerDisplay.innerText = `${m < 10 ? '0' : ''}${m}:${s < 10 ? '0' : ''}${s}`;
+        if (totalSecondsRemaining < 300) timerBadge.classList.add('warning');
+      }, 1000);
+    }
+
+    function renderQuestions() {
+      const container = document.getElementById('questionsContainer');
+      let currentSection = '';
+      let htmlOut = '';
+
+      QUESTIONS_DATA.forEach(q => {
+        if (q.section !== currentSection) {
+          currentSection = q.section;
+          htmlOut += `
+            <div class="section-header">
+              <span class="section-title">${currentSection}</span>
+              <span class="section-badge">${q.sectionBadge || 'Trọng tâm kiến thức'}</span>
+            </div>
+          `;
+        }
+
+        if (q.audioTrack) {
+          htmlOut += `
+            <div class="audio-card">
+              <div class="audio-icon">🎧</div>
+              <div class="audio-content">
+                <h4>${q.audioTrack.title}</h4>
+                <p>${q.audioTrack.desc}</p>
+                <audio controls preload="metadata">
+                  <source src="${q.audioTrack.file}" type="audio/mpeg">
+                  <source src="Audio_Files/${q.audioTrack.file}" type="audio/mpeg">
+                  <source src="${q.audioTrack.fallbackRaw}" type="audio/mpeg">
+                  Trình duyệt của bạn không hỗ trợ phát âm thanh HTML5.
+                </audio>
+              </div>
+            </div>
+          `;
+        }
+
+        if (q.passage) {
+          htmlOut += `<div class="passage-box">${q.passage}</div>`;
+        }
+
+        let arrangementHtml = '';
+        if (q.arrangement && q.arrangement.length > 0) {
+          arrangementHtml = `<div class="arrangement-box">` +
+            q.arrangement.map(item => `<div class="arr-item"><b>${item.label}</b> ${item.text}</div>`).join('') +
+            `</div>`;
+        }
+
+        // Biển báo & Thông báo đặt đúng Tầng 2 (giữa câu hỏi và lựa chọn A/B/C/D)
+        let noticeInsideHtml = q.notice ? `<div class="notice-box">${q.notice}</div>` : '';
+
+        const optionsHtml = q.options.map(opt => `
+          <label class="option-label" id="optLabel_${q.id}_${opt.key}" onclick="selectOption(${q.id}, '${opt.key}')">
+            <input type="radio" name="question_${q.id}" value="${opt.key}" id="radio_${q.id}_${opt.key}">
+            <span><b>${opt.key}.</b> ${opt.text}</span>
+          </label>
+        `).join('');
+
+        htmlOut += `
+          <div class="q-card" id="qCard_${q.id}">
+            <div class="q-header">
+              <span class="q-num">CÂU ${q.id}</span>
+              <div class="q-text">
+                ${q.question}
+                ${arrangementHtml}
+              </div>
+            </div>
+            ${noticeInsideHtml}
+            <div class="options-grid">${optionsHtml}</div>
+            <div class="explanation-box" id="exp_${q.id}">
+              <div class="exp-title">💡 Giải thích chi tiết &amp; Hướng dẫn:</div>
+              <div>${q.explanation}</div>
+            </div>
+          </div>
+        `;
+      });
+
+      container.innerHTML = htmlOut;
+    }
+
+    function selectOption(qId, key) {
+      if (isSubmitted) return;
+      userAnswers[qId] = key;
+      const radio = document.getElementById(`radio_${qId}_${key}`);
+      if (radio) radio.checked = true;
+      const q = QUESTIONS_DATA.find(item => item.id === qId);
+      if (q) {
+        q.options.forEach(opt => {
+          const label = document.getElementById(`optLabel_${qId}_${opt.key}`);
+          if (label) label.classList.toggle('selected', opt.key === key);
+        });
+      }
+      updateProgress();
+    }
+
+    function updateProgress() {
+      const answeredCount = Object.keys(userAnswers).length;
+      const totalCount = QUESTIONS_DATA.length;
+      const pct = (answeredCount / totalCount) * 100;
+      document.getElementById('progressInfo').innerText = `Đã trả lời: ${answeredCount} / ${totalCount} câu`;
+      document.getElementById('progressBar').style.width = `${pct}%`;
+    }
+
+    function submitExam(forceAuto = false) {
+      if (isSubmitted) return;
+      const nameInput = document.getElementById('studentName');
+      const classSelect = document.getElementById('studentClass');
+      let name = nameInput.value.trim();
+      const studentClass = classSelect.value;
+
+      if (!name) {
+        if (forceAuto) {
+          name = 'Học sinh (Hết giờ)';
+        } else {
+          alert('Vui lòng nhập đầy đủ Họ và Tên của em trước khi nộp bài!');
+          nameInput.focus();
+          return;
+        }
+      }
+
+      const answeredCount = Object.keys(userAnswers).length;
+      if (!forceAuto && answeredCount < QUESTIONS_DATA.length) {
+        if (!confirm(`Em mới làm ${answeredCount} / ${QUESTIONS_DATA.length} câu. Em có chắc chắn muốn nộp bài ngay bây giờ không?`)) return;
+      }
+
+      isSubmitted = true;
+      clearInterval(timerInterval);
+
+      let correctCount = 0;
+      QUESTIONS_DATA.forEach(q => {
+        const userKey = userAnswers[q.id];
+        const card = document.getElementById(`qCard_${q.id}`);
+        const expBox = document.getElementById(`exp_${q.id}`);
+
+        if (userKey === q.correct) {
+          correctCount++;
+          card.classList.add('correct');
+        } else {
+          card.classList.add('incorrect');
+        }
+
+        q.options.forEach(opt => {
+          const label = document.getElementById(`optLabel_${q.id}_${opt.key}`);
+          if (opt.key === q.correct) label.classList.add('is-correct');
+          else if (opt.key === userKey) label.classList.add('is-wrong');
+        });
+
+        expBox.classList.add('show');
+      });
+
+      const score = (correctCount * 0.25).toFixed(2);
+      const percent = Math.round((correctCount / QUESTIONS_DATA.length) * 100);
+      let rank = 'Cần cố gắng';
+      if (parseFloat(score) >= 8.5) rank = 'Xuất sắc';
+      else if (parseFloat(score) >= 7.0) rank = 'Giỏi';
+      else if (parseFloat(score) >= 5.0) rank = 'Khá';
+
+      const mSpent = Math.floor(timeSpentSeconds / 60);
+      const sSpent = timeSpentSeconds % 60;
+      const timeStr = `${mSpent} phút ${sSpent} giây`;
+
+      document.getElementById('modalScore').innerText = score;
+      document.getElementById('modalGreeting').innerText = `Chúc mừng em ${name}!`;
+      document.getElementById('statCorrect').innerText = `${correctCount} / ${QUESTIONS_DATA.length} câu`;
+      document.getElementById('statPercent').innerText = `${percent}%`;
+      document.getElementById('statTime').innerText = timeStr;
+      document.getElementById('statRank').innerText = rank;
+      document.getElementById('scoreModal').classList.add('open');
+
+      const allData = {
+        tenHocSinh: name, hoTenHocSinh: name, hoTen: name, hoten: name, ten: name, name: name, studentName: name,
+        'Họ Tên Học Sinh': name, 'Họ và Tên': name,
+        lopHoc: studentClass, lop: studentClass, studentClass: studentClass, class: studentClass, 'Lớp': studentClass,
+        tenBaiHoc: TEN_BAI_THI, tenBai: TEN_BAI_THI, baiHoc: TEN_BAI_THI, lesson: TEN_BAI_THI, title: TEN_BAI_THI,
+        examName: TEN_BAI_THI, 'Tên bài học': TEN_BAI_THI, 'Tên bài': TEN_BAI_THI,
+        diemSo: score, diem: score, score: score, point: score, 'Điểm Số': score, 'Điểm': score,
+        soCauDung: correctCount, tongSoCau: QUESTIONS_DATA.length, so_cau_dung: `${correctCount}/${QUESTIONS_DATA.length}`,
+        thoiGianNop: new Date().toLocaleString('vi-VN'), thoiGian: new Date().toLocaleString('vi-VN'),
+        timestamp: new Date().toISOString(), 'Thời gian nộp': new Date().toLocaleString('vi-VN')
+      };
+
+      try {
+        const queryParams = new URLSearchParams(allData).toString();
+        const submitUrl = `${URL_NHAN_DIEM}?${queryParams}`;
+        fetch(submitUrl, {
+          method: 'POST', mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(allData)
+        }).catch(() => {
+          if (navigator.sendBeacon) navigator.sendBeacon(submitUrl, JSON.stringify(allData));
+        });
+      } catch (e) {}
+
+      const submitBtn = document.getElementById('submitBtn');
+      submitBtn.innerText = 'ĐÃ NỘP BÀI';
+      submitBtn.style.opacity = '0.6';
+      submitBtn.disabled = true;
+    }
+
+    function closeModalAndReview() {
+      document.getElementById('scoreModal').classList.remove('open');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    window.onload = () => { renderQuestions(); startTimer(); };
+  </script>
+</body>
+</html>
